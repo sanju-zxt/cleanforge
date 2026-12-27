@@ -1,0 +1,340 @@
+{
+  "generated_at": "2026-12-27T18:57:07.914589+00:00",
+  "sha256": "53abd7032a4d57f5d08a00b94a348ea5b54edac13bafc51782931c9460529d38",
+  "rows_before": 1248,
+  "rows_after": 1086,
+  "quarantined": 120,
+  "quality_before": 0.933386552884257,
+  "quality_after": 0.949338167587477,
+  "quality_delta": 0.01595161470322004,
+  "quality_dimensions_before": {
+    "completeness": 0.9925999245852187,
+    "uniqueness": 0.9799679487179487,
+    "format_consistency": 0.590616863371165,
+    "validity": 1.0,
+    "logical_consistency": 0.9951923076923077,
+    "outlier_freedom": 1.0
+  },
+  "quality_dimensions_after": {
+    "completeness": 1.0,
+    "uniqueness": 1.0,
+    "format_consistency": 0.6705417434008595,
+    "validity": 1.0,
+    "logical_consistency": 1.0,
+    "outlier_freedom": 0.9917127071823204
+  },
+  "benchmark": {
+    "raw_naive": {
+      "roc_auc": 1.0,
+      "f1": 1.0,
+      "brier": 1.0511523023247867e-09
+    },
+    "clean": {
+      "roc_auc": 0.7608259611992946,
+      "f1": 0.6321135640696957,
+      "brier": 0.19814061366614572
+    },
+    "uplift": {
+      "roc_auc": -0.23917403880070542,
+      "f1": -0.36788643593030435,
+      "brier": 0.1981406126149934
+    },
+    "leakage_demo": {
+      "roc_auc": 1.0,
+      "f1": 1.0,
+      "brier": 1.0508447406176867e-09,
+      "column": "internal_risk_score"
+    },
+    "cv_folds": 5,
+    "feature_columns": [
+      "city",
+      "signup_date",
+      "age",
+      "pincode",
+      "last_active_days",
+      "total_orders",
+      "customer_id",
+      "full_name",
+      "churned",
+      "gender",
+      "support_tickets"
+    ]
+  },
+  "test_metrics": {
+    "roc_auc": 0.8138790343514754,
+    "f1": 0.7182320441988951,
+    "brier": 0.17048730768889378,
+    "accuracy": 0.7660550458715596
+  },
+  "recovery": {
+    "cell_recovery_rate": 0.9502148557397176,
+    "row_recall": 0.905,
+    "row_precision": 1.0,
+    "leakage_caught": true,
+    "signal_preservation": 0.9986221197058797,
+    "defect_counts_by_family": {
+      "category_aliases": 1082,
+      "category_typos": 103,
+      "conflicting_duplicates": 8,
+      "cross_field_inconsistency": 46,
+      "date_formats": 415,
+      "email_noise": 132,
+      "exact_duplicates": 25,
+      "messy_headers": 9,
+      "missing_sentinels": 864,
+      "money_formats": 459,
+      "near_duplicates": 15,
+      "outliers": 38,
+      "phone_formats": 504,
+      "unicode_whitespace": 460
+    }
+  },
+  "audit_events": 5282,
+  "stage_counts": {
+    "sanitize": 621,
+    "headers": 13,
+    "coerce": 2706,
+    "canonicalize": 700,
+    "validate": 272,
+    "missing": 748,
+    "dedupe": 66,
+    "outliers": 154,
+    "leakage_guard": 1,
+    "summary": 1
+  },
+  "dropped_columns": {
+    "internal_risk_score": "target_leakage:|pearson_r|=0.9069>0.85"
+  },
+  "duplicate_report": {
+    "exact": 25,
+    "key": 17,
+    "fuzzy": 0,
+    "merged": 17,
+    "conflicts": [
+      {
+        "raw_index": "206",
+        "survivor_raw_index": "7",
+        "column": "full_name",
+        "before": "Rhea Kumar",
+        "after": "RheaKumar",
+        "kept": "Rhea Kumar",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "206",
+        "survivor_raw_index": "7",
+        "column": "support_tickets",
+        "before": 3.0,
+        "after": 2.0,
+        "kept": 3.0,
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "528",
+        "survivor_raw_index": "113",
+        "column": "plan",
+        "before": "Standard",
+        "after": "Basic",
+        "kept": "Standard",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "528",
+        "survivor_raw_index": "113",
+        "column": "age",
+        "before": 42.0,
+        "after": 48.0,
+        "kept": 42.0,
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "528",
+        "survivor_raw_index": "113",
+        "column": "full_name",
+        "before": "Rhea Sharma Reddy",
+        "after": "Rhea Shara Reddy",
+        "kept": "Rhea Sharma Reddy",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "688",
+        "survivor_raw_index": "124",
+        "column": "full_name",
+        "before": "Abhishk Rao",
+        "after": "Abhishek Rao",
+        "kept": "Abhishk Rao",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "753",
+        "survivor_raw_index": "124",
+        "column": "monthly_spend",
+        "before": 1494.31,
+        "after": 14943.1,
+        "kept": 1494.31,
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "753",
+        "survivor_raw_index": "124",
+        "column": "full_name",
+        "before": "Abhishk Rao",
+        "after": "Abhishek Rao",
+        "kept": "Abhishk Rao",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "197",
+        "survivor_raw_index": "165",
+        "column": "monthly_spend",
+        "before": 4109.11,
+        "after": 41091.1,
+        "kept": 4109.11,
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "778",
+        "survivor_raw_index": "186",
+        "column": "full_name",
+        "before": "Divya Singh",
+        "after": "Dvya Singh",
+        "kept": "Divya Singh",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "670",
+        "survivor_raw_index": "217",
+        "column": "full_name",
+        "before": "Dhruv Menon Sngh",
+        "after": "Dhruv Menon Singh",
+        "kept": "Dhruv Menon Sngh",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "777",
+        "survivor_raw_index": "229",
+        "column": "full_name",
+        "before": "Kiran Kulkari",
+        "after": "Kiran Kulkarni",
+        "kept": "Kiran Kulkari",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "1123",
+        "survivor_raw_index": "272",
+        "column": "full_name",
+        "before": "Gaurav Hgde",
+        "after": "Gaurav Hegde",
+        "kept": "Gaurav Hgde",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "1123",
+        "survivor_raw_index": "272",
+        "column": "support_tickets",
+        "before": 2.0,
+        "after": 3.0,
+        "kept": 2.0,
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "555",
+        "survivor_raw_index": "323",
+        "column": "plan",
+        "before": "Basic",
+        "after": "Standard",
+        "kept": "Basic",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "555",
+        "survivor_raw_index": "323",
+        "column": "full_name",
+        "before": "Saanvi upta",
+        "after": "Saanvi Gupta",
+        "kept": "Saanvi upta",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "869",
+        "survivor_raw_index": "333",
+        "column": "plan",
+        "before": "Basic",
+        "after": "Premium",
+        "kept": "Basic",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "869",
+        "survivor_raw_index": "333",
+        "column": "full_name",
+        "before": "Meer Kapoor",
+        "after": "Meera Kapoor",
+        "kept": "Meer Kapoor",
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "1204",
+        "survivor_raw_index": "431",
+        "column": "monthly_spend",
+        "before": 81938.1,
+        "after": 7234.8,
+        "kept": 81938.1,
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "572",
+        "survivor_raw_index": "540",
+        "column": "monthly_spend",
+        "before": 14759.2,
+        "after": 1475.92,
+        "kept": 14759.2,
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "1069",
+        "survivor_raw_index": "736",
+        "column": "monthly_spend",
+        "before": 69906.6,
+        "after": 6990.66,
+        "kept": 69906.6,
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "894",
+        "survivor_raw_index": "828",
+        "column": "monthly_spend",
+        "before": 20188.9,
+        "after": 2018.89,
+        "kept": 20188.9,
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "1152",
+        "survivor_raw_index": "960",
+        "column": "monthly_spend",
+        "before": 13178.7,
+        "after": 1317.87,
+        "kept": 13178.7,
+        "rule": "dedupe_key"
+      },
+      {
+        "raw_index": "1241",
+        "survivor_raw_index": "1148",
+        "column": "full_name",
+        "before": "Madhav Verma",
+        "after": "Madhav Vera",
+        "kept": "Madhav Verma",
+        "rule": "dedupe_key"
+      }
+    ]
+  },
+  "feature_count": 19,
+  "outputs": {
+    "clean_csv": "C:\\Users\\Sanju\\Projects\\cleanforge\\data\\processed\\clean_customers.csv",
+    "quarantine_csv": "C:\\Users\\Sanju\\Projects\\cleanforge\\data\\processed\\quarantine.csv",
+    "audit_csv": "C:\\Users\\Sanju\\Projects\\cleanforge\\data\\processed\\audit_log.csv",
+    "model": "C:\\Users\\Sanju\\Projects\\cleanforge\\data\\processed\\model_pipeline.joblib",
+    "report_html": "C:\\Users\\Sanju\\Projects\\cleanforge\\data\\reports\\forensic_report.html"
+  }
+}

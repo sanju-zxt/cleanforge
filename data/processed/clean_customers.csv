@@ -1,0 +1,1087 @@
+plan,city,signup_date,phone,age,pincode,monthly_spend,last_active_days,email,total_orders,customer_id,full_name,discount_rate,churned,gender,support_tickets,plan__was_missing,signup_date__was_missing,phone__was_missing,age__was_missing,monthly_spend__was_missing,total_orders__was_missing,full_name__was_missing,support_tickets__was_missing
+Basic,Pune,2023-07-28,6007354100,59,411001,1230.73,2,rohan.patel1142@mail.in,6,CUST-01142,Rohan Patel,0.274,0,Female,4,0,0,0,0,0,0,0,0
+Standard,Kolkata,2023-05-19,7721928081,51,700001,3568.32,25,divya.menon114@outlook.com,19,CUST-00114,Divya Menon,0.35,0,Female,3,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-12-22,6622609037,60,400001,3648.48,17,harsh.patel.menon863@proton.me,24,CUST-00863,Harsh Patel Menon,0.231,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Delhi,2024-08-26,8450979533,34,110001,2172.24,10,arpita.kumar611@example.com,10,CUST-00611,Arpita Kumar,0.215,0,Female,0,0,0,0,0,0,0,0,0
+Premium,Ahmedabad,2025-05-17,6168111505,47,380001,6367.12,20,arjun.bhat331@example.com,25,CUST-00331,Arjun Bhat,0.328,1,Male,3,0,0,0,1,0,0,0,0
+Standard,Delhi,2023-09-22,7249499980,46,110001,4137.43,33,amit.mehta126@example.com,16,CUST-00126,Amit Mehta,0.211,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Delhi,2024-09-14,7956025029,38,110001,1599.98,23,rhea.kumar246@example.com,14,CUST-00246,Rhea Kumar,0.089,0,Female,3,0,0,0,0,0,0,0,1
+Basic,Delhi,2024-05-29,7020058334,18,110001,5872.24,2,kabir.iyer979@outlook.com,25,CUST-00979,Kabir Iyer,0.244,1,Male,2,1,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-03-15,9970846998,36,560001,1568.15,5,rohan.kulkarni.verma585@gmail.com,12,CUST-00585,Rohan Kulkarni Verma,0.373,0,Female,4,0,0,0,0,0,0,0,0
+Basic,Chennai,2022-08-02,7413731478,48,600001,1490.38,97,rahul.reddy470@gmail.com,14,CUST-00470,Rahul Reddy,0.15,0,Female,2,0,0,0,1,0,0,0,0
+Standard,Mumbai,2024-03-16,7472302090,24,400001,3091.91,3,kabir.gowda155@gmail.com,11,CUST-00155,Kabir Gowda,0.246,0,Male,0,0,0,0,0,0,0,0,0
+Basic,Chennai,2024-06-23,8130652972,36,600001,978.26,78,gaurav.nair80@gmail.com,7,CUST-00080,Gaurav Nair,0.083,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-11-24,9206061325,33,560001,799.46,19,devika.shah329@outlook.com,7,CUST-00329,Devika Shah,0.166,1,Female,1,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2023-12-16,9395776809,48,380001,2200.42,58,kritika.chandra4@outlook.com,9,CUST-00004,Kritika Chandra,0.382,0,Male,2,0,0,0,1,0,0,0,0
+Standard,Mumbai,2025-03-07,0000000000,22,400001,4067.91,3,kabir.verma496@example.com,20,CUST-00496,Kabir Verma,0.038,1,Male,4,0,0,1,0,0,0,0,0
+Standard,Chennai,2022-06-09,6978846957,50,600001,5676.33,15,kavya.chandra805@gmail.com,24,CUST-00805,Kavya Chandra,0.075,1,Male,5,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-10-13,6840237762,71,400001,5104.06,45,charan.agarwal835@gmail.com,22,CUST-00835,Charan Agarwal,0.4,1,Male,4,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-03-24,9472122314,29,400001,2827.53,130,soham.patel985@gmail.com,12,CUST-00985,Soham Patel,0.138,1,Female,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-08-01,6947129581,52,560001,2589.12,94,bhavna.rao1114@outlook.com,12,CUST-01114,Bhavna Rao,0.114,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2024-03-05,8778159458,57,380001,2334.85,5,saurabh.menon.sharma1136@example.com,11,CUST-01136,Saurabh Menon Sharma,0.192,0,Female,4,0,0,0,0,0,0,0,0
+Premium,Mumbai,2024-02-24,6461441863,24,400001,9109.03,25,kavya.verma29@outlook.com,24,CUST-00029,Unknown,0.135,1,Other,2,0,0,0,0,0,1,1,0
+Basic,Kolkata,2024-10-11,7658405565,48,700001,1811.77,63,bhavna.joshi608@proton.me,11,CUST-00608,Bhavna Joshi,0.161,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Pune,2025-02-18,7908784515,34,411001,1620.17,60,devika.rao.joshi323@proton.me,11,CUST-00323,Devika Rao Joshi,0.384,0,Female,1,0,0,0,0,0,0,0,0
+Premium,Chennai,2024-09-22,7067316752,47,600001,9271.51,92,anjali.gowda160@gmail.com,30,CUST-00160,Anjali Gowda,0.356,1,Female,2,0,0,0,1,0,0,0,0
+Premium,Hyderabad,2025-05-21,7210158260,51,500001,8580.91,74,pooja.mehta.iyer853@proton.me,30,CUST-00853,Pooja Mehta Iyer,0.206,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-11-01,8771834713,48,560001,1105.33,130,ishita.iyer.menon1057@mail.in,11,CUST-01057,Ishita Iyer Menon,0.328,0,Male,1,0,0,0,1,0,1,0,0
+Basic,Mumbai,2022-03-15,7106108168,48,400001,1041.49,8,divya.shah1056@example.com,12,CUST-01056,Divya Shah,0.142,0,Male,1,0,1,0,1,0,0,0,0
+Basic,Bengaluru,2022-03-15,9975071755,42,560001,1578.88,0,madhav.mehta.singh881@example.com,8,CUST-00881,Madhav Mehta Singh,0.192,0,Male,2,0,1,0,0,0,0,0,0
+Basic,Bengaluru,2025-01-10,6891036246,55,560001,2861.34,6,bhavna.nair790@gmail.com,12,CUST-00790,Bhavna Nair,0.264,0,Female,2,1,0,0,0,0,0,0,0
+Basic,Chennai,2024-06-25,8651367422,48,600001,1906.05,9,saanvi.gupta.shetty453@proton.me,11,CUST-00453,Saanvi Gupta Shetty,0.26,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Chennai,2024-06-18,8479323235,19,600001,1520.22,16,dhruv.reddy.hegde463@proton.me,16,CUST-00463,Dhruv Reddy Hegde,0.382,0,Female,4,0,0,0,0,0,0,0,0
+Standard,Mumbai,2025-03-19,7365001703,19,400001,2918.1,110,kavya.agarwal.kapoor430@gmail.com,15,CUST-00430,Unknown,0.135,1,Female,3,0,0,0,0,0,1,1,0
+Premium,Delhi,2025-01-14,6561442274,38,110001,9271.51,6,ishita.shah.srinivasan491@example.com,30,CUST-00491,Unknown,0.051,1,Female,3,0,0,0,0,0,0,1,0
+Basic,Bengaluru,2024-12-20,8805952299,56,560001,1866.45,17,aisha.patel192@mail.in,6,CUST-00192,Aisha Patel,0.353,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Kolkata,2024-05-20,7988109568,57,700001,1197.79,47,abhishek.singh309@outlook.com,6,CUST-00309,Unknown,0.133,0,Male,2,1,0,0,0,0,0,1,0
+Basic,Kolkata,2023-10-23,8430911020,50,700001,825.15,4,amit.sharma178@proton.me,8,CUST-00178,Unknown,0.164,0,Female,5,0,0,0,0,0,0,1,0
+Basic,Bengaluru,2023-06-08,6676432490,48,560001,1108.73,12,veda.shetty1079@outlook.com,10,CUST-01079,Veda Shetty,0.191,0,Male,1,0,0,0,1,0,0,0,0
+Basic,Pune,2023-06-09,6402389767,60,411001,1459.03,5,ananya.joshi139@outlook.com,8,CUST-00139,Ananya Joshi,0.094,0,Other,1,0,0,0,0,0,0,0,0
+Standard,Chennai,2022-04-15,8133906037,65,600001,5500.0,9,aarav.menon886@example.com,17,CUST-00886,Aarav Menon,0.205,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Chennai,2023-10-19,9150309447,32,600001,9271.51,13,devika.gupta257@mail.in,15,CUST-00257,Unknown,0.095,0,Female,1,0,0,0,0,0,0,1,0
+Standard,Pune,2023-08-31,9354731805,43,411001,4160.58,130,saanvi.iyer.srinivasan58@proton.me,16,CUST-00058,Saanvi Iyer Srinivasan,0.277,1,Female,2,0,0,0,0,0,0,0,1
+Basic,Bengaluru,2022-07-21,8835268929,33,560001,1372.77,59,amit.bhat.rao300@gmail.com,6,CUST-00300,Amit Bhat Rao,0.272,0,Female,2,0,0,0,0,0,0,0,0
+Premium,Chennai,2022-11-03,6247566502,30,600001,7219.07,27,anjali.bhat.singh896@example.com,30,CUST-00896,Anjali Bhat Singh,0.4,1,Female,6,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2022-03-15,7526799608,75,560001,7234.8,2,divya.reddy.iyer1097@mail.in,14,CUST-01097,Divya Reddy Iyer,0.4,0,Female,4,0,1,0,0,1,0,0,0
+Basic,Bengaluru,2023-11-21,8460649278,39,560001,1203.72,45,saurabh.patel641@example.com,10,CUST-00641,Saurabh Patel,0.254,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-10-18,6737288822,74,560001,3141.05,30,zoya.hegde1068@proton.me,14,CUST-01068,Zoya Hegde,0.155,0,Male,2,0,0,0,0,0,0,0,1
+Standard,Ahmedabad,2024-11-04,9487638636,23,380001,5712.34,23,arjun.shah887@mail.in,23,CUST-00887,Arjun Shah,0.172,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2025-05-17,9497494703,26,560001,1530.86,25,aditya.desai.gupta1192@mail.in,7,CUST-01192,Aditya Desai Gupta,0.022,0,Male,2,0,0,0,0,1,0,0,0
+Standard,Kolkata,2022-03-26,7261292839,30,700001,1518.4,53,arjun.hegde740@gmail.com,6,CUST-00740,Arjun Hegde,0.185,0,Male,3,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2024-11-08,8104179975,19,500001,4527.72,75,nikhil.singh710@gmail.com,25,CUST-00710,Nikhil Singh,0.072,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-02-17,8719688194,60,560001,1757.16,18,aisha.hegde.agarwal690@gmail.com,13,CUST-00690,Aisha Hegde Agarwal,0.4,0,Male,0,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-11-01,8456479246,41,560001,982.55,0,aisha.gowda964@outlook.com,8,CUST-00964,Aisha Gowda,0.4,0,Female,2,0,0,0,0,0,0,0,1
+Premium,Delhi,2024-11-08,6178996504,34,110001,7234.8,43,amit.patel355@gmail.com,23,CUST-00355,Amit Patel,0.208,0,Male,1,0,0,0,0,1,0,0,0
+Basic,Hyderabad,2022-03-15,9332701523,69,500001,1530.86,14,lohith.sharma949@outlook.com,8,CUST-00949,Lohith Sharma,0.4,0,Male,2,0,1,0,0,1,0,0,0
+Premium,Delhi,2023-12-01,6140387057,28,110001,6761.94,19,aisha.shetty363@proton.me,30,CUST-00363,Aisha Shetty,0.34,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Chennai,2024-08-16,6548723539,48,600001,715.05,36,zoya.desai.kumar802@mail.in,6,CUST-00802,Zoya Desai Kumar,0.148,0,Female,0,0,0,0,1,0,0,0,0
+Basic,Pune,2024-08-06,7900327881,31,411001,1362.87,50,soham.menon.kapoor935@gmail.com,9,CUST-00935,Soham Menon Kapoor,0.072,1,Female,6,0,0,0,0,0,0,0,0
+Basic,Chennai,2022-06-25,6818032075,45,600001,2278.3,68,nisha.srinivasan229@outlook.com,21,CUST-00229,Nisha Srinivasan,0.084,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Delhi,2025-06-12,7280416450,35,110001,9271.51,40,dhruv.kumar.iyer1027@mail.in,30,CUST-01027,Unknown,0.041,1,Male,2,1,0,0,0,0,0,1,0
+Premium,Ahmedabad,2022-05-09,7257240465,60,380001,4114.13,29,madhav.joshi1078@proton.me,21,CUST-01078,Unknown,0.161,1,Female,2,0,0,0,0,0,0,1,0
+Standard,Delhi,2023-08-10,9355485615,66,110001,3259.31,1,rohan.shah922@mail.in,13,CUST-00922,Rohan Shah,0.038,0,Male,6,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-02-11,7044326501,48,400001,1530.86,35,sneha.shah1019@outlook.com,9,CUST-01019,Sneha Shah,0.145,0,Female,4,0,0,0,1,1,0,0,0
+Basic,Mumbai,2022-03-15,9051913824,75,400001,1280.43,20,devika.gowda.hegde1032@mail.in,7,CUST-01032,Devika Gowda Hegde,0.021,0,Male,1,0,1,0,0,0,0,0,0
+Premium,Mumbai,2023-09-30,9437712620,63,400001,7369.14,33,ananya.desai195@gmail.com,29,CUST-00195,Ananya Desai,0.254,0,Other,3,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2024-04-26,9662021480,31,500001,4596.04,58,sahana.agarwal365@gmail.com,14,CUST-00365,Sahana Agarwal,0.4,1,Other,2,0,0,0,0,0,0,0,0
+Standard,Chennai,2022-08-04,9545788151,55,600001,3494.54,0,nisha.reddy.menon1045@gmail.com,16,CUST-01045,Nisha Reddy Menon,0.139,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Chennai,2024-12-17,9967141115,22,600001,2212.35,29,sneha.reddy.chandra191@example.com,11,CUST-00191,Sneha Reddy Chandra,0.366,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Chennai,2023-07-12,9460450444,45,600001,2416.34,14,aditya.iyer.mehta49@outlook.com,14,CUST-00049,Aditya Iyer Mehta,0.086,1,Female,5,0,0,0,0,0,0,0,0
+Premium,Hyderabad,2024-05-21,6433229530,42,500001,6057.31,59,rahul.gowda943@proton.me,21,CUST-00943,Rahul Gowda,0.12,1,Male,6,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-06-12,9212318632,56,400001,4899.61,26,kritika.bhat164@outlook.com,28,CUST-00164,Kritika Bhat,0.4,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Pune,2024-03-31,8454582699,56,411001,3244.1,71,saurabh.iyer411@example.com,16,CUST-00411,Saurabh Iyer,0.214,0,Female,3,0,0,0,0,0,0,0,0
+Premium,Pune,2023-04-07,9786594988,66,411001,9271.51,29,saurabh.verma624@outlook.com,30,CUST-00624,Saurabh Verma,0.03,1,Male,3,0,0,0,0,0,0,0,1
+Standard,Pune,2023-03-30,6938428557,31,411001,1826.53,25,aisha.gupta.verma499@outlook.com,10,CUST-00499,Aisha Gupta Verma,0.131,1,Female,2,0,0,0,0,0,0,0,0
+Standard,Delhi,2023-09-04,6738693892,51,110001,3728.09,13,akash.gowda.kapoor454@outlook.com,17,CUST-00454,Akash Gowda Kapoor,0.186,1,Female,4,0,0,0,0,1,0,0,0
+Basic,Delhi,2025-06-12,9323790785,48,110001,1749.42,114,rahul.sharma1030@gmail.com,11,CUST-01030,Rahul Sharma,0.398,1,Female,3,0,0,0,1,0,0,0,0
+Basic,Bengaluru,2022-06-21,7098331181,61,560001,1285.9,78,anirudh.bhat1031@example.com,7,CUST-01031,Anirudh Bhat,0.311,0,Male,2,0,0,0,0,0,0,0,1
+Basic,Mumbai,2024-02-22,7642148853,71,400001,1726.58,41,devika.kapoor.shah1046@example.com,11,CUST-01046,Devika Kapoor Shah,0.167,0,Female,2,0,0,0,0,0,0,0,1
+Basic,Mumbai,2022-07-25,7827505008,48,400001,1046.1,2,rhea.verma.reddy94@outlook.com,7,CUST-00094,Rhea Verma Reddy,0.045,0,Male,2,0,0,0,1,0,0,0,1
+Premium,Hyderabad,2024-04-05,7777229136,61,500001,7234.8,14,lakshmi.hegde.bhat387@mail.in,30,CUST-00387,Lakshmi Hegde Bhat,0.151,1,Male,3,0,0,0,0,1,0,0,0
+Basic,Bengaluru,2023-06-22,8938999264,21,560001,1402.12,18,arjun.chandra633@proton.me,10,CUST-00633,Arjun Chandra,0.11,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Chennai,2024-12-27,7611728019,49,600001,6896.1,2,amit.iyer91@example.com,17,CUST-00091,Amit Iyer,0.188,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-12-13,8320542156,46,560001,1508.38,22,meera.nair.rao911@example.com,11,CUST-00911,Meera Nair Rao,0.199,1,Male,6,0,0,0,0,0,1,0,0
+Standard,Bengaluru,2025-03-26,8697983309,43,560001,1521.49,1,saurabh.rao131@example.com,11,CUST-00131,Saurabh Rao,0.1,0,Female,5,0,0,0,0,0,0,0,0
+Standard,Delhi,2023-04-14,8962644599,33,110001,4261.25,20,soham.iyer1073@proton.me,15,CUST-01073,Soham Iyer,0.145,1,Female,4,0,0,0,0,0,1,0,0
+Premium,Chennai,2023-02-09,9900748370,47,600001,7234.8,130,kabir.menon.srinivasan626@example.com,22,CUST-00626,Kabir Menon Srinivasan,0.13,1,Female,3,0,0,0,0,1,0,0,0
+Standard,Mumbai,2024-06-19,7732791262,48,400001,3707.91,22,aarav.nair1147@mail.in,18,CUST-01147,Aarav Nair,0.4,0,Female,6,0,0,0,0,0,0,0,0
+Basic,Kolkata,2022-06-28,6236851330,51,700001,1246.6,75,ananya.patel388@proton.me,11,CUST-00388,Ananya Patel,0.141,0,Female,3,0,0,0,0,0,0,0,0
+Premium,Mumbai,2024-11-16,8800700340,49,400001,9271.51,77,kavya.agarwal424@outlook.com,26,CUST-00424,Kavya Agarwal,0.278,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2023-10-24,9453503688,22,500001,1332.76,12,madhav.sharma706@example.com,9,CUST-00706,Madhav Sharma,0.286,0,Female,4,0,0,0,0,0,0,0,0
+Basic,Chennai,2023-07-21,8896160319,33,600001,1305.94,94,sneha.bhat45@gmail.com,9,CUST-00045,Sneha Bhat,0.247,0,Male,0,0,0,0,0,0,0,0,0
+Standard,Chennai,2022-03-15,9542584045,40,600001,3754.9,82,meera.iyer795@gmail.com,14,CUST-00795,Meera Iyer,0.134,0,Female,2,0,1,0,0,0,0,0,0
+Standard,Hyderabad,2024-05-15,6712149856,19,500001,5003.77,82,vikram.joshi503@proton.me,12,CUST-00503,Vikram Joshi,0.282,0,Male,3,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-05-22,7089727246,44,400001,5205.13,69,sahana.sharma.hegde409@outlook.com,18,CUST-00409,Sahana Sharma Hegde,0.4,1,Female,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2025-03-26,8832842157,23,560001,3728.09,13,divya.gowda128@proton.me,15,CUST-00128,Divya Gowda,0.108,0,Female,2,0,0,0,0,1,0,0,0
+Basic,Bengaluru,2022-06-17,6994475337,48,560001,1530.86,16,akash.kumar34@outlook.com,8,CUST-00034,Akash Kumar,0.04,0,Female,1,0,0,0,1,1,0,0,0
+Basic,Bengaluru,2022-03-15,7969265140,68,560001,1659.95,68,pranav.iyer.mehta905@gmail.com,11,CUST-00905,Pranav Iyer Mehta,0.258,0,Female,1,0,1,0,0,0,1,0,0
+Basic,Hyderabad,2023-10-25,8521459831,56,500001,7602.83,67,madhav.kumar861@example.com,21,CUST-00861,Madhav Kumar,0.036,1,Female,2,1,0,0,0,0,0,0,0
+Basic,Kolkata,2025-01-19,9681967829,67,700001,1846.25,4,sahana.shetty.chandra249@outlook.com,18,CUST-00249,Sahana Shetty Chandra,0.118,1,Female,3,1,0,0,0,0,0,0,0
+Standard,Delhi,2023-05-15,9631607136,44,110001,3213.22,19,arpita.gowda517@mail.in,17,CUST-00517,Arpita Gowda,0.215,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-01-11,9328567194,52,500001,1197.89,4,abhishek.kapoor56@example.com,8,CUST-00056,Abhishek Kapoor,0.22,0,Male,1,1,0,0,0,0,0,0,0
+Premium,Bengaluru,2023-10-01,7921449126,42,560001,7234.8,16,arjun.agarwal.hegde44@outlook.com,30,CUST-00044,Arjun Agarwal Hegde,0.259,1,Male,1,0,0,0,0,1,0,0,0
+Basic,Ahmedabad,2024-02-14,7986010346,46,380001,1391.02,90,sanya.desai392@mail.in,8,CUST-00392,Unknown,0.119,1,Female,4,1,0,0,0,0,0,1,0
+Premium,Hyderabad,2024-08-13,6767033124,41,500001,7172.64,35,divya.patel634@outlook.com,29,CUST-00634,Divya Patel,0.122,1,Female,1,0,0,0,0,0,0,0,0
+Basic,Pune,2024-05-25,8306970608,68,411001,2085.1,67,abhishek.gowda417@mail.in,21,CUST-00417,Abhishek Gowda,0.072,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-03-15,7796501388,43,500001,1991.86,16,sneha.iyer735@gmail.com,8,CUST-00735,Sneha Iyer,0.4,0,Male,2,0,1,0,0,0,0,0,1
+Standard,Delhi,2025-05-14,8144394546,42,110001,3638.12,14,rhea.sharma.reddy751@example.com,12,CUST-00751,Rhea Sharma Reddy,0.048,1,Male,4,1,0,0,1,0,0,0,0
+Basic,Bengaluru,2022-06-14,9267602926,43,560001,1756.03,57,meera.verma527@mail.in,8,CUST-00527,Meera Verma,0.213,1,Female,2,0,0,0,0,0,0,0,0
+Basic,Delhi,2024-05-15,8609144970,43,110001,3874.75,19,ishita.joshi683@proton.me,15,CUST-00683,Unknown,0.12,0,Female,2,1,0,0,0,0,0,1,1
+Standard,Bengaluru,2024-10-22,9645769948,69,560001,3960.93,10,kritika.hegde.bhat1102@mail.in,17,CUST-01102,Kritika Hegde Bhat,0.15,0,Male,5,0,0,0,0,0,0,0,0
+Basic,Delhi,2024-05-22,6371864497,70,110001,794.53,32,priya.singh.hegde873@proton.me,7,CUST-00873,Unknown,0.208,0,Male,2,0,0,0,0,0,0,1,0
+Basic,Bengaluru,2025-01-24,8232069920,31,560001,1976.1,119,siddharth.menon597@mail.in,9,CUST-00597,Unknown,0.358,0,Male,2,0,0,0,0,0,0,1,0
+Standard,Delhi,2024-09-30,8581195183,42,110001,5626.5,130,arpita.shetty.singh428@proton.me,26,CUST-00428,Arpita Shetty Singh,0.327,1,Male,2,0,0,0,0,0,0,0,1
+Standard,Bengaluru,2024-08-25,8446733935,45,560001,5220.39,130,sanya.nair340@gmail.com,26,CUST-00340,Sanya Nair,0.25,1,Male,3,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-09-11,8197584065,47,560001,4218.24,130,anirudh.srinivasan1163@proton.me,21,CUST-01163,Anirudh Srinivasan,0.368,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-09-30,8504968662,41,110001,1530.86,130,arpita.singh81@example.com,9,CUST-00081,Arpita Singh,0.098,1,Male,2,0,0,0,0,1,0,0,1
+Basic,Delhi,2022-05-07,6970787669,60,110001,1494.31,112,abhishek.rao138@proton.me,13,CUST-00138,Abhishk Rao,0.4,0,Female,2,1,0,0,0,0,0,0,1
+Basic,Bengaluru,2022-05-15,9305384454,59,560001,1546.48,41,soham.gowda274@outlook.com,16,CUST-00274,Soham Gowda,0.28,0,Male,4,0,0,0,0,0,0,0,0
+Premium,Pune,2022-03-15,9556290440,46,411001,9271.51,45,sahana.hegde.desai888@proton.me,30,CUST-00888,Sahana Hegde Desai,0.084,1,Female,3,0,1,0,0,0,0,0,1
+Basic,Hyderabad,2025-03-23,6983223056,19,500001,1149.02,130,harsh.singh391@example.com,12,CUST-00391,Harsh Singh,0.317,0,Male,3,0,0,0,0,0,0,0,0
+Premium,Mumbai,2025-02-21,8471215165,47,400001,6124.11,60,meera.shetty748@proton.me,17,CUST-00748,Meera Shetty,0.129,1,Male,2,0,0,0,1,0,0,0,0
+Standard,Delhi,2024-03-17,9335184174,42,110001,3530.23,33,lohith.nair833@proton.me,16,CUST-00833,Lohith Nair,0.051,1,Female,2,0,0,0,1,0,0,0,0
+Standard,Bengaluru,2023-05-20,7004430065,69,560001,4804.05,35,arjun.desai180@gmail.com,13,CUST-00180,Arjun Desai,0.048,0,Other,1,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2024-02-17,9988591792,23,560001,9226.54,20,zoya.desai.gowda298@proton.me,30,CUST-00298,Zoya Desai Gowda,0.128,1,Female,2,0,0,0,0,0,0,0,0
+Basic,Chennai,2024-12-29,6172009259,41,600001,1142.34,69,madhav.agarwal.gupta672@mail.in,6,CUST-00672,Madhav Agarwal Gupta,0.372,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-06-20,7325939273,38,560001,3556.75,24,lohith.desai169@outlook.com,16,CUST-00169,Lohith Desai,0.07,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2023-04-21,9372112467,61,380001,1960.52,16,aditya.shetty320@gmail.com,11,CUST-00320,Aditya Shetty,0.182,1,Female,5,0,0,0,0,0,0,0,0
+Standard,Pune,2022-02-28,6722724180,36,411001,4325.92,75,gaurav.gupta1023@proton.me,15,CUST-01023,Gaurav Gupta,0.193,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Kolkata,2022-03-15,9651753129,24,700001,1463.5,20,anjali.shetty445@gmail.com,6,CUST-00445,Anjali Shetty,0.249,0,Female,6,0,1,0,0,0,0,0,0
+Standard,Delhi,2023-08-26,7522131747,26,110001,4873.96,53,aditya.verma.menon553@proton.me,19,CUST-00553,Aditya Verma Menon,0.14,0,Female,2,0,0,0,0,0,0,0,1
+Basic,Delhi,2023-11-07,9058500848,25,110001,1125.78,43,nisha.shah.bhat825@gmail.com,9,CUST-00825,Nisha Shah Bhat,0.053,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-05-15,8818663148,71,560001,1622.42,130,saanvi.kumar182@mail.in,9,CUST-00182,Saanvi Kumar,0.29,0,Female,1,1,0,0,0,0,0,0,0
+Basic,Delhi,2022-04-12,6223336529,48,110001,1082.59,20,arpita.menon413@proton.me,8,CUST-00413,Arpita Menon,0.186,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2024-02-25,7825641381,51,500001,2620.12,6,lakshmi.hegde306@example.com,11,CUST-00306,Lakshmi Hegde,0.267,0,Female,3,0,0,0,0,0,1,0,0
+Premium,Bengaluru,2022-01-30,8228922240,47,560001,2926.85,2,nisha.shah435@gmail.com,11,CUST-00435,Nisha Shah,0.376,0,Female,3,0,0,0,1,0,0,0,0
+Basic,Delhi,2023-11-02,7935234605,48,110001,3042.45,39,charan.hegde248@proton.me,30,CUST-00248,Charan Hegde,0.196,1,Male,2,1,0,0,1,0,0,0,1
+Basic,Pune,2022-03-15,9808877909,51,411001,1434.01,33,aarav.bhat1017@mail.in,9,CUST-01017,Aarav Bhat,0.158,0,Male,4,0,1,0,0,0,0,0,0
+Premium,Bengaluru,2022-05-11,8185414684,40,560001,7257.26,44,bhavna.desai.srinivasan732@mail.in,20,CUST-00732,Bhavna Desai Srinivasan,0.12,1,Female,2,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2022-04-04,8027761874,32,380001,1009.48,38,anirudh.chandra291@example.com,12,CUST-00291,Anirudh Chandra,0.161,0,Male,6,0,0,0,0,0,0,0,0
+Standard,Pune,2024-07-21,8292231819,38,411001,3557.34,130,lohith.singh.chandra584@outlook.com,11,CUST-00584,Unknown,0.168,1,Female,4,0,0,0,0,0,0,1,0
+Basic,Chennai,2022-03-15,7835012875,48,600001,1530.86,35,kabir.kumar174@outlook.com,2,CUST-00174,Kabir Kumar,0.232,0,Female,2,0,1,0,1,1,0,0,0
+Basic,Bengaluru,2022-03-15,8190229589,58,560001,1738.85,97,harsh.mehta648@proton.me,6,CUST-00648,Harsh Mehta,0.119,1,Male,1,0,1,0,0,0,0,0,0
+Basic,Bengaluru,2022-03-15,9504817973,38,560001,1548.53,130,anirudh.sharma756@example.com,5,CUST-00756,Anirudh Sharma,0.269,0,Female,0,0,1,0,0,0,0,0,0
+Basic,Pune,2024-06-08,7132561948,50,411001,1293.72,42,sahana.gowda74@outlook.com,12,CUST-00074,Sahana Gowda,0.165,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Delhi,2023-05-27,9443134957,48,110001,3108.12,59,shreya.reddy.verma1159@outlook.com,12,CUST-01159,Unknown,0.092,1,Male,4,1,0,0,1,0,0,1,0
+Premium,Hyderabad,2024-07-05,9942800413,38,500001,6129.98,79,arjun.rao105@gmail.com,26,CUST-00105,Arjun Rao,0.341,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-03-16,6974191087,55,400001,1251.76,32,aarav.joshi9@outlook.com,11,CUST-00009,Aarav Joshi,0.227,0,Female,4,1,0,0,0,0,0,0,0
+Standard,Pune,2023-01-02,6250833870,42,411001,3917.7,31,bhavna.iyer220@gmail.com,18,CUST-00220,Bhavna Iyer,0.224,0,Female,3,0,0,0,1,0,0,0,0
+Basic,Delhi,2024-12-05,9535055754,48,110001,1084.2,101,akash.agarwal.nair904@outlook.com,13,CUST-00904,Akash Agarwal Nair,0.169,0,Female,2,0,0,0,1,0,0,0,0
+Premium,Chennai,2024-01-02,9971007414,60,600001,7387.45,53,ayush.rao125@gmail.com,21,CUST-00125,Unknown,0.302,1,Female,4,0,0,0,0,0,0,1,0
+Basic,Mumbai,2022-04-13,9994479341,69,400001,1823.04,45,ayush.srinivasan914@outlook.com,6,CUST-00914,Ayush Srinivasan,0.229,1,Male,4,0,0,0,0,0,0,0,0
+Basic,Mumbai,2025-02-03,6362906577,66,400001,1324.34,19,lohith.kumar.chandra1129@outlook.com,8,CUST-01129,Lohith Kumar Chandra,0.051,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Kolkata,2023-09-18,6136167366,63,700001,2980.22,42,meera.verma.singh1065@gmail.com,15,CUST-01065,Meera Verma Singh,0.144,0,Male,2,0,0,0,0,0,0,0,1
+Standard,Bengaluru,2022-03-15,6226995100,23,560001,4109.11,33,dhruv.gupta920@gmail.com,13,CUST-00920,Dhruv Gupta,0.064,0,Male,2,0,1,0,0,0,0,0,1
+Standard,Pune,2023-11-16,6083035616,45,411001,3561.74,9,vikram.shetty.menon656@example.com,18,CUST-00656,Vikram Shetty Menon,0.032,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-05-16,9419126200,18,560001,1489.34,38,meera.gowda48@proton.me,10,CUST-00048,Meera Gowda,0.235,0,Male,3,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-07-16,7509408438,42,400001,4790.0,15,pranav.patel1018@proton.me,13,CUST-01018,Pranav Patel,0.022,0,Female,1,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2022-08-11,6091976735,55,560001,8273.18,1,siddharth.gupta272@mail.in,27,CUST-00272,Siddharth Gupta,0.079,1,Female,0,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2022-03-15,8689320445,58,380001,1653.86,15,saanvi.chandra279@outlook.com,13,CUST-00279,Saanvi Chandra,0.169,0,Male,3,0,1,0,0,0,0,0,0
+Standard,Kolkata,2023-04-27,8323221651,19,700001,4881.88,44,tanvi.patel.mehta221@example.com,19,CUST-00221,Tanvi Patel Mehta,0.163,0,Male,2,0,0,0,0,0,0,0,1
+Basic,Chennai,2024-11-13,8506912693,72,600001,1600.3,109,arpita.shetty219@outlook.com,11,CUST-00219,Arpita Shetty,0.37,0,Male,2,1,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-03-01,6115162130,23,560001,2547.75,60,divya.singh.singh541@example.com,15,CUST-00541,Divya Singh Singh,0.09,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2023-01-29,7528749824,43,500001,1628.8,10,tanvi.shah50@gmail.com,7,CUST-00050,Tanvi Shah,0.1,0,Male,3,0,0,0,0,0,0,0,0
+Standard,Delhi,2024-11-02,8766902963,36,110001,3771.51,30,rhea.menon.iyer719@outlook.com,19,CUST-00719,Rhea Menon Iyer,0.255,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2024-12-14,8155560531,19,380001,1092.93,2,bhavna.sharma3@proton.me,11,CUST-00003,Bhavna Sharma,0.141,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-08-17,0000000000,47,560001,1554.03,36,divya.menon.chandra501@example.com,9,CUST-00501,Unknown,0.084,0,Female,4,0,0,1,0,0,0,1,0
+Standard,Bengaluru,2022-04-11,0000000000,27,560001,5800.59,27,lakshmi.sharma1190@gmail.com,30,CUST-01190,Lakshmi Sharma,0.251,1,Male,2,0,0,1,0,0,0,0,0
+Standard,Kolkata,2024-06-16,8222840959,41,700001,2698.0,3,rohan.rao880@gmail.com,8,CUST-00880,Rohan Rao,0.209,0,Male,5,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-10-22,8516824785,41,400001,4710.74,0,ayush.menon.rao708@proton.me,22,CUST-00708,Ayush Menon Rao,0.298,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Pune,2022-03-15,9865397347,28,411001,4799.5,9,amit.menon.rao396@example.com,15,CUST-00396,Amit Menon Rao,0.197,0,Female,3,1,1,0,0,0,0,0,0
+Premium,Bengaluru,2024-02-20,8903337193,29,560001,4641.44,9,harsh.patel.hegde422@mail.in,19,CUST-00422,Harsh Patel Hegde,0.4,1,Female,4,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-07-29,7032571008,71,400001,3728.09,34,nikhil.rao.kulkarni776@example.com,13,CUST-00776,Nikhil Rao Kulkarni,0.4,0,Female,2,0,0,0,0,1,0,0,1
+Basic,Chennai,2022-08-12,7882228315,60,600001,1734.51,26,divya.singh374@outlook.com,7,CUST-00374,Divya Singh,0.185,0,Male,2,1,0,0,0,0,0,0,0
+Basic,Chennai,2022-10-05,9953947666,46,600001,1820.91,85,rhea.sharma.chandra627@mail.in,12,CUST-00627,Rhea Sharma Chandra,0.067,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Pune,2023-06-15,8996495775,42,411001,3963.83,55,akash.menon1103@proton.me,17,CUST-01103,Unknown,0.333,1,Male,2,0,0,0,1,0,0,1,0
+Premium,Hyderabad,2024-01-18,7880160171,54,500001,5825.66,5,lakshmi.patel.shetty26@example.com,22,CUST-00026,Lakshmi Patel Shetty,0.29,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2023-05-27,8257192854,58,500001,5332.87,106,nikhil.iyer264@outlook.com,17,CUST-00264,Nikhil Iyer,0.201,0,Female,4,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-02-23,8681620641,48,500001,1430.65,86,madhav.agarwal469@outlook.com,5,CUST-00469,Madhav Agarwal,0.4,1,Male,2,0,0,0,1,0,0,0,0
+Premium,Hyderabad,2025-01-17,7302625202,42,500001,9271.51,87,divya.menon.singh233@proton.me,26,CUST-00233,Divya Menon Singh,0.077,1,Male,3,0,0,0,0,0,0,0,0
+Standard,Delhi,2024-05-19,6265418348,29,110001,3728.09,50,ishita.kulkarni.mehta406@example.com,12,CUST-00406,Ishita Kulkarni Mehta,0.362,0,Male,2,0,0,0,0,1,0,0,0
+Standard,Kolkata,2023-06-25,8110974487,62,700001,2816.55,42,lohith.gowda1194@outlook.com,9,CUST-01194,Lohith Gowda,0.4,1,Female,2,0,0,0,0,0,0,0,0
+Premium,Chennai,2025-05-08,8403865132,53,600001,9271.51,6,sneha.mehta555@gmail.com,30,CUST-00555,Sneha Mehta,0.267,1,Female,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2025-05-30,8217184321,46,560001,4349.27,4,gaurav.kulkarni92@mail.in,15,CUST-00092,Gaurav Kulkarni,0.347,0,Female,5,1,0,0,0,0,0,0,0
+Premium,Bengaluru,2022-04-22,8471113501,21,560001,7774.98,11,shreya.hegde543@proton.me,23,CUST-00543,Shreya Hegde,0.149,1,Female,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-03-02,6842321349,42,560001,3927.51,9,madhav.desai.shah934@outlook.com,19,CUST-00934,Madhav Desai Shah,0.135,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-04-24,6085323743,40,400001,2685.03,4,veda.singh.kumar830@gmail.com,13,CUST-00830,Veda Singh Kumar,0.251,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-08-28,8838812889,42,400001,3797.33,29,dhruv.chandra665@gmail.com,22,CUST-00665,Dhruv Chandra,0.21,0,Male,3,0,0,0,1,0,0,0,0
+Basic,Hyderabad,2022-03-15,9100865945,23,500001,2449.37,24,aditya.shah736@example.com,11,CUST-00736,Aditya Shah,0.037,1,Female,2,0,1,0,0,0,1,0,0
+Basic,Kolkata,2024-10-13,8713893876,21,700001,1871.36,66,tanvi.kapoor1010@gmail.com,11,CUST-01010,Tanvi Kapoor,0.154,1,Female,3,0,0,0,0,0,1,0,0
+Basic,Chennai,2024-02-06,9177983174,48,600001,2062.87,130,rohan.srinivasan328@proton.me,15,CUST-00328,Rohan Srinivasan,0.218,1,Male,1,0,0,0,1,0,0,0,0
+Standard,Delhi,2022-07-20,7529495226,52,110001,3905.21,48,pranav.shetty1184@outlook.com,15,CUST-01184,Pranav Shetty,0.14,1,Male,1,0,0,0,0,0,1,0,0
+Basic,Kolkata,2023-07-24,7687064290,55,700001,1287.78,32,varun.gupta977@mail.in,14,CUST-00977,Varun Gupta,0.044,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-01-20,7093624034,55,560001,3707.76,9,nisha.singh530@gmail.com,17,CUST-00530,Nisha Singh,0.307,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Mumbai,2023-01-20,9782676990,24,400001,1445.32,82,gaurav.sharma1076@example.com,12,CUST-01076,Gaurav Sharma,0.127,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-04-20,9379125019,57,400001,2989.06,65,kavya.menon.shah375@gmail.com,13,CUST-00375,Unknown,0.218,1,Female,0,1,0,0,0,0,0,1,0
+Standard,Delhi,2022-03-16,7900721305,41,110001,4220.04,1,sahana.sharma.mehta379@outlook.com,18,CUST-00379,Sahana Sharma Mehta,0.327,1,Male,3,0,0,0,0,0,0,0,0
+Standard,Kolkata,2023-02-12,9981608366,60,700001,2517.84,4,ishita.nair916@example.com,15,CUST-00916,Ishita Nair,0.285,1,Male,0,0,0,0,0,0,1,0,0
+Premium,Kolkata,2024-04-14,8650560603,28,700001,4247.28,128,kavya.joshi.joshi859@outlook.com,19,CUST-00859,Kavya Joshi Joshi,0.101,0,Male,3,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-09-16,9901134619,43,560001,2611.01,22,nisha.desai565@gmail.com,17,CUST-00565,Nisha Desai,0.186,0,Male,3,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2024-03-01,7393242438,65,500001,3728.09,51,dhruv.menon.singh1043@proton.me,8,CUST-01043,Dhruv Menon Sngh,0.054,0,Female,4,0,0,0,0,1,0,0,0
+Standard,Hyderabad,2024-11-12,7793260282,42,500001,4074.68,16,harsh.joshi.desai1084@outlook.com,11,CUST-01084,Harsh Joshi Desai,0.078,1,Male,5,0,0,0,1,0,0,0,0
+Basic,Chennai,2023-03-27,9596280565,48,600001,1530.86,36,kabir.chandra.shah70@gmail.com,9,CUST-00070,Kabir Chandra Shah,0.045,0,Male,2,0,0,0,1,1,0,0,0
+Premium,Bengaluru,2025-06-30,6050461379,33,560001,8436.62,130,yash.singh.gowda958@proton.me,30,CUST-00958,Yash Singh Gowda,0.242,1,Male,3,0,0,0,0,0,0,0,1
+Standard,Bengaluru,2024-04-29,7959301890,63,560001,3055.26,56,pranav.menon439@outlook.com,15,CUST-00439,Pranav Menon,0.081,0,Female,3,0,0,0,0,0,0,0,0
+Premium,Delhi,2022-05-04,9181823116,68,110001,4655.14,35,zoya.kapoor1173@proton.me,10,CUST-01173,Zoya Kapoor,0.227,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2025-03-30,9642616137,69,560001,1404.83,76,ananya.desai.kumar460@gmail.com,11,CUST-00460,Ananya Desai Kumar,0.16,1,Male,5,0,0,0,0,0,1,0,0
+Basic,Mumbai,2022-03-15,7821202527,45,400001,948.01,18,varun.desai766@example.com,8,CUST-00766,Varun Desai,0.092,1,Female,4,0,1,0,0,0,0,0,0
+Standard,Mumbai,2024-04-02,6959164435,46,400001,4710.82,57,aarav.reddy.shah959@outlook.com,20,CUST-00959,Aarav Reddy Shah,0.359,1,Female,1,0,0,0,0,0,0,0,0
+Standard,Chennai,2022-02-12,7041902825,68,600001,3432.17,48,lohith.hegde1064@outlook.com,11,CUST-01064,Lohith Hegde,0.249,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-06-02,9083694426,27,560001,1859.39,62,charan.shetty.mehta657@mail.in,12,CUST-00657,Unknown,0.162,0,Female,5,0,0,0,0,0,0,1,0
+Standard,Chennai,2025-06-09,8775816346,34,600001,3532.67,4,kiran.kulkarni487@mail.in,15,CUST-00487,Kiran Kulkari,0.082,0,Male,1,0,0,0,0,0,1,0,0
+Basic,Hyderabad,2022-08-01,7960892663,66,500001,1530.86,69,rohan.hegde276@example.com,21,CUST-00276,Rohan Hegde,0.332,0,Female,2,1,0,0,0,1,0,0,0
+Basic,Hyderabad,2025-01-12,8502143865,22,500001,2570.71,92,tanvi.agarwal193@proton.me,13,CUST-00193,Tanvi Agarwal,0.083,0,Male,4,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-12-25,9058153688,26,110001,1400.64,10,aditya.rao209@outlook.com,10,CUST-00209,Aditya Rao,0.09,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-03-15,7208610271,39,400001,1205.28,16,zoya.gupta.chandra341@example.com,11,CUST-00341,Zoya Gupta Chandra,0.122,0,Female,3,0,1,0,0,0,1,0,0
+Basic,Hyderabad,2025-03-20,7795712015,25,500001,859.72,75,anjali.nair312@mail.in,12,CUST-00312,Anjali Nair,0.052,1,Male,4,1,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-10-17,7274641454,36,560001,3728.09,25,vikram.verma.bhat950@gmail.com,18,CUST-00950,Vikram Verma Bhat,0.35,0,Male,3,0,0,0,0,1,0,0,0
+Standard,Mumbai,2022-03-15,6773504224,64,400001,3310.15,52,devika.rao117@mail.in,14,CUST-00117,Devika Rao,0.341,1,Female,3,0,1,0,0,0,0,0,0
+Premium,Hyderabad,2025-03-31,6957826102,25,500001,8234.85,53,rahul.kapoor285@gmail.com,24,CUST-00285,Rahul Kapoor,0.266,1,Male,2,0,0,0,0,0,0,0,0
+Standard,Pune,2023-12-15,8876777395,28,411001,2807.63,49,madhav.shah96@example.com,14,CUST-00096,Madhav Shah,0.4,1,Female,2,0,0,0,0,0,0,0,0
+Premium,Pune,2023-10-29,6932110497,42,411001,5959.48,11,anjali.agarwal1087@mail.in,15,CUST-01087,Anjali Agarwal,0.261,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Delhi,2023-02-07,6966254945,48,110001,1929.63,51,priya.iyer.sharma57@mail.in,11,CUST-00057,Priya Iyer Sharma,0.298,0,Female,3,0,0,0,1,0,0,0,0
+Premium,Kolkata,2024-07-11,6972029288,53,700001,64.33,0,abhishek.desai206@example.com,25,CUST-00206,Abhishek Desai,0.383,1,Male,2,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-12-12,9958722944,57,400001,3166.98,1,nikhil.nair828@proton.me,17,CUST-00828,Nikhil Nair,0.07,1,Female,2,0,0,0,0,0,0,0,1
+Standard,Mumbai,2025-03-13,6143616000,57,400001,4208.23,9,saurabh.kumar.shah1162@mail.in,17,CUST-01162,Saurabh Kumar Shah,0.253,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-01-25,7451850802,44,560001,1530.86,23,arjun.nair.singh844@outlook.com,11,CUST-00844,Unknown,0.167,0,Female,6,0,0,0,0,1,1,1,0
+Basic,Hyderabad,2022-07-23,7758379068,71,500001,1409.18,6,yash.joshi.chandra447@mail.in,10,CUST-00447,Yash Joshi Chandra,0.141,0,Female,3,0,0,0,0,0,0,0,0
+Premium,Chennai,2024-10-04,9673632460,24,600001,8291.47,2,aisha.menon.srinivasan1167@mail.in,25,CUST-01167,Aisha Menon Srinivasan,0.31,1,Male,4,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-11-04,7273995492,37,400001,4355.81,58,ayush.chandra.iyer211@example.com,14,CUST-00211,Ayush Chandra Iyer,0.237,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-04-30,8538460904,40,400001,1112.41,39,rhea.chandra.srinivasan729@outlook.com,14,CUST-00729,Rhea Chandra Srinivasan,0.179,1,Female,3,1,0,0,0,0,0,0,0
+Standard,Pune,2025-03-03,8919787685,42,411001,3673.1,9,arpita.rao804@outlook.com,9,CUST-00804,Arpita Rao,0.119,0,Male,1,0,0,0,1,0,0,0,0
+Standard,Delhi,2024-04-24,9854829659,42,110001,2473.59,75,priya.nair.hegde1063@proton.me,16,CUST-01063,Priya Nair Hegde,0.175,1,Female,5,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-07-17,9571543809,68,560001,4359.27,0,sneha.kumar538@proton.me,17,CUST-00538,Unknown,0.168,1,Female,4,0,0,0,0,0,0,1,0
+Basic,Pune,2023-11-17,6111369415,60,411001,1497.94,9,lakshmi.hegde.sharma643@proton.me,9,CUST-00643,Lakshmi Hegde Sharma,0.154,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Pune,2023-09-29,8998764388,31,411001,3728.09,71,kiran.rao90@gmail.com,20,CUST-00090,Kiran Rao,0.19,1,Female,1,0,0,0,0,1,0,0,0
+Standard,Mumbai,2022-12-23,8555942594,36,400001,4202.65,12,ishita.iyer.sharma380@gmail.com,21,CUST-00380,Ishita Iyer Sharma,0.266,1,Female,6,0,0,0,0,0,0,0,0
+Premium,Kolkata,2025-06-06,8171979713,38,700001,7578.72,41,arpita.patel400@gmail.com,12,CUST-00400,Arpita Patel,0.206,0,Male,0,0,0,0,0,0,0,0,0
+Premium,Delhi,2023-01-02,7827579399,53,110001,8405.65,9,aditya.agarwal699@outlook.com,24,CUST-00699,Aditya Agarwal,0.114,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Chennai,2024-10-08,6893106963,70,600001,2256.82,12,rahul.singh14@outlook.com,13,CUST-00014,Rahul Singh,0.341,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-02-07,8570994139,59,110001,1546.11,27,devika.chandra600@gmail.com,21,CUST-00600,Devika Chandra,0.214,0,Male,2,1,0,0,0,0,0,0,0
+Standard,Ahmedabad,2024-11-30,6326612521,42,380001,4676.32,22,soham.singh.verma972@mail.in,15,CUST-00972,Soham Singh Verma,0.098,0,Female,2,0,0,0,1,0,0,0,0
+Premium,Mumbai,2024-09-13,7985082515,51,400001,7648.7,34,saurabh.shah.kulkarni189@outlook.com,25,CUST-00189,Saurabh Shah Kulkarni,0.076,1,Male,1,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2023-09-14,6906796996,24,380001,2100.31,87,lakshmi.menon1040@gmail.com,10,CUST-01040,Lakshmi Menon,0.285,1,Female,1,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-09-08,8813631270,30,400001,3728.09,119,lohith.desai.srinivasan1188@proton.me,18,CUST-01188,Lohith Desai Srinivasan,0.135,1,Female,4,0,0,0,0,1,0,0,0
+Basic,Mumbai,2022-03-15,8143248464,67,400001,1277.06,58,aditya.singh.singh673@proton.me,9,CUST-00673,Aditya Singh Singh,0.184,0,Male,0,0,1,0,0,0,0,0,0
+Basic,Chennai,2022-08-31,9974212080,67,600001,1783.54,27,sanya.gupta.gupta1@example.com,12,CUST-00001,Sanya Gupta Gupta,0.184,0,Female,2,0,0,0,0,0,0,0,0
+Premium,Ahmedabad,2024-05-06,9542690758,65,380001,6913.42,0,vikram.singh202@mail.in,24,CUST-00202,Vikram Singh,0.124,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Chennai,2024-02-11,8580756828,62,600001,2389.59,26,saurabh.kulkarni580@gmail.com,12,CUST-00580,Saurabh Kulkarni,0.058,0,Male,4,0,0,0,0,0,0,0,0
+Basic,Mumbai,2023-10-08,9822941797,27,400001,9271.51,9,ishita.desai.kapoor1072@mail.in,7,CUST-01072,Ishita Desai Kapoor,0.223,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Delhi,2024-11-29,9717081472,59,110001,499.0,71,saanvi.singh855@gmail.com,6,CUST-00855,Saanvi Singh,0.335,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-03-08,7844365826,59,400001,1332.5,40,gaurav.hegde655@gmail.com,6,CUST-00655,Gaurav Hgde,0.074,0,Male,2,0,0,0,0,0,0,0,1
+Basic,Delhi,2024-05-29,6026058134,37,110001,2243.9,25,siddharth.iyer.joshi278@proton.me,16,CUST-00278,Siddharth Iyer Joshi,0.11,0,Female,5,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-02-26,7744729843,69,560001,1608.23,14,samarth.reddy.chandra244@outlook.com,4,CUST-00244,Samarth Reddy Chandra,0.122,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Delhi,2023-11-30,6396913703,74,110001,3728.09,7,ishita.gupta571@example.com,13,CUST-00571,Ishita Gupta,0.135,0,Female,0,0,0,0,0,1,0,0,0
+Basic,Bengaluru,2022-06-25,9642153953,37,560001,783.12,35,amit.joshi.nair717@mail.in,11,CUST-00717,Amit Joshi Nair,0.153,0,Male,0,0,0,0,0,0,1,0,0
+Basic,Mumbai,2022-04-05,6602067707,52,400001,1999.73,32,lakshmi.kulkarni1148@proton.me,11,CUST-01148,Lakshmi Kulkarni,0.266,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-01-28,8421256649,73,560001,3918.32,33,charan.gupta.desai973@proton.me,9,CUST-00973,Charan Gupta Desai,0.163,1,Male,4,1,0,0,0,0,0,0,0
+Basic,Hyderabad,2024-04-26,7773430511,46,500001,1347.15,20,dhruv.kapoor.gupta166@example.com,15,CUST-00166,Unknown,0.157,0,Female,2,0,0,0,0,0,0,1,0
+Premium,Bengaluru,2024-01-17,7369449501,20,560001,5373.34,43,nisha.agarwal768@proton.me,24,CUST-00768,Nisha Agarwal,0.141,0,Male,1,0,0,0,0,0,1,0,0
+Basic,Bengaluru,2025-05-29,8573655546,59,560001,1452.53,11,veda.mehta273@proton.me,14,CUST-00273,Veda Mehta,0.202,0,Female,0,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-06-23,8209480629,52,560001,2989.73,91,harsh.joshi900@gmail.com,8,CUST-00900,Harsh Joshi,0.387,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2024-02-01,9513270879,18,500001,3766.34,31,ishita.singh507@mail.in,9,CUST-00507,Ishita Singh,0.051,1,Male,2,0,0,0,0,0,0,0,1
+Premium,Chennai,2023-07-02,6023735906,44,600001,7234.8,17,aditya.desai1001@example.com,24,CUST-01001,Aditya Desai,0.203,1,Female,6,0,0,0,0,1,0,0,0
+Basic,Mumbai,2023-03-08,6409483931,48,400001,1978.91,51,samarth.singh.singh382@mail.in,14,CUST-00382,Samarth Singh Singh,0.315,1,Female,2,0,0,0,1,0,0,0,0
+Basic,Delhi,2023-06-02,9551556660,68,110001,859.22,60,priya.gowda824@outlook.com,10,CUST-00824,Priya Gowda,0.194,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-03-05,9432588297,48,500001,1399.02,118,pooja.iyer.desai1113@proton.me,11,CUST-01113,Unknown,0.219,0,Female,3,0,0,0,1,0,0,1,0
+Standard,Delhi,2024-03-02,8426163576,30,110001,4399.19,9,soham.shetty1116@example.com,19,CUST-01116,Soham Shetty,0.28,0,Other,0,0,0,0,0,0,0,0,0
+Basic,Pune,2022-03-15,9649479213,67,411001,2090.8,130,pranav.srinivasan366@example.com,8,CUST-00366,Pranav Srinivasan,0.169,1,Female,1,0,1,0,0,0,0,0,0
+Standard,Chennai,2024-09-13,6563499082,51,600001,3460.32,11,varun.mehta994@outlook.com,12,CUST-00994,Varun Mehta,0.177,1,Female,5,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-09-23,6133048624,42,400001,3637.67,12,rahul.joshi1038@proton.me,9,CUST-01038,Rahul Joshi,0.055,1,Female,4,0,0,0,1,0,0,0,0
+Premium,Hyderabad,2024-05-13,9543001370,20,500001,9271.51,14,lohith.shah513@proton.me,25,CUST-00513,Lohith Shah,0.065,1,Female,3,0,0,0,0,0,0,0,1
+Standard,Mumbai,2022-07-28,8353790284,31,400001,4994.06,47,aarav.reddy.chandra40@gmail.com,17,CUST-00040,Aarav Reddy Chandra,0.147,1,Male,5,0,0,0,0,0,0,0,0
+Standard,Ahmedabad,2022-03-15,8578552080,73,380001,3256.09,91,ayush.nair.menon348@proton.me,15,CUST-00348,Ayush Nair Menon,0.106,1,Male,4,0,1,0,0,0,0,0,0
+Premium,Chennai,2022-04-18,6697154862,51,600001,6035.53,2,aarav.chandra1082@mail.in,17,CUST-01082,Aarav Chandra,0.219,1,Male,3,0,0,0,0,0,0,0,0
+Standard,Ahmedabad,2025-05-22,8800214335,36,380001,4287.99,102,amit.hegde.bhat725@gmail.com,18,CUST-00725,Unknown,0.216,0,Female,1,0,0,0,0,0,0,1,0
+Basic,Chennai,2024-11-13,8039571046,67,600001,1530.86,23,ayush.kapoor171@example.com,10,CUST-00171,Ayush Kapoor,0.362,0,Female,2,0,0,0,0,1,0,0,1
+Basic,Hyderabad,2023-11-03,8221431961,44,500001,2623.0,130,anjali.singh1182@mail.in,11,CUST-01182,Anjali Singh,0.049,1,Male,2,1,0,0,0,0,0,0,1
+Basic,Ahmedabad,2022-07-24,6529037697,63,380001,1398.14,25,charan.rao205@gmail.com,10,CUST-00205,Charan Rao,0.215,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-07-10,8799695843,49,400001,3728.09,66,arpita.reddy540@gmail.com,17,CUST-00540,Arpita Reddy,0.112,1,Male,5,0,0,0,0,1,0,0,0
+Standard,Hyderabad,2025-05-23,6741596245,42,500001,2846.84,44,arpita.kulkarni134@outlook.com,12,CUST-00134,Arpita Kulkarni,0.183,0,Male,1,0,0,0,1,0,0,0,0
+Premium,Pune,2024-04-07,8628555108,64,411001,7276.03,11,aarav.shetty531@example.com,25,CUST-00531,Aarav Shetty,0.235,0,Female,5,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-06-26,8920918389,56,400001,1129.48,3,rhea.reddy242@mail.in,9,CUST-00242,Unknown,0.194,0,Male,2,0,0,0,0,0,0,1,0
+Basic,Hyderabad,2023-05-02,6926084676,32,500001,5578.62,24,gaurav.menon.bhat749@outlook.com,24,CUST-00749,Gaurav Menon Bhat,0.4,1,Male,6,1,0,0,0,0,0,0,0
+Premium,Bengaluru,2022-10-20,6804768318,66,560001,8009.87,130,saurabh.desai954@outlook.com,24,CUST-00954,Saurabh Desai,0.239,1,Female,1,0,0,0,0,0,1,0,0
+Basic,Mumbai,2024-03-03,6205816630,31,400001,1530.86,2,nikhil.agarwal.verma198@proton.me,10,CUST-00198,Nikhil Agarwal Verma,0.143,1,Female,5,0,0,0,0,1,0,0,0
+Basic,Mumbai,2022-04-27,7114162658,37,400001,1689.5,53,kabir.desai.singh999@outlook.com,17,CUST-00999,Kabir Desai Singh,0.102,0,Male,3,0,0,0,0,0,0,0,0
+Premium,Ahmedabad,2024-01-14,9188929097,45,380001,5216.81,13,arpita.mehta267@mail.in,22,CUST-00267,Arpita Mehta,0.097,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-12-02,9698941363,55,560001,2336.6,2,anjali.bhat461@example.com,7,CUST-00461,Anjali Bhat,0.034,0,Female,4,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2022-11-07,7262008103,48,500001,3728.09,4,aarav.kumar.srinivasan122@mail.in,13,CUST-00122,Aarav Kumar Srinivasan,0.084,1,Female,2,0,0,0,0,1,0,0,0
+Basic,Mumbai,2023-07-14,8971842281,23,400001,1487.14,90,akash.singh.iyer168@proton.me,13,CUST-00168,Akash Singh Iyer,0.294,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-01-29,7023423184,22,560001,1386.72,75,rohan.gowda864@outlook.com,12,CUST-00864,Rohan Gowda,0.315,0,Male,2,0,0,0,0,0,0,0,1
+Basic,Delhi,2024-07-06,6778951634,54,110001,1303.27,87,pranav.hegde.sharma510@gmail.com,11,CUST-00510,Pranav Hegde Sharma,0.273,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Mumbai,2023-06-06,7417489955,27,400001,5383.51,130,rahul.singh.menon1066@example.com,11,CUST-01066,Rahul Singh Menon,0.06,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2022-06-27,9001349915,44,380001,1290.07,7,charan.singh71@example.com,11,CUST-00071,Charan Singh,0.183,0,Other,0,0,0,0,0,0,0,0,0
+Basic,Chennai,2025-01-24,9953248764,54,600001,1389.74,25,gaurav.kapoor.chandra372@mail.in,8,CUST-00372,Gaurav Kapoor Chandra,0.163,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Kolkata,2023-05-07,8984820134,70,700001,1292.0,28,meera.shetty.srinivasan78@proton.me,8,CUST-00078,Meera Shetty Srinivasan,0.026,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Chennai,2022-02-15,7767654281,71,600001,1037.4,1,lakshmi.gowda.sharma559@outlook.com,12,CUST-00559,Lakshmi Gowda Sharma,0.127,1,Male,0,0,0,0,0,0,0,0,0
+Basic,Pune,2022-03-11,9470287166,37,411001,1346.99,10,sneha.sharma907@mail.in,9,CUST-00907,Sneha Sharma,0.4,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Delhi,2025-02-21,6869611607,58,110001,4431.72,63,saanvi.gupta339@outlook.com,19,CUST-00339,Saanvi upta,0.167,1,Male,2,1,0,0,0,0,0,0,0
+Basic,Delhi,2024-08-28,7988019601,49,110001,1534.42,130,ayush.chandra809@outlook.com,6,CUST-00809,Ayush Chandra,0.046,0,Male,4,0,0,0,0,0,0,0,0
+Standard,Delhi,2023-06-28,8232414336,74,110001,3482.83,1,zoya.reddy518@proton.me,20,CUST-00518,Zoya Reddy,0.077,0,Male,0,0,0,0,0,0,0,0,0
+Basic,Kolkata,2025-06-11,6971707738,50,700001,1332.67,22,zoya.menon175@gmail.com,10,CUST-00175,Zoya Menon,0.271,0,Male,2,0,0,0,0,0,0,0,1
+Basic,Bengaluru,2023-03-01,8280011070,21,560001,1479.98,33,zoya.mehta165@gmail.com,10,CUST-00165,Zoya Mehta,0.143,0,Female,2,0,0,0,0,0,0,0,0
+Premium,Mumbai,2023-11-18,8076576957,75,400001,7512.58,55,sahana.kulkarni.bhat967@mail.in,23,CUST-00967,Sahana Kulkarni Bhat,0.075,1,Male,1,0,0,0,0,0,0,0,0
+Premium,Chennai,2022-03-15,8632951672,30,600001,7234.8,3,saurabh.kulkarni.joshi1028@proton.me,24,CUST-01028,Saurabh Kulkarni Joshi,0.355,1,Female,3,0,1,0,0,1,1,0,1
+Basic,Mumbai,2023-09-21,7734606869,35,400001,1530.86,3,nisha.shah.kapoor737@mail.in,11,CUST-00737,Nisha Shah Kapoor,0.251,0,Female,5,0,0,0,0,1,0,0,0
+Basic,Mumbai,2023-09-15,8687916346,65,400001,649.41,10,zoya.gowda990@gmail.com,10,CUST-00990,Zoya Gowda,0.119,0,Female,3,0,0,0,0,0,0,0,0
+Standard,Ahmedabad,2022-05-21,7118087652,34,380001,3251.93,65,amit.shah718@proton.me,10,CUST-00718,Amit Shah,0.133,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Delhi,2024-04-11,9562377095,57,110001,7236.41,27,meera.kapoor649@outlook.com,27,CUST-00649,Meer Kapoor,0.175,1,Male,2,1,0,0,0,0,0,0,0
+Basic,Delhi,2022-03-15,8717807804,38,110001,1421.53,59,bhavna.mehta839@outlook.com,7,CUST-00839,Bhavna Mehta,0.088,0,Male,3,0,1,0,0,0,0,0,0
+Standard,Delhi,2022-01-24,8488731752,56,110001,4837.92,65,madhav.hegde722@mail.in,14,CUST-00722,Madhav Hegde,0.326,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-03-13,7151354699,48,560001,1132.47,45,pranav.joshi412@mail.in,12,CUST-00412,Pranav Joshi,0.309,0,Male,3,0,0,0,1,0,0,0,0
+Standard,Kolkata,2024-08-05,9040824559,49,700001,3507.43,29,samarth.mehta1151@example.com,16,CUST-01151,Samarth Mehta,0.201,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Chennai,2024-02-13,8170797997,39,600001,4466.47,0,priya.desai.rao742@mail.in,15,CUST-00742,Priya Desai Rao,0.22,1,Male,4,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2024-12-02,7870924329,48,500001,1703.9,12,saanvi.kapoor333@proton.me,8,CUST-00333,Saanvi Kapoor,0.261,0,Male,3,0,0,0,1,0,0,0,0
+Basic,Bengaluru,2024-07-02,8079634505,36,560001,1470.06,90,divya.iyer.singh124@outlook.com,7,CUST-00124,Divya Iyer Singh,0.12,1,Other,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2025-02-23,9266680920,22,560001,1165.6,48,rahul.chandra.nair991@example.com,8,CUST-00991,Rahul Chandra Nair,0.039,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-04-02,8732718519,53,400001,1138.24,24,bhavna.kapoor800@gmail.com,8,CUST-00800,Bhavna Kapoor,0.059,1,Female,3,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-07-21,8113812131,23,400001,4096.87,64,harsh.rao19@outlook.com,11,CUST-00019,Harsh Rao,0.266,1,Male,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-06-25,6349844319,50,560001,3189.68,6,yash.agarwal.chandra883@proton.me,12,CUST-00883,Yash Agarwal Chandra,0.288,0,Female,6,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2025-04-30,6331065966,58,560001,3092.26,3,kritika.shetty82@mail.in,13,CUST-00082,Kritika Shetty,0.157,0,Female,3,1,0,0,0,0,0,0,0
+Premium,Hyderabad,2024-01-17,7838890490,23,500001,7234.8,27,priya.mehta43@proton.me,30,CUST-00043,Priya Mehta,0.191,1,Male,2,0,0,0,0,1,0,0,0
+Basic,Ahmedabad,2022-03-15,7764199441,42,380001,1804.14,27,aditya.mehta442@mail.in,12,CUST-00442,Aditya Mehta,0.284,1,Female,6,0,1,0,0,0,0,0,0
+Standard,Chennai,2024-11-18,9147361257,54,600001,3588.64,1,kabir.joshi218@proton.me,22,CUST-00218,Kabir Joshi,0.29,0,Female,4,0,0,0,0,0,0,0,0
+Standard,Delhi,2024-11-16,8492246905,19,110001,9271.51,2,zoya.srinivasan336@example.com,15,CUST-00336,Zoya Srinivasan,0.092,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Pune,2022-06-14,7001663636,48,411001,1530.86,80,samarth.hegde399@outlook.com,11,CUST-00399,Samarth Hegde,0.301,1,Male,2,0,0,0,1,1,0,0,0
+Basic,Mumbai,2022-03-28,7831712901,75,400001,1004.81,23,shreya.agarwal132@mail.in,10,CUST-00132,Shreya Agarwal,0.06,0,Female,5,0,0,0,0,0,0,0,0
+Standard,Pune,2023-05-06,9764596344,72,411001,3728.09,31,anjali.gowda.shetty679@outlook.com,16,CUST-00679,Anjali Gowda Shetty,0.276,0,Male,1,0,0,0,0,1,0,0,0
+Basic,Ahmedabad,2022-01-26,9471303134,26,380001,822.7,32,devika.gupta.patel490@gmail.com,5,CUST-00490,Unknown,0.289,0,Female,2,0,0,0,0,0,0,1,0
+Basic,Bengaluru,2023-01-15,8616424331,37,560001,1355.97,4,yash.kulkarni.mehta421@example.com,10,CUST-00421,Yash Kulkarni Mehta,0.162,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2023-03-04,9270006817,59,560001,8055.48,7,aarav.rao816@example.com,24,CUST-00816,Aarav Rao,0.25,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-09-13,6932886804,48,400001,1416.29,68,yash.kapoor852@mail.in,9,CUST-00852,Yash Kapoor,0.195,0,Female,4,0,0,0,1,0,0,0,0
+Standard,Hyderabad,2023-07-21,6315574639,47,500001,4357.8,88,nisha.gowda240@gmail.com,19,CUST-00240,Unknown,0.4,0,Female,0,0,0,0,0,0,0,1,0
+Basic,Mumbai,2022-03-15,7088749417,65,400001,2010.43,1,amit.rao465@gmail.com,10,CUST-00465,Amit Rao,0.109,0,Female,4,0,1,0,0,0,0,0,0
+Basic,Kolkata,2024-08-10,9236604633,56,700001,1606.61,2,ishita.rao378@proton.me,13,CUST-00378,Ishita Rao,0.4,0,Male,2,1,0,0,0,0,0,0,0
+Standard,Delhi,2023-11-09,6073515984,54,110001,3867.25,15,akash.mehta.iyer803@proton.me,14,CUST-00803,Akash Mehta Iyer,0.221,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-01-07,7342704475,42,400001,3728.09,42,lakshmi.verma701@example.com,17,CUST-00701,Lakshmi Verma,0.357,0,Female,3,0,0,0,1,1,0,0,0
+Standard,Bengaluru,2022-09-20,8457150363,45,560001,3299.24,92,saurabh.kulkarni.hegde55@gmail.com,16,CUST-00055,Saurabh Kulkarni Hegde,0.27,1,Female,6,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2022-05-22,6767458031,46,500001,4536.8,55,nisha.verma108@proton.me,16,CUST-00108,Nisha Verma,0.229,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-05-28,6005355294,35,560001,2540.27,3,kiran.verma662@mail.in,19,CUST-00662,Kiran Verma,0.11,0,Female,1,0,0,0,0,0,0,0,0
+Premium,Mumbai,2022-11-11,8008500262,29,400001,6443.73,11,soham.iyer.kumar54@outlook.com,26,CUST-00054,Soham Iyer Kumar,0.366,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-10-06,6221442026,61,400001,2120.81,69,ishita.kapoor986@example.com,11,CUST-00986,Ishita Kapoor,0.089,0,Male,0,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2023-11-08,6252662853,67,560001,6732.92,32,kiran.nair397@mail.in,24,CUST-00397,Kiran Nair,0.22,1,Female,3,0,0,0,0,0,0,0,0
+Standard,Delhi,2025-03-29,7218427379,61,110001,3022.59,0,vikram.gupta.patel652@mail.in,20,CUST-00652,Vikram Gupta Patel,0.173,1,Male,4,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-03-04,8550422537,34,400001,2268.57,32,zoya.kulkarni.menon230@gmail.com,18,CUST-00230,Zoya Kulkarni Menon,0.304,0,Male,3,1,0,0,0,0,0,0,0
+Basic,Hyderabad,2024-06-14,7131659254,22,500001,1497.02,99,tanvi.gowda.sharma619@outlook.com,10,CUST-00619,Tanvi Gowda Sharma,0.354,0,Female,0,0,0,0,0,0,0,0,0
+Standard,Pune,2024-12-06,6424562913,54,411001,3816.69,30,devika.iyer95@gmail.com,15,CUST-00095,Devika Iyer,0.326,1,Female,3,0,0,0,0,0,1,0,0
+Basic,Mumbai,2022-03-15,8165896292,72,400001,968.76,113,pranav.chandra.shah350@gmail.com,8,CUST-00350,Pranav Chandra Shah,0.022,1,Male,2,0,1,0,0,0,0,0,0
+Standard,Ahmedabad,2023-10-19,9729180338,19,380001,5378.93,31,zoya.agarwal832@mail.in,22,CUST-00832,Zoya Agarwal,0.2,1,Female,6,0,0,0,0,0,0,0,0
+Standard,Pune,2023-05-22,9829777733,43,411001,3124.98,130,divya.kumar324@outlook.com,15,CUST-00324,Divya Kumar,0.016,1,Female,6,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-10-27,9849684980,28,560001,3498.46,63,nikhil.sharma2@mail.in,11,CUST-00002,Nikhil Sharma,0.028,0,Female,4,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-03-11,7232537131,32,400001,1575.78,3,meera.shetty.gupta975@gmail.com,10,CUST-00975,Meera Shetty Gupta,0.291,0,Female,2,0,0,0,0,0,0,0,1
+Basic,Mumbai,2024-10-13,6139973991,62,400001,2389.62,5,siddharth.kulkarni.desai1090@gmail.com,9,CUST-01090,Siddharth Kulkarni Desai,0.39,0,Male,0,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-02-06,8443161824,46,400001,4092.65,26,veda.singh488@proton.me,24,CUST-00488,Veda Singh,0.252,1,Male,3,1,0,0,0,0,0,0,0
+Basic,Mumbai,2025-03-20,7882824561,21,400001,1597.43,120,tanvi.nair1156@example.com,14,CUST-01156,Tanvi Nair,0.097,1,Male,6,1,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-10-21,7345610003,55,560001,1779.37,54,akash.agarwal1059@outlook.com,13,CUST-01059,Akash Agarwal,0.304,1,Male,6,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2023-10-31,9670648946,33,560001,9271.51,107,tanvi.iyer903@proton.me,26,CUST-00903,Tanvi Iyer,0.038,1,Male,5,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-03-15,6097692175,25,400001,4254.18,83,kabir.gupta.gowda912@mail.in,18,CUST-00912,Kabir Gupta Gowda,0.207,1,Female,3,0,1,0,0,0,0,0,0
+Premium,Ahmedabad,2022-03-15,8472125870,32,380001,7483.71,42,lakshmi.shah185@gmail.com,22,CUST-00185,Unknown,0.211,1,Male,1,0,1,0,0,0,0,1,0
+Standard,Ahmedabad,2022-12-13,0000000000,20,380001,5455.44,3,samarth.shetty971@example.com,22,CUST-00971,Samarth Shetty,0.366,0,Female,0,0,0,1,0,0,0,0,0
+Premium,Kolkata,2023-08-03,9453073000,75,700001,7947.97,72,tanvi.patel502@mail.in,23,CUST-00502,Tanvi Patel,0.213,1,Female,2,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2025-04-20,7202711967,73,500001,5006.04,130,siddharth.shah.patel1007@mail.in,21,CUST-01007,Siddharth Shah Patel,0.23,1,Male,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-11-23,9155904476,29,560001,3836.29,20,ayush.kulkarni632@mail.in,15,CUST-00632,Ayush Kulkarni,0.228,0,Female,2,0,0,0,0,0,1,0,0
+Basic,Mumbai,2025-06-11,9266922964,54,400001,1327.06,39,amit.reddy.srinivasan1146@example.com,6,CUST-01146,Amit Reddy Srinivasan,0.124,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Ahmedabad,2025-03-14,8631126819,20,380001,4832.29,29,dhruv.gowda515@gmail.com,19,CUST-00515,Dhruv Gowda,0.073,1,Female,2,0,0,0,0,0,0,0,1
+Premium,Ahmedabad,2022-09-18,6169589666,20,380001,6888.96,30,saurabh.sharma103@proton.me,28,CUST-00103,Saurabh Sharma,0.129,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-10-30,9051567093,48,560001,780.03,93,sahana.menon76@example.com,8,CUST-00076,Sahana Menon,0.355,0,Male,1,0,0,0,1,0,0,0,0
+Basic,Delhi,2024-03-07,7021052322,27,110001,1365.82,12,samarth.chandra.srinivasan325@gmail.com,14,CUST-00325,Samarth Chandra Srinivasan,0.4,1,Female,3,0,0,0,0,0,0,0,0
+Standard,Chennai,2023-04-22,6744334374,54,600001,4517.53,72,aditya.patel.bhat713@proton.me,16,CUST-00713,Aditya Patel Bhat,0.044,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Mumbai,2023-09-29,8151076201,24,400001,1271.54,37,tanvi.hegde594@outlook.com,7,CUST-00594,Unknown,0.043,0,Male,3,1,0,0,0,0,0,1,0
+Basic,Bengaluru,2022-08-09,8353364079,68,560001,2167.75,85,samarth.verma64@outlook.com,7,CUST-00064,Samarth Verma,0.4,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2023-05-14,6952058659,72,560001,7234.8,10,sahana.kapoor115@gmail.com,30,CUST-00115,Sahana Kapoor,0.176,1,Male,4,0,0,0,0,1,0,0,0
+Premium,Hyderabad,2022-02-03,8191246943,49,500001,5010.85,130,rhea.gowda1074@outlook.com,18,CUST-01074,Rhea Gowda,0.22,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Chennai,2022-01-08,6091412135,34,600001,1530.86,130,kiran.kapoor850@gmail.com,14,CUST-00850,Kiran Kapoor,0.17,1,Female,2,0,0,0,0,1,0,0,0
+Basic,Hyderabad,2022-07-29,8276166905,48,500001,2322.25,27,dhruv.sharma621@example.com,14,CUST-00621,Dhruv Sharma,0.195,0,Male,3,1,0,0,1,0,0,0,0
+Basic,Bengaluru,2025-04-16,8041326804,34,560001,5047.66,18,sanya.kumar213@proton.me,22,CUST-00213,Sanya Kumar,0.181,1,Other,5,1,0,0,0,0,0,0,0
+Standard,Pune,2024-05-01,7542719743,22,411001,4021.22,17,sanya.menon.shetty1133@proton.me,14,CUST-01133,Unknown,0.118,0,Male,2,0,0,0,0,0,0,1,0
+Basic,Chennai,2023-06-27,7826460973,75,600001,1290.07,68,shreya.chandra1189@outlook.com,16,CUST-01189,Unknown,0.237,0,Male,2,0,0,0,0,0,0,1,0
+Standard,Bengaluru,2025-01-06,9604540144,37,560001,2076.02,10,ishita.desai.agarwal1083@proton.me,15,CUST-01083,Ishita Desai Agarwal,0.168,0,Other,4,0,0,0,0,0,1,0,0
+Standard,Hyderabad,2023-09-08,7159343195,19,500001,1939.45,14,amit.kulkarni.rao1164@outlook.com,12,CUST-01164,Amit Kulkarni Rao,0.222,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2025-05-24,8310217116,75,500001,2474.17,74,harsh.agarwal.rao197@mail.in,13,CUST-00197,Unknown,0.31,0,Male,2,0,0,0,0,0,0,1,1
+Standard,Mumbai,2024-08-17,7253455694,42,400001,3669.29,35,sahana.nair77@mail.in,12,CUST-00077,Sahana Nair,0.185,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Pune,2025-03-10,9597122184,72,411001,1636.35,59,amit.singh149@outlook.com,12,CUST-00149,Amit Singh,0.075,0,Female,6,0,0,0,0,0,0,0,0
+Standard,Chennai,2023-09-15,6328529750,42,600001,3560.36,15,kabir.srinivasan144@outlook.com,14,CUST-00144,Kabir Srinivasan,0.021,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Pune,2025-06-10,8069995298,41,411001,1364.67,62,saurabh.reddy208@proton.me,16,CUST-00208,Saurabh Reddy,0.149,0,Female,0,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2022-05-04,9935579645,25,560001,5420.64,1,charan.kulkarni.agarwal932@mail.in,24,CUST-00932,Unknown,0.289,1,Female,3,0,0,0,0,0,1,1,0
+Basic,Bengaluru,2024-09-26,9772913878,48,560001,1521.33,14,siddharth.singh147@mail.in,12,CUST-00147,Siddharth Singh,0.084,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-07-18,6124060656,61,400001,1311.96,2,meera.chandra107@mail.in,11,CUST-00107,Meera Chandra,0.166,1,Male,3,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2023-12-30,7356926612,42,560001,9271.51,78,kavya.kapoor.kumar1099@outlook.com,30,CUST-01099,Kavya Kapoor Kumar,0.157,1,Male,3,0,0,0,0,1,0,0,0
+Basic,Mumbai,2025-10-02,6980263963,61,400001,2049.62,28,harsh.hegde.hegde266@example.com,11,CUST-00266,Harsh Hegde Hegde,0.294,0,Male,1,0,0,0,0,0,1,0,0
+Premium,Mumbai,2025-02-15,8606296775,60,400001,5211.6,8,ananya.gupta704@outlook.com,30,CUST-00704,Unknown,0.15,1,Female,6,0,0,0,0,0,0,1,0
+Basic,Mumbai,2023-05-14,8648442433,66,400001,2051.02,27,tanvi.reddy47@mail.in,12,CUST-00047,Tanvi Reddy,0.324,0,Female,3,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2025-03-23,7675155031,52,560001,2552.99,42,ananya.menon.verma552@mail.in,15,CUST-00552,Ananya Menon Verma,0.174,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-04-03,6042333479,74,400001,1793.01,91,sneha.bhat.shetty383@proton.me,6,CUST-00383,Unknown,0.043,1,Female,4,0,0,0,0,0,0,1,0
+Standard,Mumbai,2025-02-19,9201161677,23,400001,6191.07,53,sahana.nair.reddy638@proton.me,27,CUST-00638,Sahana Nair Reddy,0.205,1,Male,0,0,0,0,0,0,0,0,0
+Basic,Chennai,2025-02-02,9331281441,44,600001,1530.86,46,rhea.joshi676@example.com,12,CUST-00676,Rhea Joshi,0.186,0,Female,2,0,0,0,0,1,0,0,0
+Basic,Delhi,2025-04-19,9282838134,48,110001,1488.77,7,anirudh.agarwal254@outlook.com,11,CUST-00254,Anirudh Agarwal,0.022,0,Male,1,0,0,0,1,0,1,0,0
+Premium,Hyderabad,2023-08-31,9062858834,44,500001,6741.37,27,amit.nair.mehta386@example.com,16,CUST-00386,Amit Nair Mehta,0.028,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Chennai,2022-03-15,6615178389,37,600001,1273.62,5,vikram.desai231@example.com,5,CUST-00231,Vikram Desai,0.386,1,Female,2,0,1,0,0,0,0,0,1
+Basic,Kolkata,2022-10-01,9686344322,27,700001,1630.42,0,aarav.agarwal1093@proton.me,15,CUST-01093,Aarav Agarwal,0.296,0,Male,2,1,0,0,0,0,0,0,0
+Basic,Bengaluru,2025-01-14,0000000000,25,560001,2189.89,22,charan.verma596@example.com,9,CUST-00596,Charan Verma,0.382,0,Female,0,0,0,1,0,0,0,0,0
+Standard,Pune,2022-07-19,6838824733,31,411001,5738.69,130,ishita.hegde962@mail.in,22,CUST-00962,Ishita Hegde,0.046,1,Female,2,0,0,0,0,0,0,0,0
+Standard,Chennai,2023-10-19,6121202639,28,600001,3433.93,37,zoya.sharma.reddy343@proton.me,15,CUST-00343,Zoya Sharma Reddy,0.171,0,Female,4,0,0,0,0,0,1,0,0
+Standard,Hyderabad,2023-06-05,9842367611,72,500001,3728.09,2,kavya.sharma.kulkarni601@example.com,16,CUST-00601,Kavya Sharma Kulkarni,0.137,0,Male,5,0,0,0,0,1,0,0,0
+Premium,Mumbai,2024-12-19,8420074744,73,400001,8198.8,32,arjun.gowda61@example.com,25,CUST-00061,Arjun Gowda,0.181,1,Female,3,0,0,0,0,0,0,0,0
+Premium,Delhi,2025-03-28,7256404764,47,110001,6172.44,9,gaurav.mehta259@outlook.com,18,CUST-00259,Gaurav Mehta,0.095,0,Male,3,0,0,0,1,0,0,0,1
+Basic,Hyderabad,2024-01-01,7506207628,48,500001,1530.86,8,amit.verma154@outlook.com,12,CUST-00154,Amit Verma,0.067,0,Male,1,0,0,0,1,1,0,0,0
+Standard,Kolkata,2022-09-05,8462388938,50,700001,2753.16,2,kavya.gupta346@example.com,13,CUST-00346,Unknown,0.232,0,Male,2,0,0,0,0,0,0,1,0
+Basic,Bengaluru,2022-10-16,7808465159,48,560001,1524.7,74,nisha.kapoor692@mail.in,11,CUST-00692,Nisha Kapoor,0.023,1,Male,5,0,0,0,0,0,0,0,0
+Basic,Chennai,2023-07-15,9536402343,66,600001,1270.02,64,ayush.shetty.bhat642@mail.in,6,CUST-00642,Ayush Shetty Bhat,0.29,0,Female,2,0,0,0,0,0,0,0,1
+Basic,Delhi,2025-03-13,7041290941,48,110001,7246.45,49,akash.joshi618@proton.me,25,CUST-00618,Akash Joshi,0.142,1,Male,2,1,0,0,1,0,0,0,0
+Basic,Hyderabad,2022-03-15,8133796483,37,500001,1826.72,88,charan.sharma.bhat344@outlook.com,8,CUST-00344,Charan Sharma Bhat,0.112,0,Male,0,0,1,0,0,0,0,0,0
+Premium,Mumbai,2022-05-06,9608874039,57,400001,7771.41,3,sahana.iyer.shetty668@proton.me,30,CUST-00668,Sahana Iyer Shetty,0.041,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-11-10,9357299238,43,560001,1725.05,12,harsh.iyer.kapoor1106@example.com,14,CUST-01106,Harsh Iyer Kapoor,0.017,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2022-06-11,6782267540,56,380001,1531.48,19,aisha.nair712@mail.in,12,CUST-00712,Aisha Nair,0.048,1,Other,3,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-11-21,8559144506,56,560001,2317.83,32,shreya.desai.mehta295@gmail.com,13,CUST-00295,Shreya Desai Mehta,0.396,0,Female,2,0,0,0,0,0,0,0,0
+Premium,Mumbai,2024-07-17,7090617937,50,400001,7234.8,22,gaurav.sharma.nair322@mail.in,23,CUST-00322,Gaurav Sharma Nair,0.387,1,Female,3,0,0,0,0,1,0,0,0
+Standard,Bengaluru,2022-10-15,8518823015,20,560001,4315.35,48,abhishek.agarwal893@proton.me,12,CUST-00893,Unknown,0.135,1,Female,2,0,0,0,0,0,0,1,0
+Basic,Chennai,2022-03-15,9542140426,52,600001,1353.14,43,soham.gupta1123@proton.me,8,CUST-01123,Soham Gupta,0.066,0,Female,1,1,1,0,0,0,0,0,0
+Basic,Mumbai,2022-09-17,7154808676,30,400001,1842.85,28,dhruv.hegde509@outlook.com,11,CUST-00509,Dhruv Hegde,0.361,0,Female,3,0,0,0,0,0,1,0,0
+Premium,Bengaluru,2022-08-15,8574572121,38,560001,3153.48,43,samarth.nair1013@proton.me,24,CUST-01013,Samarth Nair,0.088,0,Male,5,0,0,0,0,0,1,0,0
+Basic,Chennai,2024-01-31,6470948979,48,600001,1667.3,18,tanvi.joshi377@mail.in,9,CUST-00377,Tanvi Joshi,0.118,0,Other,3,0,0,0,1,0,0,0,0
+Basic,Bengaluru,2025-05-19,6499011063,26,560001,1517.85,80,zoya.shah.reddy702@mail.in,13,CUST-00702,Unknown,0.202,0,Female,3,0,0,0,0,0,0,1,0
+Standard,Hyderabad,2024-12-24,8556051569,59,500001,3301.42,60,pranav.reddy.desai921@example.com,6,CUST-00921,Pranav Reddy Desai,0.077,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Pune,2023-09-18,9479186477,22,411001,2101.22,13,aarav.hegde234@outlook.com,12,CUST-00234,Aarav Hegde,0.075,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Kolkata,2022-03-15,6693494288,36,700001,1738.84,75,kavya.rao.hegde304@outlook.com,14,CUST-00304,Kavya Rao Hegde,0.262,0,Male,0,0,1,0,0,0,0,0,0
+Standard,Mumbai,2023-10-27,9082304367,41,400001,1401.04,53,rahul.reddy.kulkarni1170@gmail.com,10,CUST-01170,Rahul Reddy Kulkarni,0.172,1,Female,5,0,0,0,0,0,0,0,0
+Premium,Pune,2024-06-09,7442751892,59,411001,4091.9,38,zoya.gupta1131@example.com,11,CUST-01131,Zoya Gupta,0.352,1,Male,6,0,0,0,0,0,0,0,0
+Standard,Mumbai,2025-05-14,7105616312,42,400001,3940.15,4,shreya.gupta.sharma577@mail.in,15,CUST-00577,Shreya Gupta Sharma,0.393,1,Female,4,0,0,0,1,0,1,0,0
+Basic,Bengaluru,2023-04-28,7826826833,46,560001,1062.17,8,abhishek.bhat.mehta1132@mail.in,13,CUST-01132,Abhishek Bhat Mehta,0.4,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-08-17,7086167254,35,500001,1772.94,37,priya.chandra772@mail.in,9,CUST-00772,Priya Chandra,0.099,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-07-10,7763202119,29,400001,4741.05,45,divya.sharma631@example.com,17,CUST-00631,Divya Sharma,0.014,1,Female,3,0,0,0,0,0,0,0,0
+Premium,Chennai,2023-07-07,7461121743,46,600001,4555.12,76,lohith.kapoor1024@outlook.com,15,CUST-01024,Lohith Kapoor,0.212,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-03-15,7530039490,29,500001,1201.33,61,charan.verma.desai532@mail.in,11,CUST-00532,Unknown,0.06,0,Female,1,0,0,0,0,0,1,1,0
+Premium,Mumbai,2024-12-19,7571489497,48,400001,7234.8,46,sahana.hegde650@gmail.com,30,CUST-00650,Sahana Hegde,0.267,1,Female,2,0,0,0,0,1,0,0,0
+Premium,Ahmedabad,2022-03-15,8561863642,72,380001,7767.69,16,ayush.menon1060@gmail.com,30,CUST-01060,Ayush Menon,0.116,1,Male,4,0,1,0,0,0,0,0,0
+Standard,Mumbai,2022-11-03,7022940122,65,400001,3467.1,67,saurabh.singh1191@example.com,18,CUST-01191,Saurabh Singh,0.4,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-03-15,6154697384,47,400001,1974.78,24,priya.kumar.kumar928@proton.me,10,CUST-00928,Priya Kumar Kumar,0.167,0,Female,2,1,1,0,0,0,0,0,0
+Standard,Mumbai,2022-03-03,9021003343,57,400001,3992.6,3,meera.rao280@gmail.com,21,CUST-00280,Meera Rao,0.348,0,Male,3,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-02-16,6987479556,48,400001,1310.89,52,priya.kulkarni777@mail.in,10,CUST-00777,Priya Kulkarni,0.107,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-03-26,6230293973,45,560001,5546.81,90,varun.sharma203@proton.me,15,CUST-00203,Varun Sharma,0.131,1,Female,4,0,0,0,0,0,0,0,0
+Standard,Chennai,2022-04-03,9859780908,50,600001,4426.27,35,ishita.sharma225@gmail.com,13,CUST-00225,Unknown,0.056,0,Male,4,0,0,0,0,0,0,1,0
+Basic,Kolkata,2024-05-02,7574738286,65,700001,1473.09,3,kiran.menon952@mail.in,8,CUST-00952,Kiran Menon,0.075,1,Male,6,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-11-26,6610056807,37,400001,3403.3,41,kiran.hegde819@outlook.com,8,CUST-00819,Kiran Hegde,0.041,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Chennai,2022-02-07,7057588771,66,600001,849.41,9,saanvi.rao746@example.com,13,CUST-00746,Saanvi Rao,0.078,0,Female,3,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-01-27,8696987970,47,400001,2805.98,19,ananya.agarwal389@outlook.com,13,CUST-00389,Ananya Agarwal,0.156,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Pune,2024-02-09,9042297299,20,411001,4284.71,10,vikram.mehta1137@mail.in,16,CUST-01137,Vikram Mehta,0.4,1,Male,5,0,0,0,0,0,0,0,0
+Standard,Ahmedabad,2024-11-06,9044438594,55,380001,3069.24,56,anirudh.nair18@proton.me,19,CUST-00018,Anirudh Nair,0.27,0,Female,3,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2022-08-21,6349207414,30,500001,4986.03,130,sanya.rao.gupta1193@proton.me,17,CUST-01193,Sanya Rao Gupta,0.207,1,Male,2,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2024-05-03,7143406093,38,500001,4508.35,14,akash.rao.kapoor133@proton.me,9,CUST-00133,Unknown,0.145,0,Female,1,0,0,0,0,0,0,1,0
+Basic,Ahmedabad,2024-10-03,9040251339,39,380001,1645.14,29,lohith.iyer.reddy478@proton.me,7,CUST-00478,Lohith Iyer Reddy,0.4,0,Male,2,1,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-08-31,6956937082,30,500001,1673.66,42,sanya.rao1177@mail.in,8,CUST-01177,Sanya Rao,0.231,0,Female,2,0,0,0,0,0,0,0,1
+Basic,Bengaluru,2023-04-06,7947396950,30,560001,1742.93,13,kavya.joshi416@example.com,10,CUST-00416,Kavya Joshi,0.302,0,Female,3,0,0,0,0,0,0,0,0
+Premium,Chennai,2022-03-01,6026183227,53,600001,4748.23,99,dhruv.srinivasan.reddy1149@outlook.com,20,CUST-01149,Dhruv Srinivasan Reddy,0.262,0,Female,3,0,0,0,0,0,0,0,0
+Premium,Chennai,2022-03-15,9768008337,42,600001,9271.51,13,yash.mehta450@gmail.com,30,CUST-00450,Yash Mehta,0.252,1,Female,3,0,1,0,0,0,0,0,0
+Standard,Chennai,2023-07-19,9858259689,68,600001,2581.13,63,tanvi.sharma1165@gmail.com,14,CUST-01165,Tanvi Sharma,0.4,0,Male,5,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-07-02,8186962155,30,500001,2006.21,20,kiran.desai963@proton.me,11,CUST-00963,Kiran Desai,0.288,0,Male,0,0,0,0,0,0,0,0,0
+Basic,Delhi,2023-07-27,8541475786,35,110001,1498.9,4,rahul.nair1095@gmail.com,11,CUST-01095,Rahul Nair,0.219,0,Female,4,0,0,0,0,0,0,0,0
+Basic,Delhi,2025-04-15,9931469799,23,110001,1703.46,9,soham.desai.patel1187@mail.in,7,CUST-01187,Soham Desai Patel,0.356,0,Female,4,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-09-25,9829760457,61,400001,1015.14,130,gaurav.reddy590@gmail.com,9,CUST-00590,Gaurav Reddy,0.158,1,Male,4,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-04-01,8625061760,34,400001,2854.27,41,abhishek.bhat255@gmail.com,12,CUST-00255,Abhishek Bhat,0.174,0,Male,4,0,0,0,0,0,0,0,0
+Premium,Delhi,2023-07-07,7424416114,36,110001,6477.63,18,divya.mehta1185@gmail.com,21,CUST-01185,Divya Mehta,0.249,1,Male,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-03-08,7726090896,22,560001,3922.65,11,varun.bhat352@mail.in,15,CUST-00352,Varun Bhat,0.292,1,Male,6,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-04-07,6043973501,26,560001,1819.39,27,saurabh.srinivasan97@mail.in,6,CUST-00097,Saurabh Srinivasan,0.025,0,Female,3,0,0,0,0,0,0,0,0
+Standard,Chennai,2023-10-09,9911675320,47,600001,1407.94,58,arpita.sharma1098@proton.me,15,CUST-01098,Arpita Sharma,0.4,0,Female,4,0,0,0,0,0,1,0,0
+Basic,Kolkata,2024-01-03,6979804743,43,700001,1658.53,46,saurabh.joshi480@gmail.com,11,CUST-00480,Unknown,0.075,1,Male,2,0,0,0,0,0,0,1,0
+Standard,Kolkata,2022-09-13,6309126064,53,700001,5022.03,130,madhav.rao.kumar1168@proton.me,15,CUST-01168,Madhav Rao Kumar,0.298,1,Male,0,0,0,0,0,0,0,0,0
+Premium,Delhi,2025-06-28,8840525177,40,110001,8926.72,4,gaurav.singh.kulkarni646@example.com,24,CUST-00646,Gaurav Singh Kulkarni,0.086,1,Female,1,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2023-09-04,6989615564,40,380001,1425.71,80,dhruv.nair788@proton.me,10,CUST-00788,Dhruv Nair,0.061,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Ahmedabad,2022-10-18,9635137110,27,380001,3479.08,21,akash.gowda504@outlook.com,15,CUST-00504,Unknown,0.131,0,Female,1,0,0,0,0,0,0,1,0
+Basic,Bengaluru,2022-07-13,6109832378,43,560001,1671.87,99,tanvi.verma.gowda829@outlook.com,6,CUST-00829,Tanvi Verma Gowda,0.318,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Chennai,2024-11-29,7457738732,67,600001,1835.99,71,nisha.kumar759@outlook.com,7,CUST-00759,Nisha Kumar,0.083,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Chennai,2025-01-01,6385841997,60,600001,2076.33,30,amit.patel.chandra820@gmail.com,11,CUST-00820,Amit Patel Chandra,0.117,1,Male,3,1,0,0,0,0,0,0,0
+Premium,Pune,2024-04-16,6262787783,71,411001,7234.8,63,dhruv.kapoor.kumar1198@proton.me,25,CUST-01198,Dhruv Kapoor Kumar,0.118,1,Female,3,0,0,0,0,1,0,0,1
+Premium,Chennai,2022-11-14,6474146964,38,600001,7057.98,1,nisha.agarwal.desai1096@example.com,13,CUST-01096,Nisha Agarwal Desai,0.156,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Pune,2024-03-23,8062508457,75,411001,1340.89,97,ishita.bhat.bhat486@example.com,18,CUST-00486,Ishita Bhat Bhat,0.078,1,Female,2,0,0,0,0,0,0,0,0
+Premium,Delhi,2023-11-23,6906103926,47,110001,6021.26,68,sahana.gupta598@proton.me,24,CUST-00598,Sahana Gupta,0.272,1,Male,3,0,0,0,0,0,1,0,1
+Premium,Delhi,2024-11-21,8345265793,25,110001,9271.51,1,kritika.singh1025@gmail.com,26,CUST-01025,Kritika Singh,0.084,1,Other,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-09-16,6289356703,66,560001,3898.37,68,soham.sharma1108@proton.me,11,CUST-01108,Unknown,0.272,1,Male,2,0,0,0,0,0,0,1,0
+Premium,Bengaluru,2025-02-11,6090653710,25,560001,7321.12,66,yash.singh.kumar317@mail.in,19,CUST-00317,Yash Singh Kumar,0.4,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2023-10-01,8790600543,75,400001,9271.51,12,ayush.kulkarni.menon243@proton.me,11,CUST-00243,Ayush Kulkarni Menon,0.061,1,Male,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-06-20,9547267126,37,560001,2701.1,10,soham.hegde715@gmail.com,13,CUST-00715,Soham Hegde,0.158,0,Female,4,0,0,0,0,0,0,0,0
+Basic,Kolkata,2025-03-30,9990974059,69,700001,2040.64,60,sneha.rao1117@mail.in,10,CUST-01117,Sneha Rao,0.204,1,Female,4,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-05-06,6429536677,36,400001,3690.74,19,kavya.sharma.joshi452@mail.in,11,CUST-00452,Kavya Sharma Joshi,0.015,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Kolkata,2024-08-26,9000811368,47,700001,5087.49,36,lakshmi.nair771@example.com,15,CUST-00771,Lakshmi Nair,0.163,1,Female,0,0,0,0,1,0,0,0,0
+Standard,Bengaluru,2025-03-10,7832530323,63,560001,3002.16,114,ishita.desai188@proton.me,11,CUST-00188,Ishita Desai,0.279,1,Other,1,0,0,0,0,0,0,0,0
+Basic,Kolkata,2022-07-08,9752558668,48,700001,980.02,10,sanya.kapoor315@gmail.com,9,CUST-00315,Unknown,0.039,0,Male,3,0,0,0,1,0,0,1,0
+Basic,Chennai,2022-03-15,6739187431,24,600001,1411.18,3,madhav.patel651@example.com,8,CUST-00651,Madhav Patel,0.292,0,Female,2,0,1,0,0,0,0,0,0
+Basic,Bengaluru,2025-06-08,7306876373,39,560001,1530.86,106,amit.kumar104@outlook.com,9,CUST-00104,Unknown,0.113,0,Male,1,1,0,0,0,1,0,1,0
+Premium,Kolkata,2024-03-29,8018501662,29,700001,8389.09,10,akash.gowda.menon696@example.com,27,CUST-00696,Akash Gowda Menon,0.4,1,Female,2,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2023-04-29,9455984225,28,380001,1410.63,22,kavya.kumar.nair1094@outlook.com,14,CUST-01094,Kavya Kumar Nair,0.042,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2022-03-11,9451951874,44,560001,7402.08,23,ananya.chandra35@gmail.com,30,CUST-00035,Ananya Chandra,0.078,1,Other,6,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2022-03-15,7927027833,52,380001,1912.53,117,kiran.kumar917@mail.in,12,CUST-00917,Unknown,0.237,0,Male,3,0,1,0,0,0,0,1,0
+Basic,Delhi,2024-03-04,9211254942,26,110001,1981.49,130,rhea.desai1091@example.com,12,CUST-01091,Rhea Desai,0.354,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Kolkata,2022-02-13,7253905139,23,700001,2247.05,11,rohan.menon961@example.com,11,CUST-00961,Rohan Menon,0.294,0,Male,2,0,0,0,0,0,1,0,0
+Standard,Chennai,2022-03-15,9630189578,28,600001,3173.31,26,pooja.joshi769@outlook.com,14,CUST-00769,Pooja Joshi,0.251,1,Female,4,0,1,0,0,0,0,0,0
+Standard,Kolkata,2023-10-05,6677932437,33,700001,2320.22,48,sanya.joshi.agarwal1161@example.com,8,CUST-01161,Sanya Joshi Agarwal,0.227,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-07-27,8228780160,62,400001,3950.99,75,rahul.agarwal1086@example.com,15,CUST-01086,Rahul Agarwal,0.11,1,Female,3,0,0,0,0,0,1,0,0
+Basic,Bengaluru,2022-03-15,9362035299,42,560001,914.54,112,veda.joshi89@outlook.com,6,CUST-00089,Veda Joshi,0.335,0,Female,1,0,1,0,0,0,0,0,0
+Basic,Bengaluru,2022-05-04,8566394353,64,560001,1508.86,2,priya.shetty573@proton.me,7,CUST-00573,Priya Shetty,0.369,0,Female,0,0,0,0,0,0,0,0,0
+Standard,Pune,2024-06-03,7156738053,75,411001,5331.18,1,pranav.nair915@gmail.com,15,CUST-00915,Pranav Nair,0.259,0,Male,2,0,0,0,0,0,1,0,0
+Basic,Hyderabad,2024-04-14,9254267165,48,500001,1304.68,72,lohith.menon764@outlook.com,11,CUST-00764,Unknown,0.211,1,Female,5,0,0,0,0,0,1,1,0
+Basic,Bengaluru,2023-11-11,9582202827,58,560001,4631.19,16,vikram.verma799@outlook.com,18,CUST-00799,Unknown,0.017,0,Female,0,1,0,0,0,0,0,1,0
+Standard,Bengaluru,2023-02-14,8058335406,38,560001,3792.92,17,ananya.iyer1050@gmail.com,20,CUST-01050,Ananya Iyer,0.151,0,Other,2,0,0,0,0,0,0,0,1
+Basic,Kolkata,2022-03-15,9557117515,62,700001,1515.34,50,aarav.desai.desai951@example.com,7,CUST-00951,Aarav Desai Desai,0.187,0,Male,3,0,1,0,0,0,0,0,0
+Standard,Delhi,2023-08-21,6718652558,74,110001,3356.38,42,pranav.chandra1157@mail.in,9,CUST-01157,Pranav Chandra,0.304,0,Female,4,0,0,0,0,0,0,0,0
+Standard,Chennai,2024-12-16,9913838484,63,600001,3661.39,17,kiran.patel247@mail.in,15,CUST-00247,Kiran Patel,0.29,0,Female,1,0,0,0,0,0,0,0,0
+Premium,Mumbai,2024-07-01,6967502664,47,400001,5028.09,19,sneha.shetty988@proton.me,20,CUST-00988,Sneha Shetty,0.151,0,Male,3,0,0,0,1,0,0,0,0
+Premium,Ahmedabad,2024-06-29,7199610449,50,380001,5478.57,9,nikhil.desai260@gmail.com,13,CUST-00260,Nikhil Desai,0.4,1,Male,6,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-10-13,7310282640,45,560001,1504.37,78,priya.sharma110@gmail.com,4,CUST-00110,Unknown,0.353,0,Male,2,1,0,0,0,0,0,1,0
+Standard,Mumbai,2025-04-11,9426941116,71,400001,4639.26,31,lakshmi.gupta955@gmail.com,0,CUST-00955,Lakshmi Gupta,0.03,1,Male,4,0,0,0,0,0,0,0,0
+Basic,Mumbai,2025-04-03,7919741422,74,400001,1546.14,36,dhruv.srinivasan22@mail.in,11,CUST-00022,Dhruv Srinivasan,0.4,1,Female,6,0,0,0,0,0,1,0,0
+Standard,Mumbai,2023-10-25,9082434446,69,400001,3728.09,14,vikram.iyer.sharma801@example.com,14,CUST-00801,Vikram Iyer Sharma,0.147,0,Female,0,0,0,0,0,1,0,0,0
+Standard,Mumbai,2024-07-09,8073901496,24,400001,3707.43,130,kritika.rao.patel549@outlook.com,15,CUST-00549,Kritika Rao Patel,0.4,0,Male,2,0,0,0,0,0,1,0,0
+Standard,Mumbai,2024-04-03,7175059138,30,400001,2924.33,18,arjun.patel342@mail.in,18,CUST-00342,Arjun Patel,0.224,0,Other,2,0,0,0,0,0,0,0,0
+Standard,Delhi,2025-02-07,9040113832,68,110001,3865.77,4,yash.srinivasan734@outlook.com,15,CUST-00734,Yash Srinivasan,0.154,1,Female,3,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-03-14,7296600958,61,560001,4082.76,52,shreya.agarwal.bhat123@proton.me,13,CUST-00123,Shreya Agarwal Bhat,0.056,1,Female,2,0,0,0,0,0,0,0,0
+Basic,Pune,2025-05-05,9309834692,62,411001,1946.1,0,vikram.gupta410@gmail.com,21,CUST-00410,Vikram Gupta,0.235,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Pune,2022-09-17,6669666076,33,411001,1530.86,43,priya.iyer1153@proton.me,5,CUST-01153,Priya Iyer,0.4,0,Male,3,0,0,0,0,1,0,0,0
+Basic,Delhi,2025-04-20,7628691199,38,110001,981.4,32,charan.chandra136@example.com,11,CUST-00136,Charan Chandra,0.269,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2023-08-17,6815718489,27,500001,1348.73,6,arjun.sharma724@outlook.com,14,CUST-00724,Unknown,0.279,0,Female,1,0,0,0,0,0,0,1,0
+Basic,Bengaluru,2024-04-20,8316227055,58,560001,1568.72,40,abhishek.rao.gowda882@mail.in,6,CUST-00882,Abhishek Rao Gowda,0.078,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-04-16,6087873938,38,400001,3333.35,0,aisha.agarwal996@example.com,19,CUST-00996,Aisha Agarwal,0.129,0,Female,3,0,0,0,0,0,0,0,0
+Premium,Pune,2023-01-27,8599140978,47,411001,9271.51,18,charan.gowda738@proton.me,30,CUST-00738,Charan Gowda,0.107,1,Female,1,0,0,0,1,0,0,0,0
+Basic,Delhi,2025-04-12,9884617945,39,110001,1741.26,6,nisha.srinivasan.joshi8@proton.me,6,CUST-00008,Nisha Srinivasan Joshi,0.167,0,Male,4,0,0,0,0,0,0,0,0
+Basic,Delhi,2024-02-27,7817398801,56,110001,1080.97,19,varun.chandra33@proton.me,7,CUST-00033,Varun Chandra,0.249,1,Female,1,0,0,0,0,0,0,0,0
+Basic,Chennai,2024-11-22,7518684123,44,600001,1530.86,55,kiran.verma.desai253@proton.me,7,CUST-00253,Kiran Verma Desai,0.4,0,Male,2,0,0,0,0,1,0,0,1
+Basic,Delhi,2023-04-20,6950929948,63,110001,1530.86,24,arjun.iyer482@mail.in,11,CUST-00482,Arjun Iyer,0.262,0,Male,2,0,0,0,0,1,0,0,0
+Basic,Bengaluru,2023-12-07,8022678421,68,560001,1425.97,130,meera.mehta931@example.com,12,CUST-00931,Meera Mehta,0.124,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-12-17,7992086552,67,400001,3528.0,13,priya.hegde41@example.com,14,CUST-00041,Priya Hegde,0.174,1,Female,1,1,0,0,0,0,0,0,0
+Premium,Bengaluru,2025-05-02,8218222948,71,560001,5413.47,44,priya.singh.srinivasan235@gmail.com,17,CUST-00235,Priya Singh Srinivasan,0.304,0,Male,3,0,0,0,0,0,0,0,1
+Basic,Bengaluru,2022-09-11,7326184724,72,560001,2482.12,11,pranav.iyer730@gmail.com,12,CUST-00730,Pranav Iyer,0.327,1,Male,4,1,0,0,0,0,0,0,0
+Basic,Chennai,2022-06-13,6809020137,69,600001,1320.05,22,soham.srinivasan268@proton.me,11,CUST-00268,Soham Srinivasan,0.124,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-04-05,8631206892,30,560001,1352.66,3,amit.reddy.iyer918@proton.me,8,CUST-00918,Amit Reddy Iyer,0.013,0,Male,4,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-07-25,8667201329,52,560001,1242.02,8,lohith.iyer438@proton.me,12,CUST-00438,Lohith Iyer,0.395,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2024-12-01,9942677155,23,500001,4136.25,18,charan.kulkarni286@example.com,15,CUST-00286,Charan Kulkarni,0.305,0,Male,1,0,0,0,0,0,1,0,0
+Basic,Kolkata,2022-03-15,6530829688,52,700001,4924.41,29,divya.hegde.rao982@mail.in,11,CUST-00982,Divya Hegde Rao,0.4,0,Female,4,1,1,0,0,0,0,0,0
+Standard,Bengaluru,2024-01-21,7412216791,42,560001,4362.49,30,akash.shah289@outlook.com,19,CUST-00289,Akash Shah,0.4,1,Female,5,0,0,0,1,0,0,0,0
+Basic,Mumbai,2023-11-06,9750653055,70,400001,1370.72,22,bhavna.shetty130@gmail.com,7,CUST-00130,Bhavna Shetty,0.201,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-12-17,9175653252,67,400001,4868.64,25,varun.srinivasan677@mail.in,19,CUST-00677,Unknown,0.108,1,Male,1,0,0,0,0,0,0,1,0
+Standard,Bengaluru,2023-06-30,9897013451,70,560001,3999.94,4,kavya.shetty682@mail.in,16,CUST-00682,Kavya Shetty,0.32,1,Female,5,0,0,0,0,0,0,0,0
+Premium,Kolkata,2023-05-22,7359720746,45,700001,7106.6,11,kavya.reddy884@outlook.com,19,CUST-00884,Kavya Reddy,0.121,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Kolkata,2023-06-27,6137817835,65,700001,2166.82,130,varun.kulkarni.kumar358@proton.me,10,CUST-00358,Varun Kulkarni Kumar,0.227,1,Other,6,0,0,0,0,0,0,0,0
+Basic,Chennai,2023-08-18,9125475912,74,600001,1728.79,18,sahana.chandra99@outlook.com,11,CUST-00099,Sahana Chandra,0.078,0,Female,2,0,0,0,0,0,1,0,0
+Premium,Hyderabad,2025-04-03,6136722128,20,500001,6234.27,10,bhavna.agarwal865@gmail.com,21,CUST-00865,Bhavna Agarwal,0.235,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-12-07,7337873742,42,560001,3731.88,81,lohith.gupta937@mail.in,11,CUST-00937,Lohith Gupta,0.108,0,Male,2,0,0,0,1,0,0,0,1
+Standard,Chennai,2023-08-06,9141814336,26,600001,2580.14,110,charan.srinivasan953@proton.me,14,CUST-00953,Unknown,0.044,1,Male,0,0,0,0,0,0,0,1,0
+Basic,Bengaluru,2024-11-05,6361536851,54,560001,1027.76,1,shreya.mehta629@outlook.com,6,CUST-00629,Shreya Mehta,0.129,1,Female,6,0,0,0,0,0,0,0,0
+Standard,Ahmedabad,2023-02-26,6066036480,35,380001,5187.97,11,zoya.nair876@example.com,15,CUST-00876,Zoya Nair,0.047,1,Male,2,0,0,0,0,0,1,0,1
+Standard,Mumbai,2022-03-15,6116631384,22,400001,2968.56,10,meera.kulkarni167@mail.in,11,CUST-00167,Meera Kulkarni,0.095,0,Male,0,0,1,0,0,0,0,0,0
+Premium,Bengaluru,2024-10-16,8224041058,18,560001,8080.71,7,bhavna.srinivasan118@proton.me,14,CUST-00118,Bhavna Srinivasan,0.319,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-08-21,7699106888,58,560001,3510.63,24,nisha.verma.reddy567@mail.in,17,CUST-00567,Nisha Verma Reddy,0.129,0,Male,2,1,0,0,0,0,0,0,0
+Standard,Kolkata,2023-01-17,7890995432,46,700001,3001.48,13,divya.kulkarni1127@mail.in,30,CUST-01127,Divya Kulkarni,0.206,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-05-22,8197821904,42,400001,3451.17,45,sahana.iyer.gupta354@outlook.com,14,CUST-00354,Sahana Iyer Gupta,0.361,1,Female,3,0,0,0,1,0,0,0,0
+Standard,Chennai,2024-05-19,8932496769,24,600001,2393.76,130,kritika.hegde498@proton.me,13,CUST-00498,Kritika Hegde,0.208,0,Male,2,0,0,0,0,0,0,0,0
+Premium,Hyderabad,2023-02-10,6387031018,47,500001,6356.98,69,vikram.agarwal471@example.com,13,CUST-00471,Vikram Agarwal,0.4,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-03-15,6829704102,18,560001,1461.5,19,aditya.menon462@mail.in,9,CUST-00462,Aditya Menon,0.372,0,Female,1,0,1,0,0,0,0,0,0
+Basic,Mumbai,2024-01-23,9943004332,58,400001,1530.86,35,gaurav.patel.shah1029@outlook.com,9,CUST-01029,Gaurav Patel Shah,0.281,0,Other,2,0,0,0,0,1,0,0,0
+Basic,Mumbai,2022-03-15,7402367242,46,400001,1274.45,55,lohith.rao.gupta494@outlook.com,15,CUST-00494,Lohith Rao Gupta,0.075,0,Male,1,0,1,0,0,0,0,0,0
+Standard,Bengaluru,2024-12-01,9212427578,72,560001,3499.11,13,sneha.kulkarni.rao1111@example.com,18,CUST-01111,Sneha Kulkarni Rao,0.151,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Kolkata,2024-09-03,8960368179,58,700001,1048.35,7,ananya.nair427@mail.in,8,CUST-00427,Ananya Nair,0.289,0,Female,5,0,0,0,0,0,0,0,0
+Premium,Hyderabad,2024-06-29,7469681533,28,500001,9271.51,30,arpita.joshi.patel129@outlook.com,29,CUST-00129,Arpita Joshi Patel,0.317,1,Female,1,0,0,0,0,0,0,0,0
+Premium,Delhi,2022-09-27,6285169443,30,110001,7233.19,60,devika.mehta1121@example.com,19,CUST-01121,Devika Mehta,0.182,1,Female,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-07-27,7245931745,23,560001,2834.85,59,soham.bhat.kumar163@proton.me,17,CUST-00163,Soham Bhat Kumar,0.4,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2025-04-06,9501283889,38,560001,1677.56,24,zoya.desai.singh303@proton.me,10,CUST-00303,Zoya Desai Singh,0.209,0,Male,5,0,0,0,0,0,0,0,0
+Premium,Kolkata,2022-01-27,6039778964,52,700001,4951.97,6,anirudh.verma.joshi176@example.com,24,CUST-00176,Anirudh Verma Joshi,0.112,1,Female,2,0,0,0,0,0,1,0,0
+Basic,Hyderabad,2024-08-08,7109373761,64,500001,1037.53,20,veda.menon.shah663@proton.me,4,CUST-00663,Veda Menon Shah,0.313,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Delhi,2025-05-09,6813374759,58,110001,4570.55,3,lakshmi.reddy.rao579@outlook.com,28,CUST-00579,Unknown,0.237,1,Male,4,0,0,0,0,0,0,1,0
+Basic,Kolkata,2024-05-21,7953338038,49,700001,1567.59,29,lohith.hegde.gowda467@mail.in,12,CUST-00467,Lohith Hegde Gowda,0.059,0,Male,4,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-10-31,9220627682,36,400001,3597.94,75,siddharth.desai.menon459@outlook.com,15,CUST-00459,Siddharth Desai Menon,0.104,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-06-22,7761409986,54,400001,1715.59,82,soham.verma.menon446@example.com,13,CUST-00446,Unknown,0.293,1,Male,3,0,0,0,0,0,0,1,0
+Basic,Bengaluru,2023-01-15,8602017770,69,560001,1026.01,12,dhruv.bhat1122@mail.in,11,CUST-01122,Dhruv Bhat,0.082,1,Female,5,0,0,0,0,0,1,0,0
+Basic,Bengaluru,2022-11-08,8570608558,51,560001,1322.59,2,tanvi.srinivasan779@outlook.com,11,CUST-00779,Unknown,0.112,0,Male,4,0,0,0,0,0,1,1,0
+Basic,Pune,2023-05-18,7455841319,68,411001,1324.44,0,pooja.iyer121@example.com,14,CUST-00121,Pooja Iyer,0.279,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2023-09-29,9652971228,48,500001,1947.23,9,veda.rao476@example.com,17,CUST-00476,Veda Rao,0.352,0,Male,4,1,0,0,1,0,0,0,0
+Basic,Mumbai,2022-06-18,6454195962,55,400001,1419.4,49,veda.agarwal817@mail.in,11,CUST-00817,Veda Agarwal,0.055,0,Male,0,0,0,0,0,0,0,0,0
+Basic,Chennai,2022-11-24,9691233770,72,600001,1640.49,3,lakshmi.chandra72@mail.in,11,CUST-00072,Lakshmi Chandra,0.262,0,Female,2,0,0,0,0,0,0,0,1
+Standard,Mumbai,2025-04-19,7180182043,42,400001,4352.96,38,veda.bhat505@gmail.com,15,CUST-00505,Unknown,0.199,0,Female,0,0,0,0,1,0,1,1,0
+Standard,Delhi,2022-06-19,6630139462,59,110001,3304.09,22,ananya.gowda403@proton.me,22,CUST-00403,Ananya Gowda,0.269,1,Female,1,0,0,0,0,0,0,0,0
+Basic,Pune,2023-03-20,8185199509,48,411001,1565.5,22,saurabh.kapoor265@gmail.com,9,CUST-00265,Saurabh Kapoor,0.068,0,Female,4,1,0,0,0,0,0,0,0
+Standard,Ahmedabad,2022-11-03,7569909636,29,380001,3652.3,40,sahana.kulkarni535@gmail.com,30,CUST-00535,Sahana Kulkarni,0.193,1,Other,4,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2025-05-30,6465156248,41,560001,7628.84,13,pooja.gupta415@gmail.com,24,CUST-00415,Pooja Gupta,0.106,1,Male,1,0,0,0,0,0,0,0,0
+Premium,Mumbai,2022-05-25,7679580032,50,400001,9271.51,25,varun.agarwal236@example.com,30,CUST-00236,Varun Agarwal,0.069,1,Male,2,0,0,0,0,0,0,0,0
+Premium,Mumbai,2022-03-15,6947977303,67,400001,7234.8,22,meera.menon623@proton.me,16,CUST-00623,Meera Menon,0.073,1,Female,1,0,0,0,0,1,0,0,0
+Basic,Bengaluru,2024-05-13,8009687113,24,560001,1922.22,54,bhavna.kumar.hegde338@proton.me,12,CUST-00338,Bhavna Kumar Hegde,0.332,0,Female,2,0,0,0,0,0,0,0,1
+Basic,Delhi,2022-03-15,6951516318,48,110001,2049.95,50,siddharth.mehta908@proton.me,5,CUST-00908,Siddharth Mehta,0.198,0,Male,3,0,1,0,1,0,0,0,0
+Standard,Kolkata,2024-12-25,8700642568,33,700001,3724.29,40,vikram.menon.mehta423@proton.me,15,CUST-00423,Vikram Menon Mehta,0.288,0,Male,2,0,0,0,0,0,1,0,1
+Basic,Delhi,2024-08-11,6487962062,64,110001,1436.18,6,anjali.rao.nair992@mail.in,8,CUST-00992,Anjali Rao Nair,0.158,1,Male,2,0,0,0,0,0,0,0,1
+Standard,Hyderabad,2023-09-19,9704798668,23,500001,4518.87,37,rahul.iyer1141@example.com,15,CUST-01141,Rahul Iyer,0.4,1,Other,6,0,0,0,0,0,1,0,0
+Basic,Bengaluru,2022-01-05,9593079324,68,560001,1051.98,10,yash.singh1135@gmail.com,14,CUST-01135,Yash Singh,0.152,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2023-08-17,9211251611,23,380001,1188.4,16,kabir.kulkarni1088@proton.me,13,CUST-01088,Kabir Kulkarni,0.087,0,Female,6,0,0,0,0,0,0,0,0
+Basic,Delhi,2023-08-08,6489112530,62,110001,1530.86,2,nikhil.hegde834@outlook.com,11,CUST-00834,Nikhil Hegde,0.196,0,Male,5,0,0,0,0,1,0,0,0
+Basic,Bengaluru,2024-05-07,6714148234,52,560001,1672.56,41,shreya.singh1080@gmail.com,6,CUST-01080,Shreya Singh,0.266,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Delhi,2023-08-07,9101313552,60,110001,1654.78,45,rahul.reddy.menon23@proton.me,9,CUST-00023,Rahul Reddy Menon,0.03,1,Female,5,1,0,0,0,0,0,0,0
+Standard,Hyderabad,2023-06-24,7785786015,41,500001,4635.2,121,abhishek.kumar451@example.com,21,CUST-00451,Abhishek Kumar,0.087,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Chennai,2022-06-23,9595561646,69,600001,928.77,42,saanvi.bhat664@outlook.com,12,CUST-00664,Saanvi Bhat,0.4,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-11-15,8091530260,39,400001,3777.12,6,anirudh.kumar.bhat5@gmail.com,10,CUST-00005,Unknown,0.119,0,Female,1,0,0,0,0,0,0,1,0
+Basic,Pune,2023-03-13,9682392181,69,411001,1377.87,12,ishita.gowda.hegde418@proton.me,6,CUST-00418,Unknown,0.181,1,Male,5,0,0,0,0,0,0,1,0
+Premium,Pune,2024-04-23,7471838279,65,411001,6410.71,8,divya.rao674@outlook.com,26,CUST-00674,Divya Rao,0.4,1,Male,3,0,0,0,0,0,0,0,1
+Basic,Bengaluru,2022-08-17,8652370195,73,560001,1895.65,21,gaurav.rao750@gmail.com,11,CUST-00750,Gaurav Rao,0.279,1,Male,2,0,0,0,0,0,1,0,0
+Basic,Delhi,2022-02-07,7582555589,50,110001,1720.97,2,aditya.gupta836@example.com,13,CUST-00836,Aditya Gupta,0.007,0,Male,2,0,0,0,0,0,0,0,1
+Basic,Mumbai,2025-04-21,7515893840,72,400001,2969.57,5,saanvi.iyer156@example.com,15,CUST-00156,Saanvi Iyer,0.127,1,Male,5,1,0,0,0,0,0,0,0
+Basic,Delhi,2024-04-05,6400865713,53,110001,1283.95,49,samarth.menon.agarwal68@proton.me,9,CUST-00068,Samarth Menon Agarwal,0.281,0,Female,2,0,0,0,0,0,0,0,1
+Basic,Delhi,2023-09-03,7181080736,60,110001,2244.54,58,lohith.reddy98@proton.me,13,CUST-00098,Lohith Reddy,0.109,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2025-01-04,8085192869,18,500001,1444.41,68,abhishek.gupta536@example.com,11,CUST-00536,Abhishek Gupta,0.268,0,Male,5,0,0,0,0,0,1,0,0
+Standard,Mumbai,2022-03-15,6361794941,29,400001,5404.61,3,madhav.nair145@gmail.com,20,CUST-00145,Madhav Nair,0.4,0,Female,2,0,1,0,0,0,0,0,0
+Basic,Bengaluru,2024-01-15,6804567889,56,560001,1530.86,130,ananya.reddy226@example.com,12,CUST-00226,Ananya Reddy,0.162,0,Female,1,0,0,0,0,1,0,0,0
+Basic,Hyderabad,2024-01-22,7671316783,71,500001,3658.58,52,aarav.nair.srinivasan851@example.com,14,CUST-00851,Aarav Nair Srinivasan,0.08,0,Male,2,1,0,0,0,0,0,0,0
+Standard,Mumbai,2025-06-09,9439969634,42,400001,5040.69,6,samarth.kapoor1022@mail.in,27,CUST-01022,Samarth Kapoor,0.192,1,Other,6,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-03-15,7201112496,48,500001,1388.82,6,abhishek.joshi1049@outlook.com,7,CUST-01049,Abhishek Joshi,0.155,0,Male,0,0,1,0,1,0,0,0,0
+Basic,Ahmedabad,2022-03-15,7531276662,61,380001,1344.08,59,shreya.gupta602@mail.in,11,CUST-00602,Shreya Gupta,0.076,0,Male,6,0,1,0,0,0,1,0,0
+Standard,Chennai,2024-12-18,6228655185,19,600001,2531.98,28,bhavna.shah158@proton.me,13,CUST-00158,Bhavna Shah,0.365,0,Female,0,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-04-14,9083237130,35,400001,2901.27,12,pooja.desai645@gmail.com,11,CUST-00645,Pooja Desai,0.063,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-03-10,7680945429,30,500001,1476.65,17,anjali.chandra879@outlook.com,14,CUST-00879,Anjali Chandra,0.095,0,Female,6,0,0,0,0,0,0,0,0
+Basic,Delhi,2025-04-03,7997403749,64,110001,1467.09,10,shreya.bhat120@gmail.com,14,CUST-00120,Shreya Bhat,0.285,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-05-24,8638376702,69,400001,8843.63,124,pranav.kapoor1006@example.com,22,CUST-01006,Pranav Kapoor,0.097,1,Female,2,1,0,0,0,0,0,0,0
+Basic,Delhi,2022-12-26,6060794951,55,110001,3062.69,9,tanvi.iyer.patel1195@gmail.com,8,CUST-01195,Tanvi Iyer Patel,0.4,1,Other,3,1,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-12-25,9598064555,40,500001,1535.22,10,arpita.hegde806@example.com,9,CUST-00806,Arpita Hegde,0.308,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2025-03-28,6611254011,43,560001,1530.86,28,sanya.gowda550@gmail.com,12,CUST-00550,Sanya Gowda,0.081,0,Female,3,0,0,0,0,1,0,0,0
+Premium,Kolkata,2022-03-15,6202299708,32,700001,7863.67,40,dhruv.joshi187@mail.in,23,CUST-00187,Dhruv Joshi,0.105,1,Female,4,0,1,0,0,0,0,0,0
+Premium,Hyderabad,2024-06-27,6733409498,63,500001,4613.68,15,saanvi.iyer.joshi700@gmail.com,15,CUST-00700,Saanvi Iyer Joshi,0.136,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2023-05-30,0000000000,21,500001,1254.48,40,nikhil.shah856@example.com,9,CUST-00856,Nikhil Shah,0.07,0,Female,3,0,0,1,0,0,0,0,0
+Premium,Chennai,2022-05-15,9629728361,36,600001,1962.86,59,kritika.gupta612@mail.in,14,CUST-00612,Kritika Gupta,0.251,0,Other,1,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2025-05-13,6079094050,26,380001,1069.69,14,divya.srinivasan441@example.com,13,CUST-00441,Divya Srinivasan,0.311,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-04-30,6636253927,63,400001,1393.64,53,madhav.singh693@proton.me,9,CUST-00693,Madhav Singh,0.152,1,Male,4,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-10-12,7280876395,48,560001,820.11,27,harsh.kulkarni968@proton.me,6,CUST-00968,Unknown,0.327,0,Male,3,0,0,0,1,0,0,1,0
+Basic,Chennai,2025-01-20,9923800874,31,600001,2134.08,38,sahana.shetty238@proton.me,11,CUST-00238,Sahana Shetty,0.106,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-03-15,7761568507,70,110001,1374.64,52,ayush.sharma.menon617@mail.in,9,CUST-00617,Ayush Sharma Menon,0.111,0,Male,2,0,1,0,0,0,0,0,0
+Basic,Mumbai,2023-07-03,7548375370,18,400001,1564.66,7,charan.reddy385@gmail.com,10,CUST-00385,Charan Reddy,0.075,0,Male,4,1,0,0,0,0,0,0,0
+Standard,Delhi,2023-01-26,6115964658,70,110001,3728.09,5,rahul.shah684@outlook.com,19,CUST-00684,Rahul Shah,0.145,1,Male,6,0,0,0,0,1,0,0,0
+Basic,Hyderabad,2022-07-29,8864840874,40,500001,1160.5,19,pranav.gowda.chandra940@gmail.com,8,CUST-00940,Pranav Gowda Chandra,0.178,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-06-18,6366460775,65,560001,1530.86,4,zoya.reddy.gowda256@example.com,21,CUST-00256,Zoya Reddy Gowda,0.123,1,Female,5,1,0,0,0,1,0,0,0
+Basic,Delhi,2024-09-16,7870076730,50,110001,12.01,23,dhruv.reddy458@proton.me,10,CUST-00458,Dhruv Reddy,0.123,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-03-15,6257861263,42,560001,1530.86,29,zoya.sharma1081@example.com,13,CUST-01081,Unknown,0.161,0,Female,3,0,1,0,0,1,0,1,0
+Premium,Chennai,2022-09-10,7092325518,51,600001,9075.11,24,amit.bhat781@example.com,25,CUST-00781,Amit Bhat,0.078,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-03-15,9843498615,48,110001,810.37,26,devika.kumar.hegde514@outlook.com,10,CUST-00514,Unknown,0.166,0,Female,2,0,1,0,1,0,0,1,1
+Premium,Delhi,2025-01-24,6531230425,71,110001,6420.49,10,divya.verma807@mail.in,27,CUST-00807,Divya Verma,0.296,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Mumbai,2025-04-19,7902843939,48,400001,1230.37,2,harsh.menon.srinivasan373@proton.me,10,CUST-00373,Harsh Menon Srinivasan,0.151,0,Female,3,0,0,0,1,0,0,0,0
+Standard,Pune,2022-11-29,7937272914,64,411001,3428.64,35,harsh.shetty591@example.com,15,CUST-00591,Harsh Shetty,0.231,1,Male,3,0,0,0,0,0,1,0,0
+Standard,Bengaluru,2024-10-30,8183135019,42,560001,2870.27,130,ananya.rao.agarwal728@proton.me,17,CUST-00728,Ananya Rao Agarwal,0.152,1,Other,2,0,0,0,1,0,0,0,0
+Basic,Chennai,2022-03-15,6534112368,71,600001,1956.59,12,bhavna.desai196@example.com,18,CUST-00196,Unknown,0.318,0,Female,3,0,1,0,0,0,0,1,0
+Basic,Kolkata,2024-08-27,6340786509,49,700001,1573.99,11,charan.hegde.singh637@mail.in,8,CUST-00637,Charan Hegde Singh,0.168,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Delhi,2023-01-09,8484892276,26,110001,4977.41,36,amit.gupta.kumar705@gmail.com,17,CUST-00705,Amit Gupta Kumar,0.165,1,Other,2,0,0,0,0,0,0,0,1
+Basic,Pune,2024-03-25,7043946110,18,411001,1421.5,28,kiran.gowda554@outlook.com,11,CUST-00554,Kiran Gowda,0.226,0,Other,1,0,0,0,0,0,1,0,0
+Basic,Hyderabad,2022-05-24,9734539281,35,500001,1229.26,2,sahana.patel.gupta127@mail.in,7,CUST-00127,Sahana Patel Gupta,0.015,0,Other,0,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-05-28,9631548911,68,400001,1226.29,95,lakshmi.chandra.nair821@example.com,11,CUST-00821,Lakshmi Chandra Nair,0.251,0,Male,3,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2023-01-14,7132552120,43,500001,4316.1,37,ayush.reddy526@example.com,14,CUST-00526,Ayush Reddy,0.133,0,Male,4,0,0,0,0,0,0,0,0
+Standard,Kolkata,2024-01-23,6921903513,42,700001,2504.4,30,nisha.bhat.kulkarni116@example.com,14,CUST-00116,Nisha Bhat Kulkarni,0.144,1,Female,5,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2023-10-15,9341586047,24,500001,3634.41,120,tanvi.menon493@proton.me,9,CUST-00493,Tanvi Menon,0.176,1,Male,1,1,0,0,0,0,0,0,0
+Standard,Hyderabad,2022-05-16,8124356848,18,500001,3436.47,15,arpita.agarwal170@gmail.com,20,CUST-00170,Arpita Agarwal,0.185,1,Female,5,0,0,0,0,0,0,0,0
+Premium,Delhi,2022-03-15,9145658517,34,110001,9271.51,79,devika.verma785@gmail.com,30,CUST-00785,Devika Verma,0.141,1,Male,2,0,0,0,0,0,0,0,0
+Standard,Chennai,2024-05-13,6617929603,40,600001,3599.16,8,meera.kumar616@example.com,18,CUST-00616,Meera Kumar,0.4,1,Male,6,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2024-12-18,7302036009,19,500001,1388.66,16,charan.kapoor.srinivasan927@mail.in,15,CUST-00927,Charan Kapoor Srinivasan,0.185,1,Male,2,0,0,0,0,0,0,0,1
+Premium,Mumbai,2024-05-15,7046028671,29,400001,9271.51,4,aditya.sharma69@outlook.com,30,CUST-00069,Aditya Sharma,0.4,1,Female,1,0,0,0,0,0,0,0,0
+Premium,Mumbai,2023-08-04,7253993470,30,400001,7312.12,98,meera.nair906@example.com,23,CUST-00906,Meera Nair,0.4,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-07-12,9467275541,48,400001,1530.86,84,zoya.bhat318@proton.me,11,CUST-00318,Zoya Bhat,0.182,1,Female,4,0,0,0,1,1,1,0,0
+Basic,Bengaluru,2023-04-12,7412161890,68,560001,1592.53,18,bhavna.reddy.kapoor919@outlook.com,10,CUST-00919,Bhavna Reddy Kapoor,0.097,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-04-13,7034547220,31,400001,4779.67,2,saurabh.gowda.verma1139@outlook.com,17,CUST-01139,Saurabh Gowda Verma,0.4,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-07-07,8569710403,34,560001,1338.97,36,amit.menon.desai25@gmail.com,6,CUST-00025,Amit Menon Desai,0.393,0,Female,2,0,0,0,0,0,0,0,1
+Standard,Delhi,2025-01-15,7575996555,75,110001,3520.19,14,bhavna.gowda989@outlook.com,9,CUST-00989,Bhavna Gowda,0.311,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Mumbai,2022-03-15,9189367786,61,400001,6219.57,7,samarth.menon28@proton.me,30,CUST-00028,Samarth Menon,0.036,0,Female,2,0,1,0,0,0,0,0,0
+Basic,Bengaluru,2024-10-24,6236509826,57,560001,1362.7,6,yash.kulkarni815@gmail.com,10,CUST-00815,Yash Kulkarni,0.264,0,Female,2,0,0,0,0,0,0,0,1
+Basic,Bengaluru,2023-09-21,6952628548,48,560001,1530.86,47,rohan.kulkarni1125@gmail.com,7,CUST-01125,Rohan Kulkarni,0.255,0,Male,3,0,0,0,1,1,0,0,0
+Standard,Mumbai,2022-10-11,7397199607,74,400001,1505.33,28,pooja.chandra1134@outlook.com,6,CUST-01134,Pooja Chandra,0.088,0,Female,2,0,0,0,0,0,0,0,1
+Standard,Ahmedabad,2022-11-27,8029702797,39,380001,3116.89,77,kabir.kapoor.patel296@example.com,18,CUST-00296,Kabir Kapoor Patel,0.36,1,Female,1,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-08-13,8449445763,29,560001,1540.62,36,tanvi.shetty.menon995@gmail.com,14,CUST-00995,Tanvi Shetty Menon,0.036,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2023-10-05,8113410090,53,500001,1297.07,130,madhav.kapoor27@mail.in,11,CUST-00027,Madhav Kapoor,0.253,1,Male,5,0,0,0,0,0,0,0,0
+Premium,Ahmedabad,2023-02-23,9061460958,47,380001,6035.73,49,anjali.desai545@gmail.com,22,CUST-00545,Anjali Desai,0.373,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2025-03-20,8070070751,35,560001,2695.41,10,priya.patel.kumar791@example.com,19,CUST-00791,Priya Patel Kumar,0.228,0,Male,5,1,0,0,0,0,0,0,0
+Standard,Kolkata,2025-06-09,7066107568,33,700001,5545.02,5,ishita.kumar426@example.com,23,CUST-00426,Ishita Kumar,0.4,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Pune,2024-07-02,8699260581,71,411001,1687.53,25,yash.menon263@proton.me,16,CUST-00263,Yash Menon,0.092,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Pune,2024-05-18,8739317375,35,411001,4823.98,11,devika.hegde1008@proton.me,15,CUST-01008,Devika Hegde,0.325,1,Female,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-06-26,7197732078,38,400001,1290.17,52,sneha.chandra217@mail.in,14,CUST-00217,Sneha Chandra,0.27,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Chennai,2023-11-09,6109219647,30,600001,4603.57,27,ananya.joshi.srinivasan755@gmail.com,17,CUST-00755,Unknown,0.105,1,Male,3,1,0,0,0,0,0,1,0
+Standard,Bengaluru,2023-08-14,9287111311,47,560001,3215.18,87,rahul.verma30@gmail.com,17,CUST-00030,Rahul Verma,0.072,1,Male,3,0,0,0,0,0,0,0,0
+Premium,Hyderabad,2024-10-26,7296262504,75,500001,9271.51,1,anjali.mehta897@mail.in,27,CUST-00897,Anjali Mehta,0.289,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-04-13,6457392645,36,400001,1344.03,121,bhavna.menon84@outlook.com,12,CUST-00084,Bhavna Menon,0.242,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-12-28,7663925191,57,560001,1719.54,44,siddharth.sharma.shah936@example.com,11,CUST-00936,Siddharth Sharma Shah,0.393,0,Male,0,0,0,0,0,0,1,0,0
+Premium,Mumbai,2022-06-27,8808580601,71,400001,6911.17,130,tanvi.chandra24@outlook.com,24,CUST-00024,Tanvi Chandra,0.092,1,Male,5,0,0,0,0,0,1,0,0
+Basic,Bengaluru,2022-03-15,8069653415,70,560001,1530.86,130,rhea.kumar.mehta449@outlook.com,7,CUST-00449,Rhea Kumar Mehta,0.095,1,Female,1,0,1,0,0,1,0,0,0
+Basic,Chennai,2022-07-27,7882274801,53,600001,1579.23,6,vikram.reddy993@proton.me,11,CUST-00993,Vikram Reddy,0.347,0,Male,0,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-04-18,9189880087,19,500001,1651.46,31,yash.kumar.kumar808@proton.me,8,CUST-00808,Yash Kumar Kumar,0.111,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Chennai,2024-11-21,9623890741,33,600001,1052.38,4,ananya.singh86@example.com,11,CUST-00086,Ananya Singh,0.4,0,Female,4,0,0,0,0,0,1,0,0
+Basic,Pune,2022-09-20,8498711543,19,411001,1588.93,2,bhavna.kumar.shetty405@gmail.com,8,CUST-00405,Bhavna Kumar Shetty,0.197,0,Female,2,0,0,0,0,0,0,0,1
+Basic,Mumbai,2022-02-25,8851134956,70,400001,1385.89,62,nikhil.shetty1044@outlook.com,11,CUST-01044,Nikhil Shetty,0.388,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-05-09,8469588989,38,400001,868.45,14,vikram.patel433@proton.me,6,CUST-00433,Vikram Patel,0.037,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Chennai,2022-09-21,6227002801,34,600001,1687.83,41,anirudh.mehta307@mail.in,11,CUST-00307,Anirudh Mehta,0.085,0,Male,4,0,0,0,0,0,1,0,0
+Basic,Chennai,2024-09-23,7076716135,45,600001,2140.46,38,anirudh.gupta841@example.com,17,CUST-00841,Anirudh Gupta,0.092,1,Male,4,0,0,0,0,0,0,0,0
+Premium,Chennai,2024-06-09,9772571599,21,600001,6169.53,37,shreya.srinivasan212@mail.in,18,CUST-00212,Shreya Srinivasan,0.111,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Mumbai,2025-01-17,6390225422,43,400001,7687.79,32,sanya.joshi869@outlook.com,11,CUST-00869,Sanya Joshi,0.145,1,Female,3,1,0,0,0,0,1,0,0
+Standard,Mumbai,2023-02-11,8432425045,19,400001,3716.98,23,madhav.joshi.nair232@mail.in,30,CUST-00232,Madhav Joshi Nair,0.343,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-11-13,8046766917,18,500001,7381.74,50,saurabh.nair.shah974@outlook.com,19,CUST-00974,Saurabh Nair Shah,0.337,0,Female,2,1,0,0,0,0,0,0,1
+Basic,Delhi,2022-03-26,7481255012,25,110001,997.85,20,samarth.hegde.desai207@mail.in,6,CUST-00207,Samarth Hegde Desai,0.059,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Pune,2022-03-15,6518009318,37,411001,2320.55,21,charan.bhat604@outlook.com,11,CUST-00604,Charan Bhat,0.4,0,Female,6,0,1,0,0,0,0,0,0
+Premium,Bengaluru,2022-03-15,6470273668,32,560001,7557.75,51,meera.joshi774@outlook.com,25,CUST-00774,Meera Joshi,0.032,1,Female,2,0,1,0,0,0,0,0,0
+Standard,Hyderabad,2024-07-24,8632775760,62,500001,3687.34,22,saurabh.gupta299@outlook.com,16,CUST-00299,Saurabh Gupta,0.35,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2024-09-17,8630994584,31,380001,1615.96,14,ananya.sharma813@proton.me,10,CUST-00813,Ananya Sharma,0.186,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Ahmedabad,2022-10-15,9458274413,63,380001,6386.73,128,varun.reddy.srinivasan691@example.com,24,CUST-00691,Varun Reddy Srinivasan,0.32,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-12-08,8198446803,52,400001,1645.71,28,akash.chandra786@example.com,8,CUST-00786,Akash Chandra,0.303,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-07-17,7864254563,18,560001,1189.03,116,priya.joshi938@proton.me,10,CUST-00938,Priya Joshi,0.298,0,Female,4,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-02-26,9954564322,59,400001,3344.88,130,ayush.patel.iyer15@gmail.com,13,CUST-00015,Unknown,0.046,1,Female,2,0,0,0,0,0,0,1,0
+Premium,Pune,2022-10-23,7774063548,61,411001,7328.65,47,abhishek.shah574@outlook.com,24,CUST-00574,Abhishek Shah,0.4,0,Male,0,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-11-10,8013636190,48,400001,1529.18,20,tanvi.kulkarni359@outlook.com,11,CUST-00359,Tanvi Kulkarni,0.178,0,Male,2,0,0,0,1,0,0,0,0
+Standard,Bengaluru,2024-06-16,8924982255,42,560001,3950.64,52,lakshmi.sharma.sharma370@gmail.com,15,CUST-00370,Unknown,0.258,0,Male,4,0,0,0,1,0,1,1,0
+Standard,Delhi,2024-02-15,8946191519,18,110001,5370.26,2,kabir.nair287@mail.in,18,CUST-00287,Kabir Nair,0.316,0,Male,5,0,0,0,0,0,0,0,0
+Premium,Hyderabad,2022-10-11,8319263801,20,500001,6541.22,15,saanvi.kulkarni542@mail.in,16,CUST-00542,Saanvi Kulkarni,0.237,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-03-15,6033387117,30,560001,1530.86,46,yash.sharma.nair822@mail.in,12,CUST-00822,Yash Sharma Nair,0.12,0,Male,3,0,1,0,0,1,0,0,0
+Basic,Ahmedabad,2024-09-19,8004310989,24,380001,2570.46,116,vikram.shetty556@example.com,10,CUST-00556,Vikram Shetty,0.209,1,Male,2,1,0,0,0,0,0,0,1
+Basic,Hyderabad,2025-02-07,9217240562,70,500001,1562.65,38,soham.gowda.shetty563@proton.me,8,CUST-00563,Soham Gowda Shetty,0.247,0,Male,2,0,0,0,0,0,0,0,1
+Basic,Mumbai,2024-04-05,6145561674,58,400001,1277.57,43,shreya.rao429@outlook.com,11,CUST-00429,Shreya Rao,0.215,0,Other,2,0,0,0,0,0,0,0,0
+Basic,Delhi,2023-09-10,9437458857,48,110001,1328.24,5,siddharth.srinivasan739@outlook.com,12,CUST-00739,Unknown,0.278,1,Male,6,0,0,0,1,0,0,1,0
+Basic,Mumbai,2025-03-18,7320370141,39,400001,1456.09,10,nikhil.desai.chandra811@example.com,11,CUST-00811,Nikhil Desai Chandra,0.383,0,Male,1,0,0,0,0,0,1,0,0
+Premium,Mumbai,2022-03-15,7971512799,59,400001,7758.22,43,akash.patel.singh477@mail.in,21,CUST-00477,Akash Patel Singh,0.125,1,Male,3,0,1,0,0,0,0,0,0
+Basic,Chennai,2023-11-19,6193862708,75,600001,1530.86,1,bhavna.reddy241@example.com,14,CUST-00241,Bhavna Reddy,0.265,1,Female,6,0,0,0,0,1,0,0,0
+Standard,Ahmedabad,2023-06-18,8834009205,41,380001,2346.41,8,ayush.mehta393@proton.me,9,CUST-00393,Ayush Mehta,0.344,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-11-04,6686176324,72,400001,3825.49,3,zoya.rao186@example.com,13,CUST-00186,Zoya Rao,0.4,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-12-09,9121419691,69,400001,2091.27,84,saanvi.chandra.mehta956@example.com,8,CUST-00956,Saanvi Chandra Mehta,0.293,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Mumbai,2024-12-06,8948864608,34,400001,1618.14,93,lohith.reddy.joshi890@gmail.com,13,CUST-00890,Lohith Reddy Joshi,0.299,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-03-15,9350984027,33,560001,1851.29,28,sahana.singh.shah1178@proton.me,7,CUST-01178,Sahana Singh Shah,0.11,0,Other,5,0,1,0,0,0,0,0,0
+Standard,Ahmedabad,2024-06-26,6940661837,39,380001,2811.88,0,priya.reddy472@mail.in,18,CUST-00472,Priya Reddy,0.126,0,Female,1,0,0,0,0,0,0,0,0
+Premium,Pune,2022-03-15,6752678829,28,411001,4067.43,40,zoya.agarwal.rao761@example.com,20,CUST-00761,Zoya Agarwal Rao,0.1,1,Female,3,0,1,0,0,0,0,0,0
+Basic,Pune,2024-02-15,6136279371,45,411001,1174.3,13,nisha.patel93@proton.me,11,CUST-00093,Unknown,0.104,0,Female,1,0,0,0,0,0,1,1,0
+Standard,Chennai,2025-01-20,8226782304,37,600001,3728.09,5,ayush.verma558@proton.me,17,CUST-00558,Ayush Verma,0.066,0,Female,2,0,0,0,0,1,0,0,1
+Standard,Mumbai,2024-08-14,7482636342,30,400001,3728.09,72,lakshmi.gowda270@gmail.com,15,CUST-00270,Unknown,0.119,1,Female,2,0,0,0,0,1,0,1,1
+Basic,Bengaluru,2022-03-15,9223765720,25,560001,1684.37,75,ishita.bhat980@gmail.com,8,CUST-00980,Ishita Bhat,0.273,0,Male,2,0,1,0,0,0,0,0,1
+Premium,Mumbai,2022-04-03,8677948867,47,400001,8486.91,4,madhav.reddy1092@mail.in,30,CUST-01092,Madhav Reddy,0.055,0,Male,2,0,0,0,1,0,0,0,0
+Premium,Mumbai,2024-07-27,7158629981,56,400001,9271.51,7,sahana.srinivasan1138@proton.me,30,CUST-01138,Sahana Srinivasan,0.149,1,Male,3,0,0,0,0,0,0,0,0
+Standard,Pune,2023-01-13,6317395990,67,411001,3668.88,8,abhishek.shetty.joshi630@gmail.com,12,CUST-00630,Abhishek Shetty Joshi,0.039,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Chennai,2024-05-02,7974162431,72,600001,4808.92,49,meera.agarwal1140@gmail.com,12,CUST-01140,Meera Agarwal,0.324,0,Male,2,1,0,0,0,0,0,0,1
+Basic,Delhi,2024-01-24,9041266098,48,110001,9271.51,130,saanvi.nair.iyer1144@outlook.com,11,CUST-01144,Saanvi Nair Iyer,0.116,1,Female,5,0,0,0,1,0,1,0,0
+Basic,Mumbai,2022-10-01,7902099946,27,400001,1329.55,41,abhishek.reddy939@outlook.com,7,CUST-00939,Abhishek Reddy,0.4,0,Female,0,1,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-01-02,7791173577,23,500001,1266.59,24,zoya.kulkarni431@example.com,12,CUST-00431,Zoya Kulkarni,0.023,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-06-26,6398844704,52,400001,1556.11,0,abhishek.verma.reddy1172@mail.in,11,CUST-01172,Abhishek Verma Reddy,0.077,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2025-03-26,6312380234,42,560001,2791.61,80,aarav.agarwal.singh1130@gmail.com,15,CUST-01130,Aarav Agarwal Singh,0.043,1,Female,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-08-06,6146836206,72,560001,4325.87,3,charan.shetty173@proton.me,14,CUST-00173,Charan Shetty,0.103,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-03-28,7269092749,22,560001,833.59,5,pranav.kumar251@example.com,5,CUST-00251,Pranav Kumar,0.162,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2023-03-13,9969059531,48,500001,1434.37,11,abhishek.bhat.agarwal1175@gmail.com,14,CUST-01175,Abhishek Bhat Agarwal,0.04,0,Female,2,0,0,0,1,0,0,0,0
+Premium,Delhi,2022-03-15,6285367146,45,110001,2593.91,15,veda.gowda1119@outlook.com,14,CUST-01119,Veda Gowda,0.253,0,Male,1,0,1,0,0,0,0,0,0
+Premium,Delhi,2023-09-30,9431603990,36,110001,7234.8,63,ananya.menon743@proton.me,21,CUST-00743,Unknown,0.077,0,Male,6,0,0,0,0,1,0,1,0
+Basic,Pune,2025-03-01,9245747681,48,411001,1749.89,44,aditya.gowda.bhat793@proton.me,14,CUST-00793,Aditya Gowda Bhat,0.221,0,Male,2,0,0,0,1,0,0,0,0
+Premium,Delhi,2025-06-06,9396401935,24,110001,7380.8,19,rahul.iyer.chandra294@outlook.com,25,CUST-00294,Rahul Iyer Chandra,0.175,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2024-11-10,8051452756,48,380001,1361.02,14,aisha.desai694@outlook.com,7,CUST-00694,Aisha Desai,0.332,0,Male,2,0,0,0,1,0,0,0,0
+Premium,Bengaluru,2024-02-10,8888184925,50,560001,7355.05,24,vikram.kulkarni614@outlook.com,18,CUST-00614,Vikram Kulkarni,0.036,0,Male,3,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2024-06-30,9167880569,55,560001,4625.11,6,veda.hegde190@gmail.com,25,CUST-00190,Unknown,0.153,1,Female,1,0,0,0,0,0,0,1,0
+Standard,Pune,2022-06-04,9524209999,44,411001,3493.58,0,shreya.reddy345@gmail.com,15,CUST-00345,Shreya Reddy,0.209,1,Male,4,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2025-01-06,7337469500,48,500001,1530.86,65,veda.mehta.kulkarni636@example.com,9,CUST-00636,Veda Mehta Kulkarni,0.269,0,Male,2,0,0,0,0,1,0,0,0
+Standard,Hyderabad,2022-11-30,8030572629,59,500001,5486.24,21,arjun.shetty670@gmail.com,17,CUST-00670,Arjun Shetty,0.1,1,Male,1,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-01-18,7408441170,61,400001,2276.38,47,pranav.joshi.desai1070@gmail.com,12,CUST-01070,Pranav Joshi Desai,0.392,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2025-01-16,8454863970,27,380001,1931.78,5,sanya.kulkarni698@proton.me,14,CUST-00698,Sanya Kulkarni,0.203,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Mumbai,2023-03-29,6535477825,73,400001,1575.41,30,vikram.kumar765@gmail.com,10,CUST-00765,Vikram Kumar,0.222,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Pune,2024-01-11,9529623151,19,411001,2580.86,8,kavya.mehta1105@gmail.com,10,CUST-01105,Kavya Mehta,0.207,0,Female,6,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-08-12,7869434791,22,560001,4986.27,44,saanvi.reddy838@proton.me,20,CUST-00838,Saanvi Reddy,0.232,1,Male,0,0,0,0,0,0,0,0,0
+Standard,Pune,2025-03-05,9679525515,18,411001,4194.21,87,anjali.gupta483@proton.me,13,CUST-00483,Anjali Gupta,0.12,1,Female,2,0,0,0,0,0,0,0,0
+Basic,Kolkata,2023-06-12,7798359018,66,700001,4572.76,94,meera.gupta796@example.com,19,CUST-00796,Meera Gupta,0.053,0,Female,2,1,0,0,0,0,0,0,0
+Standard,Pune,2023-11-07,7276159623,64,411001,4488.6,42,dhruv.mehta66@example.com,20,CUST-00066,Dhruv Mehta,0.218,1,Male,3,0,0,0,0,0,0,0,0
+Standard,Kolkata,2023-10-21,6479318740,27,700001,3541.55,34,rhea.shetty564@outlook.com,25,CUST-00564,Rhea Shetty,0.346,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2024-09-04,8026232106,72,380001,1772.0,12,aditya.bhat516@example.com,18,CUST-00516,Aditya Bhat,0.4,0,Male,3,0,0,0,0,0,0,0,0
+Premium,Pune,2022-09-08,8842694498,34,411001,4892.44,12,divya.joshi.gupta1012@mail.in,18,CUST-01012,Unknown,0.204,1,Female,3,0,0,0,0,0,0,1,0
+Standard,Bengaluru,2022-03-16,8812502936,22,560001,3191.11,0,nisha.menon1061@example.com,18,CUST-01061,Nisha Menon,0.384,0,Female,5,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-03-04,7487767547,51,560001,2420.39,92,saanvi.gowda.hegde1005@gmail.com,15,CUST-01005,Saanvi Gowda Hegde,0.188,0,Male,2,1,0,0,0,0,0,0,0
+Standard,Pune,2022-03-15,6059654055,21,411001,3320.19,10,kabir.singh1047@mail.in,15,CUST-01047,Kabir Singh,0.241,0,Male,3,0,1,0,0,0,0,0,0
+Standard,Mumbai,2025-01-08,6107310799,36,400001,4602.61,16,zoya.verma495@gmail.com,30,CUST-00495,Zoya Verma,0.203,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Pune,2023-04-12,8307502603,28,411001,1604.85,11,harsh.gupta16@example.com,9,CUST-00016,Harsh Gupta,0.25,0,Female,3,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-12-17,7109531558,74,560001,2790.37,38,gaurav.srinivasan1107@mail.in,16,CUST-01107,Gaurav Srinivasan,0.33,0,Female,4,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2025-04-13,6501421530,48,500001,1693.35,22,kavya.kumar537@mail.in,14,CUST-00537,Kavya Kumar,0.4,0,Female,6,1,0,0,1,0,0,0,0
+Standard,Delhi,2023-11-15,6440049962,64,110001,2228.73,3,sneha.kulkarni1020@gmail.com,8,CUST-01020,Sneha Kulkarni,0.136,0,Female,2,0,0,0,0,0,0,0,1
+Premium,Delhi,2022-09-01,9463793232,63,110001,6655.15,19,kavya.nair.shah726@example.com,22,CUST-00726,Kavya Nair Shah,0.252,1,Female,5,0,0,0,0,0,0,0,0
+Basic,Delhi,2024-04-01,8729516326,66,110001,1530.86,24,charan.srinivasan.reddy960@gmail.com,10,CUST-00960,Charan Srinivasan Reddy,0.356,0,Male,0,0,0,0,0,1,0,0,0
+Basic,Bengaluru,2024-02-27,6044705278,25,560001,1910.69,22,aisha.verma367@mail.in,15,CUST-00367,Aisha Verma,0.128,1,Female,6,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2024-01-11,8604368662,48,500001,4924.85,77,rohan.chandra448@proton.me,22,CUST-00448,Rohan Chandra,0.063,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-11-19,6618478262,45,110001,1533.58,32,nikhil.kulkarni6@example.com,13,CUST-00006,Nikhil Kulkarni,0.11,0,Female,2,1,0,0,0,0,0,0,0
+Basic,Mumbai,2025-05-11,9288763871,54,400001,1956.32,6,bhavna.gupta443@proton.me,16,CUST-00443,Bhavna Gupta,0.241,0,Female,2,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2023-04-08,9116499348,73,560001,4658.66,71,rahul.srinivasan.shah151@example.com,10,CUST-00151,Rahul Srinivasan Shah,0.074,1,Female,2,0,0,0,0,0,0,0,0
+Basic,Kolkata,2025-06-05,7180593709,72,700001,1565.79,19,rahul.shetty275@gmail.com,14,CUST-00275,Rahul Shetty,0.378,0,Female,3,0,0,0,0,0,0,0,0
+Premium,Pune,2023-05-02,9908799093,66,411001,7234.8,21,arpita.shah497@mail.in,30,CUST-00497,Arpita Shah,0.138,1,Female,1,0,0,0,0,1,0,0,0
+Basic,Delhi,2025-02-18,9397147217,39,110001,1530.86,4,sahana.joshi653@proton.me,17,CUST-00653,Sahana Joshi,0.059,0,Female,3,0,0,0,0,1,0,0,0
+Basic,Ahmedabad,2023-09-06,7814341596,74,380001,1857.31,66,aditya.kumar161@example.com,11,CUST-00161,Aditya Kumar,0.183,0,Female,2,1,0,0,0,0,0,0,1
+Premium,Hyderabad,2024-07-25,6289705352,41,500001,5695.0,53,yash.patel83@proton.me,18,CUST-00083,Yash Patel,0.121,1,Female,3,0,0,0,0,0,0,0,1
+Basic,Kolkata,2022-03-15,8985292629,36,700001,7686.69,52,sneha.reddy.hegde581@example.com,25,CUST-00581,Sneha Reddy Hegde,0.336,1,Male,3,1,1,0,0,0,0,0,0
+Standard,Delhi,2023-08-15,8711274903,36,110001,2493.4,58,nisha.menon.gupta654@outlook.com,12,CUST-00654,Unknown,0.257,0,Female,1,0,0,0,0,0,0,1,0
+Basic,Chennai,2022-04-22,8143655746,69,600001,1298.27,130,sahana.iyer628@proton.me,10,CUST-00628,Sahana Iyer,0.366,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-11-29,7522375592,27,560001,4986.22,19,bhavna.nair.shetty356@example.com,17,CUST-00356,Bhavna Nair Shetty,0.339,1,Male,1,0,0,0,0,0,0,0,0
+Premium,Mumbai,2024-10-10,8349063102,53,400001,8417.04,45,madhav.chandra846@example.com,22,CUST-00846,Madhav Chandra,0.228,1,Female,4,0,0,0,0,0,0,0,0
+Standard,Delhi,2023-08-30,9703130221,39,110001,5300.63,100,aditya.kulkarni827@mail.in,15,CUST-00827,Unknown,0.068,1,Female,3,0,0,0,0,0,1,1,0
+Basic,Mumbai,2024-01-14,8721797299,42,400001,2388.53,21,aisha.kulkarni237@mail.in,10,CUST-00237,Aisha Kulkarni,0.127,0,Female,3,1,0,0,0,0,0,0,0
+Premium,Ahmedabad,2023-03-28,8589694013,35,380001,5582.06,11,rahul.menon357@mail.in,21,CUST-00357,Rahul Menon,0.231,0,Female,4,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-12-18,8095291324,73,560001,4407.0,23,saanvi.mehta262@mail.in,15,CUST-00262,Saanvi Mehta,0.171,1,Female,1,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-01-26,8504981348,32,400001,5271.42,15,divya.reddy753@proton.me,20,CUST-00753,Divya Reddy,0.305,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Chennai,2023-08-31,6072412529,66,600001,1636.3,93,dhruv.kulkarni727@mail.in,7,CUST-00727,Dhruv Kulkarni,0.036,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2025-05-26,6812232298,26,500001,4123.93,10,ishita.kulkarni39@outlook.com,16,CUST-00039,Ishita Kulkarni,0.165,0,Male,5,1,0,0,0,0,0,0,0
+Premium,Hyderabad,2024-06-19,6452906234,34,500001,7234.8,62,samarth.singh.menon714@outlook.com,30,CUST-00714,Samarth Singh Menon,0.217,1,Male,5,0,0,0,0,1,0,0,0
+Standard,Pune,2024-10-26,0000000000,42,411001,2671.07,108,zoya.desai582@mail.in,14,CUST-00582,Zoya Desai,0.346,1,Female,2,0,0,1,0,0,0,0,1
+Premium,Kolkata,2023-08-06,7262703205,51,700001,7234.8,54,aisha.hegde599@outlook.com,22,CUST-00599,Aisha Hegde,0.216,1,Male,2,0,0,0,0,1,0,0,0
+Premium,Mumbai,2022-04-02,7689811024,53,400001,8891.85,17,saurabh.bhat.verma297@mail.in,28,CUST-00297,Saurabh Bhat Verma,0.317,0,Other,3,0,0,0,0,0,0,0,1
+Basic,Ahmedabad,2022-03-26,7548814626,38,380001,1030.06,130,meera.shah.kapoor901@example.com,9,CUST-00901,Meera Shah Kapoor,0.177,0,Male,0,0,0,0,0,0,0,0,0
+Premium,Delhi,2025-01-12,7180203563,21,110001,5484.75,18,akash.nair810@gmail.com,18,CUST-00810,Akash Nair,0.049,1,Male,6,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-09-08,8227079126,58,560001,3728.09,31,siddharth.joshi568@proton.me,20,CUST-00568,Siddharth Joshi,0.4,0,Female,2,0,0,0,0,1,0,0,0
+Standard,Delhi,2022-07-04,6690257010,21,110001,3234.56,84,charan.gupta.nair857@mail.in,15,CUST-00857,Charan Gupta Nair,0.287,1,Male,3,0,0,0,0,0,1,0,0
+Standard,Hyderabad,2023-10-29,7575892315,38,500001,3550.66,47,lakshmi.iyer1115@gmail.com,21,CUST-01115,Lakshmi Iyer,0.4,0,Female,4,0,0,0,0,0,0,0,0
+Standard,Ahmedabad,2023-07-31,7335266548,30,380001,2433.37,60,kiran.sharma.gupta1021@example.com,10,CUST-01021,Kiran Sharma Gupta,0.204,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2025-02-17,6292536519,21,400001,1944.39,10,ananya.bhat301@example.com,8,CUST-00301,Ananya Bhat,0.211,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2023-11-12,6371511733,20,400001,9271.51,4,rohan.joshi.shetty620@gmail.com,7,CUST-00620,Rohan Joshi Shetty,0.15,0,Male,4,0,0,0,0,0,0,0,0
+Premium,Chennai,2023-05-04,8002196177,27,600001,5469.38,19,charan.patel763@proton.me,19,CUST-00763,Charan Patel,0.34,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-03-15,9366068378,44,560001,1685.11,2,akash.gupta437@mail.in,13,CUST-00437,Akash Gupta,0.214,0,Male,2,0,1,0,0,0,0,0,0
+Basic,Kolkata,2022-02-05,7675671471,51,700001,3070.24,86,ayush.nair335@gmail.com,8,CUST-00335,Ayush Nair,0.149,0,Male,2,1,0,0,0,0,0,0,0
+Standard,Mumbai,2023-07-01,9557282582,69,400001,4303.34,59,aditya.chandra658@proton.me,15,CUST-00658,Aditya Chandra,0.141,0,Male,2,0,0,0,0,0,1,0,1
+Basic,Chennai,2022-04-02,8272153695,27,600001,960.32,23,saanvi.shah21@example.com,8,CUST-00021,Saanvi Shah,0.023,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Mumbai,2025-01-06,6745696566,22,400001,2211.13,8,lohith.srinivasan866@example.com,12,CUST-00866,Lohith Srinivasan,0.191,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Hyderabad,2023-02-05,9453178172,41,500001,9271.51,7,akash.singh.kumar1055@gmail.com,26,CUST-01055,Akash Singh Kumar,0.112,0,Male,3,0,0,0,0,0,0,0,1
+Basic,Hyderabad,2022-05-23,9414378541,73,500001,986.28,5,abhishek.hegde.rao678@proton.me,7,CUST-00678,Abhishek Hegde Rao,0.216,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Delhi,2023-11-14,7737279389,21,110001,1471.11,48,aarav.gowda.shetty789@outlook.com,7,CUST-00789,Aarav Gowda Shetty,0.108,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-08-10,7635699796,45,560001,1224.79,43,harsh.gowda.reddy327@mail.in,9,CUST-00327,Harsh Gowda Reddy,0.1,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Chennai,2023-07-25,6323083797,66,600001,1533.05,31,siddharth.rao.kumar978@proton.me,15,CUST-00978,Siddharth Rao Kumar,0.188,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-12-11,9870295753,27,500001,1820.0,15,sanya.sharma53@proton.me,10,CUST-00053,Sanya Sharma,0.302,0,Female,6,0,0,0,0,0,0,0,0
+Premium,Delhi,2022-07-13,7974187351,47,110001,7234.8,127,aisha.rao.gupta37@mail.in,27,CUST-00037,Aisha Rao Gupta,0.201,1,Female,3,0,0,0,1,1,0,0,0
+Premium,Bengaluru,2022-11-09,9178520172,23,560001,5290.32,34,anirudh.kulkarni1104@outlook.com,21,CUST-01104,Anirudh Kulkarni,0.255,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-01-11,6365694479,58,400001,1663.29,16,sneha.shah.srinivasan137@mail.in,9,CUST-00137,Sneha Shah Srinivasan,0.236,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-02-27,7324729751,48,560001,3936.55,14,tanvi.kapoor.gowda1154@outlook.com,16,CUST-01154,Tanvi Kapoor Gowda,0.223,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Delhi,2023-12-02,6951487696,32,110001,3241.68,1,varun.kumar775@gmail.com,15,CUST-00775,Varun Kumar,0.099,0,Male,2,0,0,0,0,0,1,0,0
+Premium,Delhi,2022-03-15,6337743605,26,110001,7052.69,30,nikhil.menon.chandra752@mail.in,25,CUST-00752,Nikhil Menon Chandra,0.192,0,Male,3,0,1,0,0,0,0,0,0
+Standard,Delhi,2023-10-23,6999887033,50,110001,4162.8,6,anjali.shah667@mail.in,25,CUST-00667,Anjali Shah,0.4,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-03-15,8665353134,33,500001,2079.1,66,kavya.iyer.patel1197@mail.in,9,CUST-01197,Kavya Iyer Patel,0.12,0,Female,2,1,1,0,0,0,0,0,0
+Basic,Mumbai,2022-04-04,6532774825,47,400001,1525.42,107,aisha.shah669@outlook.com,14,CUST-00669,Aisha Shah,0.182,1,Female,5,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2025-01-23,7537205855,46,500001,4172.04,12,siddharth.gowda1034@outlook.com,18,CUST-01034,Siddharth Gowda,0.119,0,Male,2,1,0,0,0,0,0,0,0
+Basic,Mumbai,2022-03-15,7724224465,66,400001,1579.73,44,madhav.patel.mehta671@example.com,11,CUST-00671,Madhav Patel Mehta,0.151,0,Female,5,0,1,0,0,0,1,0,0
+Basic,Bengaluru,2023-08-08,8239594316,34,560001,1530.86,127,kritika.srinivasan.iyer794@outlook.com,12,CUST-00794,Kritika Srinivasan Iyer,0.312,0,Male,2,0,0,0,0,1,0,0,0
+Basic,Delhi,2024-02-23,9787743930,52,110001,1049.5,13,madhav.srinivasan215@gmail.com,7,CUST-00215,Madhav Srinivasan,0.028,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Delhi,2022-08-26,6961910261,72,110001,7234.8,9,harsh.shah484@outlook.com,25,CUST-00484,Unknown,0.175,1,Male,6,0,0,0,0,1,0,1,0
+Basic,Delhi,2023-11-29,9980675349,18,110001,11.56,31,meera.hegde79@outlook.com,11,CUST-00079,Meera Hegde,0.4,0,Male,2,0,0,0,0,0,1,0,0
+Basic,Chennai,2025-03-10,9720765729,52,600001,1698.97,13,amit.menon.joshi223@proton.me,9,CUST-00223,Amit Menon Joshi,0.129,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-03-15,9291320151,24,500001,1717.33,13,pranav.kulkarni252@mail.in,13,CUST-00252,Pranav Kulkarni,0.257,0,Other,0,0,1,0,0,0,0,0,0
+Basic,Delhi,2023-11-07,8217360813,63,110001,1546.75,2,nisha.srinivasan.kumar1145@gmail.com,11,CUST-01145,Nisha Srinivasan Kumar,0.245,0,Male,3,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2022-01-19,6552902908,26,500001,4345.54,72,ayush.nair.reddy872@mail.in,24,CUST-00872,Ayush Nair Reddy,0.131,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-03-15,7966181032,73,110001,1670.22,98,meera.agarwal.menon334@outlook.com,8,CUST-00334,Meera Agarwal Menon,0.075,1,Female,2,0,1,0,0,0,0,0,1
+Basic,Chennai,2022-01-20,9102103530,34,600001,1557.49,17,rahul.desai162@mail.in,10,CUST-00162,Rahul Desai,0.067,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-11-27,6182863071,70,500001,1266.83,1,gaurav.hegde.sharma1037@mail.in,11,CUST-01037,Gaurav Hegde Sharma,0.273,0,Female,1,1,0,0,0,0,1,0,0
+Standard,Kolkata,2023-02-16,7315538857,47,700001,2954.05,27,sneha.desai.bhat534@outlook.com,15,CUST-00534,Sneha Desai Bhat,0.4,1,Female,2,0,0,0,0,0,1,0,0
+Basic,Pune,2023-08-05,9747026630,48,411001,9271.51,130,saurabh.agarwal67@mail.in,12,CUST-00067,Saurabh Agarwal,0.189,1,Male,4,0,0,0,0,0,0,0,0
+Standard,Delhi,2022-01-02,8787692935,22,110001,5825.7,80,pooja.kapoor970@gmail.com,27,CUST-00970,Pooja Kapoor,0.339,1,Male,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-02-27,8300353189,28,560001,4485.25,26,harsh.sharma622@mail.in,16,CUST-00622,Harsh Sharma,0.116,0,Female,2,0,0,0,0,0,0,0,1
+Basic,Pune,2025-02-21,9625615130,56,411001,1340.87,120,arpita.verma46@example.com,8,CUST-00046,Arpita Verma,0.054,1,Female,6,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-03-15,7900830311,75,400001,1728.34,66,harsh.gowda576@example.com,11,CUST-00576,Harsh Gowda,0.371,1,Male,2,0,1,0,0,0,1,0,1
+Basic,Delhi,2024-11-19,6479535357,74,110001,5302.1,11,pooja.nair456@example.com,16,CUST-00456,Pooja Nair,0.016,1,Male,2,1,0,0,0,0,0,0,1
+Basic,Bengaluru,2024-06-19,9267574760,51,560001,1304.16,67,anirudh.reddy731@example.com,18,CUST-00731,Anirudh Reddy,0.302,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Chennai,2023-03-11,6852347687,68,600001,1073.18,130,nikhil.shetty.gupta485@gmail.com,7,CUST-00485,Nikhil Shetty Gupta,0.223,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-04-19,9081540518,65,110001,1719.94,9,zoya.joshi925@gmail.com,12,CUST-00925,Zoya Joshi,0.259,0,Female,3,0,0,0,0,0,0,0,0
+Premium,Pune,2025-03-20,6184444165,47,411001,7234.8,46,charan.desai.singh310@gmail.com,12,CUST-00310,Charan Desai Singh,0.149,1,Other,3,0,0,0,1,1,0,0,1
+Basic,Bengaluru,2025-01-05,6143542528,22,560001,716.56,16,siddharth.iyer1181@example.com,8,CUST-01181,Unknown,0.082,0,Male,4,0,0,0,0,0,0,1,0
+Standard,Delhi,2024-12-23,6041314025,75,110001,3283.24,25,shreya.menon546@example.com,20,CUST-00546,Shreya Menon,0.202,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-08-31,8230208028,53,400001,1330.9,6,rahul.gupta214@outlook.com,5,CUST-00214,Rahul Gupta,0.4,1,Male,3,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2024-10-20,8891027190,54,560001,8621.39,61,gaurav.shetty.nair773@proton.me,21,CUST-00773,Gaurav Shetty Nair,0.147,1,Male,2,0,0,0,0,0,0,0,0
+Standard,Delhi,2023-06-16,7008829485,30,110001,1065.0,10,pooja.gupta.menon62@mail.in,12,CUST-00062,Pooja Gupta Menon,0.258,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-04-18,8857055699,44,560001,2879.41,80,anjali.hegde271@example.com,18,CUST-00271,Anjali Hegde,0.169,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Delhi,2022-10-24,7493771167,44,110001,9271.51,70,divya.singh.desai1199@outlook.com,15,CUST-01199,Divya Singh Desai,0.15,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2024-04-08,6664369288,26,500001,1682.37,19,pranav.desai311@example.com,7,CUST-00311,Pranav Desai,0.335,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Delhi,2023-01-13,8439612041,22,110001,1332.81,130,charan.shetty.gupta376@example.com,13,CUST-00376,Unknown,0.139,1,Male,1,0,0,0,0,0,0,1,0
+Basic,Delhi,2023-07-12,9782418718,21,110001,1530.86,127,aditya.mehta.reddy539@outlook.com,9,CUST-00539,Unknown,0.182,0,Female,0,0,0,0,0,1,0,1,0
+Standard,Delhi,2022-03-15,9226511117,20,110001,3800.24,20,yash.hegde.iyer899@outlook.com,24,CUST-00899,Yash Hegde Iyer,0.135,1,Male,5,0,1,0,0,0,0,0,0
+Premium,Chennai,2022-10-30,6803125539,64,600001,5762.7,34,soham.mehta113@proton.me,15,CUST-00113,Soham Mehta,0.191,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-02-05,6959206277,60,560001,1044.08,35,rohan.kumar548@proton.me,6,CUST-00548,Unknown,0.18,0,Male,2,0,0,0,0,0,0,1,0
+Standard,Mumbai,2023-12-26,7373279688,56,400001,5686.16,58,veda.srinivasan.agarwal877@mail.in,15,CUST-00877,Veda Srinivasan Agarwal,0.377,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Kolkata,2024-09-13,6966715311,54,700001,1475.3,14,pranav.nair.menon1155@gmail.com,10,CUST-01155,Pranav Nair Menon,0.118,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Pune,2023-11-24,6312144696,37,411001,7234.8,11,varun.sharma.desai933@proton.me,30,CUST-00933,Varun Sharma Desai,0.091,1,Female,3,0,0,0,0,1,0,0,1
+Standard,Bengaluru,2024-03-12,7533425771,42,560001,4198.27,3,lohith.kulkarni522@mail.in,20,CUST-00522,Lohith Kulkarni,0.223,1,Male,2,0,0,0,1,0,0,0,0
+Standard,Delhi,2023-08-28,6906790527,45,110001,4289.95,8,priya.kapoor.bhat716@example.com,19,CUST-00716,Priya Kapoor Bhat,0.077,0,Female,3,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2024-02-18,9090518498,56,560001,9271.51,62,rhea.bhat812@mail.in,30,CUST-00812,Unknown,0.268,1,Female,3,0,0,0,0,0,0,1,0
+Standard,Chennai,2022-04-19,6055693536,69,600001,5893.17,61,priya.patel511@example.com,15,CUST-00511,Priya Patel,0.276,1,Female,4,0,0,0,0,0,1,0,0
+Premium,Bengaluru,2022-03-15,6283393795,22,560001,6534.93,22,vikram.sharma414@outlook.com,24,CUST-00414,Vikram Sharma,0.039,1,Female,6,0,0,0,0,0,1,0,0
+Basic,Bengaluru,2022-03-15,6425219370,48,560001,4624.7,10,charan.mehta689@outlook.com,11,CUST-00689,Charan Mehta,0.324,0,Female,2,1,1,0,1,0,1,0,0
+Standard,Delhi,2022-03-15,8709239897,29,110001,5531.9,26,akash.bhat419@outlook.com,23,CUST-00419,Akash Bhat,0.327,1,Female,2,0,1,0,0,0,0,0,0
+Basic,Mumbai,2022-08-11,9995084945,59,400001,1563.85,23,devika.reddy.nair362@mail.in,11,CUST-00362,Devika Reddy Nair,0.372,1,Male,4,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-05-20,9072907594,24,560001,797.94,1,sahana.bhat506@example.com,6,CUST-00506,Unknown,0.341,0,Female,1,0,0,0,0,0,0,1,0
+Standard,Mumbai,2023-02-17,6925316435,22,400001,4656.61,130,soham.bhat640@gmail.com,13,CUST-00640,Soham Bhat,0.022,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Kolkata,2024-03-09,6812986667,24,700001,988.98,67,rohan.kapoor566@example.com,5,CUST-00566,Rohan Kapoor,0.228,0,Female,3,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2024-04-09,9633173862,47,560001,4467.04,0,charan.shah.kapoor814@outlook.com,22,CUST-00814,Charan Shah Kapoor,0.188,1,Male,6,0,0,0,1,0,0,0,0
+Standard,Pune,2024-03-26,8807915851,61,411001,3469.77,40,sneha.srinivasan894@outlook.com,15,CUST-00894,Sneha Srinivasan,0.016,1,Female,5,0,0,0,0,0,1,0,0
+Basic,Mumbai,2022-11-06,6551839105,56,400001,499.0,130,ananya.singh.kapoor59@outlook.com,5,CUST-00059,Ananya Singh Kapoor,0.209,1,Female,1,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2022-01-07,6365534625,58,380001,5150.87,16,nisha.mehta.srinivasan1033@proton.me,24,CUST-01033,Nisha Mehta Srinivasan,0.162,1,Male,2,1,0,0,0,0,0,0,0
+Standard,Pune,2023-03-11,9660213548,70,411001,3728.09,48,meera.reddy586@example.com,15,CUST-00586,Meera Reddy,0.193,0,Male,3,0,0,0,0,1,1,0,0
+Basic,Pune,2023-03-09,9054889080,62,411001,1530.86,97,kavya.kulkarni210@gmail.com,16,CUST-00210,Kavya Kulkarni,0.177,0,Other,3,0,0,0,0,1,0,0,0
+Standard,Kolkata,2023-02-20,6254687321,28,700001,3728.09,14,yash.srinivasan.desai966@example.com,15,CUST-00966,Yash Srinivasan Desai,0.113,1,Female,6,0,0,0,0,1,0,0,0
+Basic,Bengaluru,2023-03-24,6772097398,71,560001,1442.5,110,saurabh.desai.joshi508@proton.me,5,CUST-00508,Saurabh Desai Joshi,0.109,1,Male,6,0,0,0,0,0,0,0,0
+Basic,Chennai,2023-06-25,8937096071,75,600001,1465.68,103,siddharth.sharma51@example.com,5,CUST-00051,Siddharth Sharma,0.287,0,Female,2,0,0,0,0,0,0,0,0
+Premium,Pune,2022-06-21,6538931628,32,411001,6134.4,33,pooja.shetty313@proton.me,26,CUST-00313,Pooja Shetty,0.031,1,Female,1,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2023-12-25,8514579738,26,500001,1565.83,42,pranav.kumar.rao780@gmail.com,11,CUST-00780,Pranav Kumar Rao,0.124,1,Male,1,1,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-07-04,0000000000,62,560001,2974.85,7,tanvi.rao1011@example.com,13,CUST-01011,Tanvi Rao,0.201,0,Female,4,0,0,1,0,0,0,0,0
+Premium,Chennai,2022-02-26,8392117966,65,600001,9271.51,85,rahul.kumar32@mail.in,25,CUST-00032,Rahul Kumar,0.332,1,Female,2,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2022-05-16,7188562877,62,500001,3775.09,14,divya.iyer.srinivasan547@mail.in,15,CUST-00547,Divya Iyer Srinivasan,0.029,1,Male,0,0,0,0,0,0,0,0,0
+Basic,Delhi,2025-02-22,7666073874,70,110001,819.43,40,charan.gupta394@outlook.com,10,CUST-00394,Charan Gupta,0.102,0,Female,1,0,0,0,0,0,0,0,0
+Premium,Mumbai,2022-03-25,8979549005,69,400001,8959.76,5,divya.shah.hegde754@outlook.com,29,CUST-00754,Divya Shah Hegde,0.382,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Pune,2025-01-27,9643545216,69,411001,1618.28,20,rhea.hegde741@example.com,9,CUST-00741,Rhea Hegde,0.257,0,Male,0,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2023-01-17,6797840464,18,500001,3728.09,0,soham.shah606@example.com,14,CUST-00606,Soham Shah,0.191,0,Female,3,0,0,0,0,1,0,0,0
+Premium,Hyderabad,2025-05-27,9485337004,69,500001,9271.51,2,saanvi.verma860@gmail.com,30,CUST-00860,Saanvi Verma,0.173,1,Male,3,0,0,0,0,0,0,0,0
+Standard,Ahmedabad,2022-06-14,7423502063,25,380001,3287.09,26,bhavna.patel204@outlook.com,15,CUST-00204,Bhavna Patel,0.24,1,Male,4,0,0,0,0,0,1,0,0
+Standard,Bengaluru,2024-12-31,7978481791,61,560001,3743.67,19,saanvi.menon782@mail.in,12,CUST-00782,Saanvi Menon,0.357,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Chennai,2022-04-18,6580541729,28,600001,1418.74,9,rhea.rao261@example.com,5,CUST-00261,Rhea Rao,0.325,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-09-05,8338177825,65,110001,1437.85,8,yash.menon.desai644@outlook.com,11,CUST-00644,Yash Menon Desai,0.37,0,Female,3,0,0,0,0,0,1,0,0
+Standard,Delhi,2022-03-15,8753659000,23,110001,4703.64,54,kiran.mehta843@proton.me,12,CUST-00843,Kiran Mehta,0.075,1,Male,2,0,1,0,0,0,0,0,1
+Standard,Mumbai,2024-07-30,7900146396,36,400001,4788.33,9,veda.desai871@example.com,19,CUST-00871,Unknown,0.259,0,Female,2,0,0,0,0,0,0,1,0
+Basic,Hyderabad,2022-02-03,8901046269,54,500001,1530.86,38,sanya.verma102@mail.in,22,CUST-00102,Sanya Verma,0.036,1,Male,4,1,0,0,0,1,0,0,0
+Basic,Delhi,2024-04-06,6819785663,51,110001,1698.71,57,charan.sharma695@gmail.com,16,CUST-00695,Unknown,0.101,0,Female,1,0,0,0,0,0,0,1,0
+Standard,Hyderabad,2023-04-13,7257570713,44,500001,3389.27,21,madhav.shetty.agarwal101@example.com,19,CUST-00101,Madhav Shetty Agarwal,0.368,1,Male,5,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2024-04-29,8142005999,72,560001,6385.13,0,saanvi.chandra.patel239@outlook.com,19,CUST-00239,Saanvi Chandra Patel,0.097,1,Female,0,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-03-15,9838551534,61,110001,1362.56,3,sanya.shetty1128@proton.me,7,CUST-01128,Sanya Shetty,0.119,0,Male,3,0,1,0,0,0,0,0,0
+Standard,Bengaluru,2024-07-17,8738732721,67,560001,4332.09,38,varun.patel.desai401@example.com,14,CUST-00401,Unknown,0.15,0,Female,4,0,0,0,0,0,0,1,0
+Basic,Bengaluru,2023-12-25,8584179421,26,560001,986.43,11,kritika.iyer457@mail.in,9,CUST-00457,Kritika Iyer,0.081,0,Female,2,1,0,0,0,0,0,0,0
+Basic,Chennai,2023-01-02,6129057699,51,600001,1097.99,3,ayush.agarwal179@outlook.com,14,CUST-00179,Ayush Agarwal,0.381,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Pune,2022-03-15,6922620607,38,411001,1530.86,4,saurabh.bhat997@mail.in,8,CUST-00997,Saurabh Bhat,0.037,0,Female,4,1,1,0,0,1,0,0,0
+Basic,Kolkata,2025-01-05,7533786553,31,700001,1559.02,19,kiran.rao.rao758@proton.me,11,CUST-00758,Kiran Rao Rao,0.207,0,Male,5,0,0,0,0,0,1,0,0
+Basic,Chennai,2023-01-13,6299575353,38,600001,932.92,36,dhruv.patel.singh288@proton.me,13,CUST-00288,Dhruv Patel Singh,0.124,0,Male,1,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2022-05-25,8370696505,20,380001,1530.86,20,kabir.shah332@mail.in,10,CUST-00332,Unknown,0.149,0,Female,4,0,0,0,0,1,0,1,0
+Basic,Mumbai,2024-12-29,6956553341,43,400001,1520.92,9,nisha.rao.gowda1053@proton.me,11,CUST-01053,Nisha Rao Gowda,0.193,0,Female,3,0,0,0,0,0,0,0,0
+Standard,Pune,2024-07-06,8479227805,35,411001,3663.12,130,aisha.kapoor360@gmail.com,23,CUST-00360,Aisha Kapoor,0.086,1,Male,5,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-10-09,7038972630,20,110001,1084.43,2,harsh.chandra613@proton.me,11,CUST-00613,Unknown,0.153,0,Female,1,0,0,0,0,0,0,1,0
+Basic,Kolkata,2025-04-23,8290790953,73,700001,1833.41,22,divya.iyer.kumar837@mail.in,7,CUST-00837,Divya Iyer Kumar,0.186,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-01-10,7069871956,21,400001,1530.86,38,gaurav.joshi269@outlook.com,13,CUST-00269,Gaurav Joshi,0.28,0,Male,2,1,0,0,0,1,0,0,0
+Premium,Bengaluru,2024-04-20,8353544699,47,560001,6106.8,62,pooja.srinivasan.joshi284@outlook.com,18,CUST-00284,Pooja Srinivasan Joshi,0.011,1,Female,0,0,0,0,1,0,0,0,0
+Standard,Pune,2024-02-29,7276799632,31,411001,3338.14,6,anirudh.patel1126@example.com,15,CUST-01126,Anirudh Patel,0.254,0,Female,1,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2022-03-15,9657527132,67,560001,7591.81,12,aditya.srinivasan523@proton.me,29,CUST-00523,Aditya Srinivasan,0.4,1,Female,3,0,1,0,0,0,0,0,0
+Basic,Ahmedabad,2023-09-24,9607142153,49,380001,1450.69,68,divya.iyer100@gmail.com,10,CUST-00100,Divya Iyer,0.266,0,Female,4,0,0,0,0,0,0,0,0
+Basic,Mumbai,2025-05-01,8782711101,48,400001,1235.28,1,kavya.nair432@mail.in,14,CUST-00432,Kavya Nair,0.209,0,Female,2,0,0,0,1,0,0,0,0
+Premium,Delhi,2024-02-09,7637333227,61,110001,4067.51,5,varun.joshi.patel1003@proton.me,14,CUST-01003,Varun Joshi Patel,0.179,0,Male,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-03-15,7339615294,31,560001,3581.42,3,anjali.patel.rao1152@mail.in,18,CUST-01152,Anjali Patel Rao,0.028,0,Female,4,0,1,0,0,0,0,0,0
+Basic,Delhi,2023-05-31,9810651520,68,110001,1242.48,3,nikhil.gupta948@proton.me,12,CUST-00948,Nikhil Gupta,0.322,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Delhi,2024-08-04,9782727700,61,110001,1011.69,4,samarth.joshi245@gmail.com,11,CUST-00245,Samarth Joshi,0.264,0,Female,1,0,0,0,0,0,1,0,0
+Basic,Hyderabad,2023-03-17,7194474398,48,500001,1598.38,0,devika.kulkarni898@proton.me,8,CUST-00898,Devika Kulkarni,0.03,0,Male,1,0,0,0,1,0,0,0,0
+Basic,Kolkata,2023-12-10,7944999313,72,700001,1530.86,91,aisha.shah.agarwal557@mail.in,11,CUST-00557,Aisha Shah Agarwal,0.041,1,Male,1,0,0,0,0,1,1,0,0
+Standard,Mumbai,2022-09-20,7916452974,19,400001,3122.37,25,kabir.rao867@mail.in,16,CUST-00867,Kabir Rao,0.076,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2022-03-15,6462480795,74,560001,9271.51,0,kabir.menon.rao368@proton.me,28,CUST-00368,Kabir Menon Rao,0.135,1,Male,3,0,1,0,0,0,0,0,1
+Premium,Delhi,2025-03-07,9005134530,47,110001,6199.98,45,nisha.hegde395@gmail.com,25,CUST-00395,Nisha Hegde,0.124,1,Male,1,0,0,0,1,0,0,0,0
+Basic,Bengaluru,2022-04-28,6355999063,48,560001,1018.51,40,pranav.verma142@mail.in,11,CUST-00142,Pranav Verma,0.179,0,Male,1,0,0,0,1,0,1,0,0
+Standard,Chennai,2023-11-18,6357964320,21,600001,3350.05,15,soham.nair521@example.com,12,CUST-00521,Soham Nair,0.154,1,Female,2,0,0,0,0,0,0,0,1
+Premium,Ahmedabad,2025-02-09,7740359501,74,380001,7187.04,65,aarav.mehta.menon675@gmail.com,17,CUST-00675,Aarav Mehta Menon,0.269,1,Female,5,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2023-10-25,8613903347,51,500001,3728.09,23,akash.bhat.nair733@proton.me,14,CUST-00733,Akash Bhat Nair,0.285,0,Female,1,0,0,0,0,1,0,0,0
+Basic,Bengaluru,2025-06-14,6561800455,63,560001,1584.04,37,tanvi.reddy.reddy1075@gmail.com,10,CUST-01075,Tanvi Reddy Reddy,0.152,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Chennai,2024-06-13,9319286707,56,600001,2990.14,53,aditya.rao.kumar947@mail.in,12,CUST-00947,Aditya Rao Kumar,0.072,1,Female,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-05-11,8949312351,55,560001,1050.96,13,ananya.mehta688@proton.me,4,CUST-00688,Unknown,0.359,0,Male,3,0,0,0,0,0,0,1,0
+Basic,Pune,2023-09-22,7807497399,19,411001,5993.59,9,sanya.hegde349@outlook.com,20,CUST-00349,Sanya Hegde,0.08,1,Female,4,1,0,0,0,0,0,0,0
+Standard,Kolkata,2023-08-24,7395182880,43,700001,2836.49,23,aisha.mehta770@gmail.com,10,CUST-00770,Aisha Mehta,0.124,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Chennai,2024-06-16,9189783531,67,600001,7097.7,60,sneha.singh1112@mail.in,30,CUST-01112,Sneha Singh,0.171,1,Male,1,0,0,0,0,0,0,0,0
+Premium,Delhi,2024-11-26,8465318148,67,110001,6952.27,58,samarth.rao1100@gmail.com,16,CUST-01100,Samarth Rao,0.154,1,Female,4,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-04-27,9430478461,52,400001,4218.88,18,lakshmi.srinivasan.kulkarni862@mail.in,14,CUST-00862,Lakshmi Srinivasan Kulkarni,0.115,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Kolkata,2023-02-19,9859046611,29,700001,3282.05,61,yash.gupta464@outlook.com,8,CUST-00464,Yash Gupta,0.266,0,Female,3,1,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-01-19,8930988653,33,560001,1650.05,90,dhruv.rao1004@outlook.com,11,CUST-01004,Dhruv Rao,0.3,0,Female,1,0,0,0,0,0,1,0,0
+Premium,Kolkata,2024-09-17,7029628614,47,700001,7934.18,18,veda.iyer1196@example.com,28,CUST-01196,Veda Iyer,0.269,1,Female,3,0,0,0,1,0,0,0,0
+Premium,Bengaluru,2024-05-08,8291985977,47,560001,7007.14,76,nikhil.joshi.nair425@gmail.com,30,CUST-00425,Nikhil Joshi Nair,0.137,1,Male,3,0,0,0,1,0,0,0,0
+Standard,Ahmedabad,2023-02-08,8004809999,42,380001,2021.51,40,gaurav.joshi.verma1171@example.com,10,CUST-01171,Gaurav Joshi Verma,0.08,1,Female,3,0,0,0,1,0,0,0,0
+Basic,Chennai,2022-03-15,7148942643,22,600001,1530.86,41,lakshmi.mehta.sharma1109@outlook.com,10,CUST-01109,Lakshmi Mehta Sharma,0.252,0,Female,4,0,1,0,0,1,0,0,0
+Standard,Chennai,2023-11-03,7261723760,55,600001,4779.43,35,shreya.desai707@mail.in,21,CUST-00707,Shreya Desai,0.155,1,Male,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-09-08,6959852417,45,560001,4501.84,1,priya.singh258@proton.me,20,CUST-00258,Priya Singh,0.222,0,Female,2,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-03-15,9974605494,68,560001,3906.39,43,gaurav.bhat.chandra891@example.com,18,CUST-00891,Gaurav Bhat Chandra,0.139,1,Female,4,0,1,0,0,0,0,0,0
+Basic,Mumbai,2025-05-10,8202932421,48,400001,1070.85,53,arpita.agarwal.agarwal797@mail.in,19,CUST-00797,Arpita Agarwal Agarwal,0.281,0,Male,5,0,0,0,1,0,0,0,0
+Basic,Delhi,2022-08-12,7840053731,31,110001,1102.76,24,lohith.chandra.nair930@gmail.com,11,CUST-00930,Lohith Chandra Nair,0.287,0,Female,3,0,0,0,0,0,1,0,0
+Basic,Bengaluru,2022-03-15,9441808401,42,560001,2289.21,27,saurabh.nair561@example.com,13,CUST-00561,Unknown,0.181,0,Male,2,0,1,0,0,0,0,1,1
+Basic,Bengaluru,2022-04-17,8749718999,70,560001,1095.63,39,nisha.sharma.mehta787@mail.in,11,CUST-00787,Nisha Sharma Mehta,0.24,0,Male,5,0,0,0,0,0,0,0,0
+Standard,Delhi,2022-06-04,9067815178,53,110001,4289.38,96,anjali.kapoor.verma885@gmail.com,18,CUST-00885,Anjali Kapoor Verma,0.312,1,Male,1,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2022-03-15,7496562518,68,500001,2123.26,36,priya.nair407@mail.in,7,CUST-00407,Priya Nair,0.078,0,Other,0,0,1,0,0,0,0,0,0
+Standard,Pune,2025-04-15,6635423514,35,411001,3355.7,4,akash.desai.rao153@proton.me,13,CUST-00153,Akash Desai Rao,0.065,0,Female,3,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-10-16,8042708581,42,400001,4392.51,9,rhea.patel826@example.com,15,CUST-00826,Rhea Patel,0.108,1,Other,1,0,0,0,1,0,0,0,0
+Basic,Delhi,2022-06-10,6765818169,72,110001,1298.73,13,kabir.bhat1051@example.com,17,CUST-01051,Kabir Bhat,0.12,0,Male,3,1,0,0,0,0,0,0,0
+Premium,Bengaluru,2024-06-26,8885446860,35,560001,8724.68,48,aisha.iyer529@outlook.com,30,CUST-00529,Aisha Iyer,0.138,1,Female,2,0,0,0,0,0,0,0,0
+Premium,Delhi,2023-05-14,6265785223,68,110001,6928.84,33,shreya.sharma.rao957@mail.in,24,CUST-00957,Shreya Sharma Rao,0.248,1,Male,1,0,0,0,0,0,0,0,0
+Standard,Mumbai,2023-06-07,7402628894,69,400001,5495.07,21,ananya.hegde570@gmail.com,21,CUST-00570,Ananya Hegde,0.135,1,Female,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-08-19,9618175229,25,560001,4426.58,77,gaurav.chandra.kapoor687@mail.in,18,CUST-00687,Gaurav Chandra Kapoor,0.099,0,Female,2,1,0,0,0,0,0,0,1
+Standard,Bengaluru,2022-05-16,9931244032,51,560001,3220.25,51,kiran.reddy924@outlook.com,12,CUST-00924,Unknown,0.212,0,Female,2,0,0,0,0,0,0,1,1
+Standard,Bengaluru,2024-06-04,8721794377,42,560001,5229.75,93,akash.verma721@example.com,18,CUST-00721,Akash Verma,0.138,0,Male,2,0,0,0,1,0,0,0,0
+Basic,Bengaluru,2024-01-18,6884796453,53,560001,1234.68,60,lakshmi.kumar.shetty282@mail.in,14,CUST-00282,Lakshmi Kumar Shetty,0.325,1,Female,5,0,0,0,0,0,0,0,0
+Basic,Mumbai,2023-07-14,7880508864,32,400001,1627.44,22,devika.kumar135@gmail.com,2,CUST-00135,Devika Kumar,0.191,1,Male,1,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2022-09-10,9572641464,46,500001,4957.74,51,kabir.gupta592@mail.in,17,CUST-00592,Kabir Gupta,0.184,1,Male,2,0,0,0,0,0,0,0,1
+Standard,Delhi,2025-02-24,6691516197,35,110001,5281.49,50,sanya.reddy20@gmail.com,28,CUST-00020,Sanya Reddy,0.024,1,Male,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-12-25,8035665925,26,560001,3099.45,4,madhav.desai1069@outlook.com,25,CUST-01069,Madhav Desai,0.189,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Mumbai,2023-10-10,7778629681,24,400001,4438.83,69,arpita.kapoor1071@example.com,17,CUST-01071,Arpita Kapoor,0.323,1,Male,3,0,0,0,0,0,0,0,1
+Standard,Chennai,2022-06-07,8586492390,62,600001,1808.16,64,saanvi.desai146@example.com,13,CUST-00146,Saanvi Desai,0.155,1,Female,1,0,0,0,0,0,0,0,0
+Standard,Kolkata,2023-05-05,9118911776,35,700001,5053.62,88,nisha.hegde.joshi1009@outlook.com,18,CUST-01009,Nisha Hegde Joshi,0.239,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-06-14,6788818684,48,560001,1391.38,130,saanvi.hegde929@outlook.com,6,CUST-00929,Unknown,0.061,1,Female,3,0,0,0,1,0,0,1,0
+Standard,Mumbai,2022-05-09,8026319296,50,400001,2598.39,49,arjun.menon1039@outlook.com,9,CUST-01039,Arjun Menon,0.102,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-08-10,8670678490,25,500001,9271.51,43,nisha.kumar.kumar1174@outlook.com,30,CUST-01174,Nisha Kumar Kumar,0.4,0,Male,4,1,0,0,0,0,0,0,0
+Premium,Ahmedabad,2024-06-19,9704708089,52,380001,7206.36,4,aarav.verma1048@proton.me,21,CUST-01048,Aarav Verma,0.231,0,Female,3,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-12-21,8068395672,42,560001,2688.2,22,aarav.iyer216@example.com,9,CUST-00216,Aarav Iyer,0.026,0,Male,4,0,0,0,1,0,0,0,0
+Basic,Hyderabad,2024-08-12,9230503721,62,500001,960.93,71,nikhil.patel402@mail.in,12,CUST-00402,Unknown,0.238,1,Male,1,0,0,0,0,0,0,1,0
+Standard,Bengaluru,2022-02-07,9462908793,62,560001,4503.03,16,sneha.hegde199@outlook.com,25,CUST-00199,Sneha Hegde,0.064,1,Male,3,0,0,0,0,0,0,0,0
+Standard,Chennai,2025-05-14,8247750780,49,600001,3601.62,0,shreya.joshi489@outlook.com,12,CUST-00489,Shreya Joshi,0.141,1,Male,5,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-07-28,9265969418,57,400001,1961.56,12,bhavna.kumar792@mail.in,16,CUST-00792,Bhavna Kumar,0.297,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2023-06-01,7783984053,47,500001,1811.92,3,akash.sharma.kulkarni1120@gmail.com,0,CUST-01120,Akash Sharma Kulkarni,0.246,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2025-02-03,9816686159,46,560001,1231.8,121,nikhil.shetty.mehta709@outlook.com,11,CUST-00709,Unknown,0.4,0,Female,4,0,0,0,0,0,1,1,0
+Basic,Mumbai,2025-04-04,7292909462,72,400001,1780.96,5,siddharth.reddy680@gmail.com,8,CUST-00680,Siddharth Reddy,0.118,0,Female,0,0,0,0,0,0,0,0,0
+Standard,Kolkata,2023-12-25,6914712443,19,700001,4098.61,36,harsh.iyer.hegde981@example.com,30,CUST-00981,Harsh Iyer Hegde,0.151,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-03-15,8740508812,45,560001,1631.58,89,soham.joshi.nair603@proton.me,14,CUST-00603,Soham Joshi Nair,0.063,1,Other,2,0,1,0,0,0,0,0,0
+Basic,Hyderabad,2022-08-08,8301423269,48,500001,1986.17,39,kabir.reddy290@gmail.com,12,CUST-00290,Kabir Reddy,0.323,0,Female,4,0,0,0,1,0,0,0,0
+Basic,Kolkata,2022-11-17,6084803688,41,700001,1682.36,90,tanvi.singh942@mail.in,13,CUST-00942,Tanvi Singh,0.255,1,Male,6,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2024-06-05,6890777448,57,560001,4627.79,55,madhav.gowda347@mail.in,14,CUST-00347,Madhav Gowda,0.127,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Mumbai,2022-09-20,7660950517,57,400001,1199.91,21,sneha.sharma.patel1052@mail.in,12,CUST-01052,Sneha Sharma Patel,0.127,0,Other,2,1,0,0,0,0,0,0,0
+Standard,Chennai,2023-12-04,8376892146,42,600001,3964.28,104,samarth.kulkarni661@example.com,15,CUST-00661,Samarth Kulkarni,0.013,1,Other,2,0,0,0,1,0,0,0,1
+Standard,Ahmedabad,2025-06-07,8175842861,21,380001,5385.03,51,veda.srinivasan593@proton.me,18,CUST-00593,Veda Srinivasan,0.013,0,Female,5,0,0,0,0,0,0,0,0
+Basic,Delhi,2022-05-10,6883964585,71,110001,1528.86,47,tanvi.agarwal.verma302@mail.in,14,CUST-00302,Tanvi Agarwal Verma,0.057,0,Female,0,0,0,0,0,0,0,0,0
+Standard,Ahmedabad,2023-03-17,9824257504,45,380001,3941.55,67,nikhil.rao177@mail.in,12,CUST-00177,Nikhil Rao,0.073,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2024-06-16,8122425402,48,560001,1810.65,35,pranav.agarwal353@proton.me,14,CUST-00353,Pranav Agarwal,0.212,0,Male,1,0,0,0,1,0,0,0,0
+Premium,Delhi,2023-10-30,8500854373,53,110001,8378.73,3,rhea.sharma281@example.com,22,CUST-00281,Rhea Sharma,0.165,1,Male,4,0,0,0,0,0,0,0,0
+Premium,Mumbai,2025-05-24,9470622256,68,400001,7437.25,76,madhav.verma321@example.com,19,CUST-00321,Madhav Verma,0.051,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2024-11-13,6114334485,34,380001,2160.88,21,varun.kapoor1150@gmail.com,11,CUST-01150,Varun Kapoor,0.4,0,Male,1,0,0,0,0,0,1,0,0
+Basic,Mumbai,2024-03-01,9477101081,41,400001,1430.3,130,pooja.kulkarni666@example.com,15,CUST-00666,Pooja Kulkarni,0.082,1,Male,3,0,0,0,0,0,0,0,0
+Basic,Mumbai,2023-08-09,6213631132,56,400001,1270.18,28,zoya.kumar222@mail.in,11,CUST-00222,Zoya Kumar,0.16,0,Female,2,0,0,0,0,0,0,0,1
+Basic,Ahmedabad,2022-08-06,6301865860,72,380001,1626.5,30,arjun.kapoor868@proton.me,10,CUST-00868,Arjun Kapoor,0.068,0,Male,5,0,0,0,0,0,0,0,0
+Basic,Chennai,2023-11-21,8978578902,48,600001,1201.3,48,arjun.singh578@proton.me,11,CUST-00578,Arjun Singh,0.179,0,Female,2,0,0,0,0,0,1,0,0
+Standard,Hyderabad,2024-01-28,7309757797,65,500001,5255.31,3,tanvi.shah.desai845@gmail.com,26,CUST-00845,Tanvi Shah Desai,0.269,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Mumbai,2023-10-09,8851485634,71,400001,1604.67,27,divya.nair.kumar1183@proton.me,13,CUST-01183,Divya Nair Kumar,0.165,0,Female,1,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-01-11,8140710506,20,560001,818.01,119,varun.patel159@outlook.com,16,CUST-00159,Varun Patel,0.386,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2022-12-10,6341482696,64,560001,4304.79,66,aditya.kulkarni.shetty757@mail.in,22,CUST-00757,Aditya Kulkarni Shetty,0.031,1,Male,4,0,0,0,0,0,0,0,0
+Premium,Mumbai,2024-05-19,8861165462,19,400001,9271.51,63,kabir.agarwal762@mail.in,28,CUST-00762,Kabir Agarwal,0.084,1,Female,5,0,0,0,0,0,0,0,0
+Basic,Hyderabad,2022-08-20,9171715842,26,500001,1971.05,101,soham.desai.agarwal589@outlook.com,15,CUST-00589,Soham Desai Agarwal,0.204,1,Female,1,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2025-02-04,9327298943,39,560001,1530.86,101,anirudh.sharma.chandra330@gmail.com,14,CUST-00330,Anirudh Sharma Chandra,0.304,0,Male,2,0,0,0,0,1,0,0,1
+Basic,Mumbai,2023-11-11,6320506946,52,400001,1315.94,52,harsh.shah.gupta1110@gmail.com,6,CUST-01110,Harsh Shah Gupta,0.121,0,Female,2,0,0,0,0,0,0,0,1
+Premium,Bengaluru,2022-03-15,9550804068,59,560001,7234.8,43,aisha.srinivasan364@outlook.com,22,CUST-00364,Aisha Srinivasan,0.276,1,Male,1,0,1,0,0,1,0,0,0
+Basic,Delhi,2023-10-05,8736541912,69,110001,3307.75,62,veda.chandra849@outlook.com,15,CUST-00849,Veda Chandra,0.228,0,Female,0,1,0,0,0,0,0,0,0
+Standard,Hyderabad,2023-01-01,6095699939,72,500001,3728.09,0,abhishek.kapoor.gowda858@proton.me,22,CUST-00858,Abhishek Kapoor Gowda,0.045,1,Female,3,0,0,0,0,1,0,0,0
+Basic,Hyderabad,2024-07-04,8221748426,36,500001,1042.98,23,charan.menon1035@gmail.com,7,CUST-01035,Charan Menon,0.355,0,Male,1,0,0,0,0,0,0,0,0
+Premium,Mumbai,2024-05-19,8079147990,32,400001,6646.79,75,nikhil.bhat587@mail.in,20,CUST-00587,Nikhil Bhat,0.275,1,Other,3,0,0,0,0,0,0,0,0
+Standard,Chennai,2022-07-31,8222931303,62,600001,3080.7,70,harsh.iyer895@gmail.com,16,CUST-00895,Harsh Iyer,0.233,1,Male,6,0,0,0,0,0,0,0,0
+Standard,Delhi,2023-10-17,8394218901,60,110001,4643.7,3,sanya.gupta1062@mail.in,24,CUST-01062,Sanya Gupta,0.034,0,Female,2,0,0,0,0,0,0,0,0
+Premium,Ahmedabad,2022-03-15,8326770580,46,380001,8727.56,47,amit.shetty444@outlook.com,30,CUST-00444,Amit Shetty,0.12,1,Female,1,0,1,0,0,0,0,0,0
+Standard,Delhi,2024-01-24,8437384408,42,110001,3434.39,33,lakshmi.hegde.nair588@proton.me,22,CUST-00588,Lakshmi Hegde Nair,0.066,0,Female,2,0,0,0,0,0,0,0,1
+Standard,Mumbai,2024-05-01,6948464046,42,400001,3711.27,32,ananya.shetty607@mail.in,8,CUST-00607,Ananya Shetty,0.253,1,Male,2,0,0,0,1,0,0,0,1
+Basic,Mumbai,2022-03-15,6891476792,50,400001,1021.58,49,aarav.desai551@example.com,7,CUST-00551,Aarav Desai,0.108,0,Male,0,0,1,0,0,0,0,0,0
+Standard,Delhi,2022-03-15,8851703298,71,110001,4856.47,130,pooja.patel277@mail.in,15,CUST-00277,Pooja Patel,0.357,0,Male,4,0,1,0,0,0,0,0,0
+Basic,Chennai,2022-12-20,8132570211,46,600001,1279.34,31,pranav.gupta976@example.com,13,CUST-00976,Pranav Gupta,0.193,0,Male,3,0,0,0,0,0,0,0,0
+Basic,Chennai,2025-01-08,8665034590,32,600001,1425.52,3,pooja.gowda595@gmail.com,11,CUST-00595,Pooja Gowda,0.172,0,Male,2,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2025-04-24,8834169492,58,380001,1529.96,36,ishita.menon.rao13@proton.me,9,CUST-00013,Ishita Menon Rao,0.193,1,Female,3,0,0,0,0,0,0,0,0
+Standard,Hyderabad,2022-03-15,7316522733,30,500001,4681.14,17,bhavna.bhat292@mail.in,14,CUST-00292,Bhavna Bhat,0.164,1,Female,4,0,1,0,0,0,0,0,0
+Basic,Kolkata,2022-03-15,7752365912,21,700001,1883.75,41,ayush.gowda1200@gmail.com,18,CUST-01200,Ayush Gowda,0.307,0,Female,3,0,1,0,0,0,0,0,0
+Premium,Chennai,2022-03-15,8790451109,47,600001,7819.15,2,ishita.chandra398@proton.me,23,CUST-00398,Ishita Chandra,0.26,1,Male,3,0,1,0,1,0,0,0,1
+Basic,Mumbai,2024-06-27,6995617150,68,400001,1530.86,1,soham.desai1002@mail.in,12,CUST-01002,Unknown,0.188,0,Male,3,1,0,0,0,1,0,1,0
+Standard,Pune,2023-11-05,8597317061,25,411001,2801.08,36,yash.reddy228@proton.me,10,CUST-00228,Yash Reddy,0.229,0,Female,3,0,0,0,0,0,0,0,0
+Basic,Pune,2024-12-13,6194337256,44,411001,1530.24,88,saurabh.chandra923@proton.me,11,CUST-00923,Saurabh Chandra,0.089,1,Female,1,0,0,0,0,0,1,0,0
+Standard,Mumbai,2023-10-01,9356594027,51,400001,3728.09,3,kavya.bhat468@proton.me,9,CUST-00468,Kavya Bhat,0.311,0,Male,2,0,0,0,0,1,0,0,0
+Basic,Bengaluru,2022-04-24,6239248651,63,560001,1438.59,42,pooja.kumar314@outlook.com,10,CUST-00314,Pooja Kumar,0.143,1,Male,5,0,0,0,0,0,0,0,0
+Premium,Mumbai,2022-03-15,8633014070,19,400001,8016.24,130,soham.agarwal111@example.com,17,CUST-00111,Soham Agarwal,0.4,1,Male,4,0,1,0,0,0,0,0,0
+Standard,Delhi,2022-03-15,6832189990,42,110001,3762.65,3,samarth.desai798@proton.me,11,CUST-00798,Samarth Desai,0.17,0,Female,3,0,1,0,1,0,0,0,0
+Standard,Hyderabad,2024-12-18,9327138903,20,500001,3871.37,29,charan.kumar783@proton.me,18,CUST-00783,Charan Kumar,0.044,0,Female,0,0,0,0,0,0,0,0,0
+Standard,Mumbai,2022-08-30,7892728727,65,400001,4054.5,50,sneha.reddy969@outlook.com,19,CUST-00969,Sneha Reddy,0.33,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-05-31,7896209143,29,400001,1024.45,39,devika.rao.sharma892@mail.in,11,CUST-00892,Devika Rao Sharma,0.245,1,Female,3,0,0,0,0,0,1,0,0
+Basic,Chennai,2022-05-22,7467356956,50,600001,1769.46,45,aisha.hegde.shah520@gmail.com,11,CUST-00520,Aisha Hegde Shah,0.128,0,Female,2,0,0,0,0,0,1,0,0
+Basic,Delhi,2023-01-10,9294340431,67,110001,1838.82,66,pranav.rao.bhat109@outlook.com,15,CUST-00109,Pranav Rao Bhat,0.018,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Chennai,2024-11-21,0000000000,43,600001,2869.98,1,abhishek.verma1041@example.com,14,CUST-01041,Abhishek Verma,0.286,1,Male,1,0,0,1,0,0,0,0,0
+Standard,Delhi,2023-10-03,8964238703,60,110001,1336.4,31,aisha.reddy512@mail.in,14,CUST-00512,Unknown,0.221,0,Female,3,0,0,0,0,0,0,1,0
+Basic,Chennai,2022-04-10,8148045211,68,600001,1596.37,31,pooja.desai.patel605@gmail.com,10,CUST-00605,Pooja Desai Patel,0.054,1,Male,4,0,0,0,0,0,0,0,0
+Basic,Kolkata,2022-09-03,7354857493,47,700001,1973.31,18,priya.hegde.chandra1118@proton.me,11,CUST-01118,Priya Hegde Chandra,0.178,0,Female,2,0,0,0,0,0,1,0,0
+Basic,Mumbai,2023-05-22,8815583731,56,400001,1220.45,0,sanya.shetty.kumar944@outlook.com,15,CUST-00944,Sanya Shetty Kumar,0.159,0,Female,0,0,0,0,0,0,0,0,0
+Basic,Delhi,2024-01-27,9631336097,48,110001,1040.29,52,amit.kapoor941@example.com,8,CUST-00941,Amit Kapoor,0.184,1,Male,2,0,0,0,1,0,0,0,1
+Basic,Bengaluru,2024-02-08,6068820282,52,560001,598.65,55,sneha.singh.verma481@example.com,11,CUST-00481,Sneha Singh Verma,0.097,0,Other,2,0,0,0,0,0,1,0,0
+Basic,Pune,2022-07-30,9466534775,34,411001,2055.38,17,veda.patel575@gmail.com,12,CUST-00575,Veda Patel,0.147,1,Female,5,0,0,0,0,0,0,0,0
+Basic,Mumbai,2023-03-15,8043494736,67,400001,1289.25,129,nisha.reddy17@mail.in,15,CUST-00017,Nisha Reddy,0.067,1,Male,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-01-08,6089795580,71,560001,1916.79,27,kiran.kapoor.gowda436@example.com,14,CUST-00436,Kiran Kapoor Gowda,0.061,0,Female,2,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2023-04-13,9470596282,64,560001,928.69,40,pranav.bhat73@proton.me,9,CUST-00073,Pranav Bhat,0.076,1,Female,2,0,0,0,0,0,0,0,1
+Basic,Hyderabad,2022-03-15,8113981825,26,500001,1421.09,11,kiran.srinivasan569@outlook.com,4,CUST-00569,Kiran Srinivasan,0.353,0,Male,2,0,1,0,0,0,0,0,0
+Standard,Bengaluru,2022-08-15,7880763219,40,560001,3925.52,42,varun.joshi1014@outlook.com,14,CUST-01014,Varun Joshi,0.4,1,Other,5,0,0,0,0,0,0,0,0
+Basic,Ahmedabad,2023-06-16,7008041142,63,380001,4573.13,20,dhruv.kapoor528@proton.me,26,CUST-00528,Dhruv Kapoor,0.264,1,Female,3,1,0,0,0,0,0,0,0
+Premium,Chennai,2024-05-08,7383860132,56,600001,4762.25,40,vikram.rao1067@mail.in,16,CUST-01067,Vikram Rao,0.057,0,Male,2,0,0,0,0,0,0,0,0
+Standard,Chennai,2024-10-10,7745168782,24,600001,5170.66,88,ananya.patel.shetty1085@gmail.com,16,CUST-01085,Ananya Patel Shetty,0.027,1,Male,2,0,0,0,0,0,0,0,0
+Standard,Pune,2022-12-31,9975304900,24,411001,3826.95,107,pooja.sharma998@proton.me,15,CUST-00998,Pooja Sharma,0.243,1,Male,1,0,0,0,0,0,1,0,0
+Basic,Bengaluru,2022-12-12,6824977936,41,560001,1375.77,20,pooja.kapoor.menon519@outlook.com,11,CUST-00519,Unknown,0.103,1,Female,4,0,0,0,0,0,1,1,0
+Basic,Mumbai,2023-01-04,8096550335,48,400001,1085.27,34,aarav.sharma.gupta1036@example.com,10,CUST-01036,Aarav Sharma Gupta,0.131,0,Male,0,0,0,0,1,0,0,0,0
+Premium,Bengaluru,2025-04-07,8109878427,65,560001,9271.51,130,nisha.joshi660@gmail.com,30,CUST-00660,Nisha Joshi,0.284,1,Female,6,0,0,0,0,0,0,0,0
+Basic,Delhi,2024-06-05,6745804577,40,110001,1530.86,41,kiran.iyer681@example.com,30,CUST-00681,Kiran Iyer,0.252,1,Female,2,1,0,0,0,1,0,0,0
+Standard,Mumbai,2023-11-12,8514490364,52,400001,4327.72,130,anirudh.shah697@mail.in,14,CUST-00697,Anirudh Shah,0.067,1,Male,0,0,0,0,0,0,0,0,0
+Basic,Mumbai,2024-09-29,7113469480,37,400001,1207.93,53,rohan.reddy909@outlook.com,11,CUST-00909,Rohan Reddy,0.085,0,Female,3,1,0,0,0,0,1,0,0
+Standard,Hyderabad,2022-08-12,6868552233,24,500001,4103.06,47,varun.reddy87@mail.in,16,CUST-00087,Varun Reddy,0.113,0,Female,1,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-11-06,6263033815,25,560001,3856.3,49,yash.nair.nair639@outlook.com,16,CUST-00639,Unknown,0.247,1,Male,2,0,0,0,0,0,0,1,1
+Standard,Hyderabad,2022-12-31,6718918214,39,500001,3728.09,90,lakshmi.shetty831@example.com,14,CUST-00831,Lakshmi Shetty,0.183,0,Male,3,0,0,0,0,1,0,0,0
+Basic,Ahmedabad,2022-07-28,6455357040,49,380001,1495.53,19,lakshmi.mehta913@proton.me,8,CUST-00913,Lakshmi Mehta,0.034,0,Female,4,0,0,0,0,0,0,0,0
+Standard,Delhi,2022-02-11,6795262680,45,110001,4362.24,18,anjali.srinivasan361@example.com,15,CUST-00361,Anjali Srinivasan,0.372,0,Female,0,0,0,0,0,0,0,0,0
+Premium,Mumbai,2024-10-15,8329563630,56,400001,7234.8,25,zoya.chandra319@outlook.com,24,CUST-00319,Zoya Chandra,0.189,0,Female,3,0,0,0,0,1,1,0,0
+Premium,Bengaluru,2022-03-15,9989505363,31,560001,9271.51,54,abhishek.kulkarni711@example.com,26,CUST-00711,Unknown,0.242,0,Female,2,0,1,0,0,0,0,1,0
+Premium,Mumbai,2025-06-13,7945589685,47,400001,7756.65,73,varun.shah88@proton.me,24,CUST-00088,Unknown,0.221,1,Male,1,0,0,0,1,0,0,1,0
+Basic,Pune,2023-05-04,9473872940,44,411001,1483.38,24,sahana.kumar.kapoor1179@outlook.com,7,CUST-01179,Sahana Kumar Kapoor,0.309,0,Female,3,0,0,0,0,0,0,0,0
+Standard,Bengaluru,2023-05-10,7317729847,29,560001,2484.41,26,saurabh.patel.menon946@example.com,20,CUST-00946,Unknown,0.129,1,Female,1,0,0,0,0,0,0,1,0
+Standard,Bengaluru,2025-01-26,9394075022,27,560001,2637.05,64,dhruv.bhat.kapoor1158@proton.me,12,CUST-01158,Dhruv Bhat Kapoor,0.167,0,Male,2,0,0,0,0,0,0,0,0
+Premium,Bengaluru,2022-02-03,9906114757,47,560001,7677.02,12,dhruv.verma52@mail.in,20,CUST-00052,Dhruv Verma,0.124,1,Female,5,0,0,0,1,0,0,0,0
+Basic,Ahmedabad,2022-03-15,6072537073,71,380001,1530.86,23,anirudh.sharma.srinivasan987@mail.in,13,CUST-00987,Anirudh Sharma Srinivasan,0.088,1,Female,3,0,1,0,0,1,0,0,0
+Standard,Mumbai,2024-08-24,7887375875,53,400001,3728.09,0,lakshmi.reddy143@proton.me,15,CUST-00143,Lakshmi Reddy,0.299,1,Female,1,0,0,0,0,1,0,0,0
+Basic,Bengaluru,2022-01-12,7573562868,65,560001,1777.88,45,yash.bhat227@mail.in,7,CUST-00227,Yash Bhat,0.4,0,Male,2,0,0,0,0,0,0,0,1
+Premium,Delhi,2022-06-08,9095877670,22,110001,7619.04,19,siddharth.agarwal7@mail.in,30,CUST-00007,Siddharth Agarwal,0.257,1,Female,4,0,0,0,0,0,0,0,0
+Basic,Bengaluru,2022-07-23,8516766171,46,560001,1530.86,43,amit.gowda473@proton.me,14,CUST-00473,Amit Gowda,0.115,1,Male,5,0,0,0,0,1,0,0,0
+Standard,Delhi,2022-12-30,9198339791,31,110001,5734.4,63,aditya.gupta.srinivasan308@proton.me,19,CUST-00308,Unknown,0.4,0,Female,2,0,0,0,0,0,0,1,0
+Premium,Pune,2022-06-22,9431263295,20,411001,8425.9,7,rahul.hegde293@proton.me,30,CUST-00293,Rahul Hegde,0.085,1,Male,3,0,0,0,0,0,0,0,1
+Standard,Bengaluru,2024-06-12,6940331852,72,560001,4897.93,12,sanya.kumar.patel1054@outlook.com,26,CUST-01054,Unknown,0.314,0,Other,2,0,0,0,0,0,0,1,1
+Premium,Bengaluru,2024-11-06,7605177330,73,560001,8024.95,130,anjali.joshi902@mail.in,30,CUST-00902,Anjali Joshi,0.373,1,Female,6,0,0,0,0,0,0,0,0
+Premium,Mumbai,2022-08-01,7734305451,59,400001,8921.85,20,shreya.gupta.kulkarni369@outlook.com,27,CUST-00369,Shreya Gupta Kulkarni,0.026,1,Female,2,0,0,0,0,0,0,0,0

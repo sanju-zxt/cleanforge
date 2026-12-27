@@ -1,0 +1,121 @@
+plan,city,signup_date,phone,age,pincode,monthly_spend,internal_risk_score,last_active_days,email,total_orders,customer_id,full_name,discount_rate,churned,gender,support_tickets,__quarantine_reason
+Premium,Bengaluru,2025-06-16,8457736851,40.0,560001,7441.21,0.063,8,no-at-sign,24.0,CUST-00747,Aditya Menon Reddy,0.09,0,Male,3.0,invalid_email
+Basic,Hyderabad,,9341138285,49.0,500001,962.07,0.292,4,no-at-sign,14.0,CUST-00381,Amit Nair,0.062,0,Female,1.0,invalid_email
+Standard,Delhi,2028-01-02,9994522152,24.0,110001,3574.42,0.978,58,soham.joshi965@gmail.com,8.0,CUST-00965,Soham Joshi,0.081,1,Male,6.0,invalid_signup_date; last_active_exceeds_tenure
+Standard,Delhi,2022-05-02,7382138814,63.0,110001,4688.18,1.0,78,no-at-sign,16.0,CUST-00945,Abhishek Menon,0.106,1,Male,3.0,invalid_email
+Basic,Kolkata,2024-04-21,7334932938,,700001,1975.71,0.0,27,aisha.kumar.reddy152@,15.0,CUST-00152,Aisha Kumar Reddy,0.298,0,Male,2.0,invalid_email
+Standard,Kolkata,2022-02-28,landline,27.0,700001,4791.98,0.851,47,yash.desai1166@example.com,22.0,CUST-01166,Yash Desai,0.213,1,Female,1.0,invalid_phone
+Standard,Ahmedabad,2024-10-04,9871658921,73.0,380001,3954.81,0.226,922,anirudh.desai65@gmail.com,21.0,CUST-00065,Anirudh Desai,0.044,0,Other,4.0,last_active_exceeds_tenure
+Standard,Mumbai,2022-05-24,6605837324,25.0,400001,3843.01,0.214,12,kiran.singh870@,,CUST-00870,Kiran Singh,0.1,0,Male,,invalid_email
+Standard,Hyderabad,,7493951977,72.0,500001,4234.81,0.244,22,varun.iyer544@,11.0,CUST-00544,Varun Iyer,0.12,0,Male,2.0,invalid_email
+Basic,Kolkata,31/02/2023,9261220611,28.0,700001,1322.77,0.0,54,lohith.mehta184@outlook.com,7.0,CUST-00184,Lohith Mehta,0.102,0,Female,2.0,invalid_signup_date
+Basic,Chennai,31/02/2023,7400092690,63.0,600001,1248.06,0.255,65,kritika.gowda12@mail.in,13.0,CUST-00012,Kritika Gowda,0.146,0,Male,1.0,invalid_signup_date
+Basic,Bengaluru,2025-01-08,Call me,47.0,560001,1722.04,0.533,180,rhea.singh524@outlook.com,14.0,CUST-00524,Rhea Singh,0.325,1,Male,2.0,invalid_phone
+Basic,Bengaluru,31/02/2023,7489268944,,560001,1144.24,0.251,104,priya.gupta283@proton.me,4.0,CUST-00283,Priya Gupta,0.354,0,Female,1.0,invalid_signup_date
+Basic,Delhi,2025-04-20,landline,68.0,110001,,0.0,47,aarav.kumar466@example.com,6.0,CUST-00466,Aarav Kumar,0.138,0,Female,,invalid_phone
+Basic,Bengaluru,2024-05-09,6839726291,64.0,560001,1102.62,0.024,70,no-at-sign,9.0,CUST-00371,Divya Nair,0.15,0,Male,0.0,invalid_email
+Standard,Chennai,2022-06-14,9753005840,72.0,600001,3011.14,1.0,49,ananya.srinivasan745@,11.0,CUST-00745,Ananya Srinivasan,0.111,1,Female,5.0,invalid_email
+Premium,Mumbai,31/02/2023,9955584682,48.0,400001,,0.797,0,pooja.hegde.iyer42@mail.in,30.0,CUST-00042,,0.146,1,Male,2.0,invalid_signup_date
+Standard,Hyderabad,2023-07-04,7716051976,47.0,500001,4528.1,0.122,59,no-at-sign,22.0,CUST-00720,Anirudh Verma Agarwal,0.276,0,Female,3.0,invalid_email
+Premium,Bengaluru,31/02/2023,7781932634,32.0,560001,4997.42,0.855,30,divya.singh.patel723@proton.me,,CUST-00723,Divya Singh Patel,0.134,1,Male,2.0,invalid_signup_date
+Standard,Hyderabad,2027-04-01,7746158885,41.0,500001,4228.93,0.61,18,rhea.srinivasan560@gmail.com,14.0,CUST-00560,Rhea Srinivasan,0.23,1,Male,4.0,invalid_signup_date; last_active_exceeds_tenure
+Standard,Bengaluru,31/02/2023,6595369429,37.0,560001,3888.56,0.803,130,arjun.agarwal224@outlook.com,17.0,CUST-00224,,0.031,1,Female,3.0,invalid_signup_date
+Standard,Bengaluru,,8988540556,-5.0,560001,3968.52,1.0,15,samarth.patel112@mail.in,15.0,CUST-00112,Samarth Patel,0.152,1,Other,1.0,invalid_age
+Basic,Delhi,2022-01-17,6938170296,,110001,1549.02,0.296,1965,akash.iyer525@gmail.com,8.0,CUST-00525,Akash Iyer,0.047,0,Male,1.0,last_active_exceeds_tenure
+Premium,Ahmedabad,2022-02-27,7869745292,59.0,380001,5295.33,0.282,10,kabir.menon1160@,24.0,CUST-01160,Kabir Menon,0.024,0,Male,1.0,invalid_email
+Basic,Bengaluru,2022-05-18,7822941528,300.0,560001,1317.64,0.361,178,divya.kapoor878@proton.me,8.0,CUST-00878,Divya Kapoor,0.081,1,Female,,invalid_age
+Basic,Hyderabad,2024-03-13,9079471562,73.0,500001,1294.53,1.0,53,no-at-sign,8.0,CUST-00647,Ayush Mehta Menon,0.187,1,Female,3.0,invalid_email
+Basic,Hyderabad,2023-01-29,9784979226,51.0,500001,1666.75,0.122,1534,soham.kumar337@mail.in,8.0,CUST-00337,Soham Kumar,0.4,0,Female,2.0,last_active_exceeds_tenure
+Basic,Bengaluru,2024-05-22,6954937276,63.0,560001,-1649.17,0.077,70,abhishek.iyer703@proton.me,11.0,CUST-00703,Abhishek Iyer,0.206,0,Female,2.0,negative_monthly_spend
+Standard,Bengaluru,31/02/2023,9772197094,49.0,560001,5078.01,0.799,84,madhav.bhat384@outlook.com,17.0,CUST-00384,Madhav Bhat,0.009,1,Male,1.0,invalid_signup_date
+Standard,Kolkata,2022-02-28,landline,27.0,700001,4791.98,0.851,47,yash.desai1166@example.com,22.0,CUST-01166,Yash Desai,0.213,1,Female,1.0,invalid_phone
+Standard,Kolkata,31/02/2023,8357806397,48.0,700001,5008.98,0.913,123,priya.desai984@outlook.com,18.0,CUST-00984,Priya Desai,0.4,1,Female,,invalid_signup_date
+Standard,Bengaluru,2023-02-14,Call me,73.0,560001,2828.81,0.0,68,abhishek.chandra.patel625@gmail.com,8.0,CUST-00625,Abhishek Chandra Patel,0.205,0,Female,2.0,invalid_phone
+Basic,Hyderabad,2024-08-26,9373474771,18.0,500001,13.2,0.203,5,varun.hegde842@mail.in,7.0,CUST-00842,Varun Hegde,4.5,0,Male,,invalid_discount
+Basic,Hyderabad,2024-03-13,9079471562,73.0,500001,12945.3,1.0,53,no-at-sign,8.0,CUST-00647,Ayush Mehta Menon,0.187,1,Female,3.0,invalid_email
+Standard,Kolkata,2024-05-26,Call me,34.0,700001,,0.0,12,kiran.shah.desai1058@,15.0,CUST-01058,Kiran Shah Desai,0.4,0,Other,1.0,invalid_phone; invalid_email
+Standard,Delhi,2024-11-24,7476011657,37.0,110001,-3270.27,1.0,46,kabir.sharma36@,12.0,CUST-00036,Kabir Sharma,0.208,1,Female,4.0,negative_monthly_spend; invalid_email
+Premium,Mumbai,31/02/2023,9693522154,70.0,400001,9207.39,0.95,58,sahana.gupta.desai1089@outlook.com,,CUST-01089,Sahana Gupta Desai,0.064,1,Male,2.0,invalid_signup_date
+Basic,Kolkata,2027-09-13,8240792448,66.0,700001,1150.83,0.67,72,ishita.verma11@example.com,,CUST-00011,Ishita Verma,0.196,1,Female,2.0,invalid_signup_date; last_active_exceeds_tenure
+Basic,Chennai,2025-04-15,8834441781,55.0,600001,764.26,0.114,0,no-at-sign,11.0,CUST-00390,Arjun Srinivasan,0.011,0,Female,1.0,invalid_email
+Standard,Delhi,2024-12-02,8454888784,22.0,110001,5233.24,1.0,59,ishita.menon818@proton.me,20.0,CUST-00818,,4.5,1,Male,1.0,invalid_discount
+Standard,Hyderabad,2022-08-28,landline,36.0,500001,3408.7,0.93,103,kritika.patel140@gmail.com,16.0,CUST-00140,Kritika Patel,0.164,1,Male,5.0,invalid_phone
+Basic,Chennai,2027-09-19,7528222019,39.0,600001,1585.33,0.228,41,arjun.kumar.nair1180@gmail.com,10.0,CUST-01180,Arjun Kumar Nair,0.145,0,Male,1.0,invalid_signup_date; last_active_exceeds_tenure
+Premium,Delhi,2024-05-26,9924299263,52.0,110001,8870.79,0.284,1043,samarth.kumar75@gmail.com,22.0,CUST-00075,Samarth Kumar,0.233,0,Male,4.0,last_active_exceeds_tenure
+Standard,Delhi,2024-08-20,landline,49.0,110001,,0.0,22,varun.gowda194@outlook.com,16.0,CUST-00194,Varun Gowda,0.218,0,Male,2.0,invalid_phone
+Basic,Mumbai,2022-01-29,7105868993,250.0,400001,1244.44,1.0,180,no-at-sign,6.0,CUST-00408,,0.4,1,Male,3.0,invalid_age; invalid_email
+Standard,Chennai,2025-02-02,6503484941,,600001,-5078.03,0.858,33,harsh.agarwal635@gmail.com,,CUST-00635,Harsh Agarwal,0.203,1,Male,2.0,negative_monthly_spend
+Basic,Hyderabad,2027-11-28,8418953134,52.0,500001,,1.0,172,akash.desai778@proton.me,8.0,CUST-00778,Akash Desai,0.039,1,Female,2.0,invalid_signup_date; last_active_exceeds_tenure
+Premium,Mumbai,2023-04-13,7840478812,,400001,8365.59,0.0,14,nisha.gupta119@,26.0,CUST-00119,Nisha Gupta,0.4,0,Female,1.0,invalid_email
+,Ahmedabad,2024-04-05,8169153717,51.0,380001,1834.47,0.57,1120,arjun.shah.gowda840@gmail.com,5.0,CUST-00840,Arjun Shah Gowda,0.351,0,Male,1.0,last_active_exceeds_tenure
+Standard,Delhi,2023-04-26,landline,40.0,110001,4193.77,0.254,105,arjun.mehta141@example.com,15.0,CUST-00141,Arjun Mehta,0.248,0,Female,2.0,invalid_phone
+Standard,Hyderabad,2022-12-22,6998205327,40.0,500001,4004.42,1.0,57,divya.srinivasan.patel1143@proton.me,13.0,CUST-01143,Divya Srinivasan Patel,2.75,1,Female,,invalid_discount
+Premium,Mumbai,2028-01-01,6178347984,55.0,400001,7910.6,0.606,4,siddharth.shetty.hegde31@example.com,21.0,CUST-00031,Siddharth Shetty Hegde,0.176,1,Male,5.0,invalid_signup_date; last_active_exceeds_tenure
+Basic,Delhi,31/02/2023,9460419033,34.0,110001,1751.0,0.115,74,lakshmi.patel38@proton.me,10.0,CUST-00038,Lakshmi Patel,0.4,0,Female,2.0,invalid_signup_date
+Standard,Mumbai,2027-10-30,8141514327,,400001,3647.94,0.0,8,akash.mehta.joshi610@gmail.com,10.0,CUST-00610,Akash Mehta Joshi,0.246,0,Female,5.0,invalid_signup_date; last_active_exceeds_tenure
+Standard,Hyderabad,2022-12-24,9740471295,-5.0,500001,2364.37,0.0,22,shreya.nair583@proton.me,17.0,CUST-00583,Shreya Nair,0.031,0,Male,3.0,invalid_age
+Premium,Mumbai,2023-08-30,landline,69.0,400001,5452.67,0.549,29,vikram.nair572@mail.in,13.0,CUST-00572,Vikram Nair,0.078,1,Female,5.0,invalid_phone
+Premium,Kolkata,31/02/2023,9352570240,28.0,700001,9970.65,0.388,82,vikram.iyer440@gmail.com,17.0,CUST-00440,Vikram Iyer,0.097,0,Male,1.0,invalid_signup_date
+Basic,Bengaluru,2023-07-27,landline,35.0,560001,1984.66,0.642,30,yash.agarwal474@outlook.com,20.0,CUST-00474,Yash Agarwal,0.111,0,Female,1.0,invalid_phone
+Basic,Delhi,2024-07-11,Call me,25.0,110001,1414.33,0.005,29,rahul.srinivasan767@mail.in,,CUST-00767,Rahul Srinivasan,0.27,0,Male,,invalid_phone
+,Chennai,2022-06-13,8142038725,300.0,600001,1939.47,0.52,0,yash.kumar106@example.com,13.0,CUST-00106,Yash Kumar,0.129,0,Male,,invalid_age
+Basic,Kolkata,31/02/2023,9992020231,51.0,700001,1486.33,0.039,47,aisha.kumar615@gmail.com,13.0,CUST-00615,Aisha Kumar,0.122,0,Male,6.0,invalid_signup_date
+,Mumbai,2023-08-22,9252698898,20.0,400001,1621.49,0.244,2,ayush.kapoor.kapoor1077@,6.0,CUST-01077,Ayush Kapoor Kapoor,0.193,0,Male,,invalid_email
+Premium,Delhi,31/02/2023,8442236623,35.0,110001,,1.0,8,ananya.verma60@gmail.com,26.0,CUST-00060,Ananya Verma,0.4,1,Female,1.0,invalid_signup_date
+Standard,Delhi,2025-01-10,Call me,40.0,110001,4996.73,0.0,0,anirudh.shetty823@proton.me,12.0,CUST-00823,Anirudh Shetty,0.27,0,Female,1.0,invalid_phone
+Standard,Pune,2023-06-29,landline,63.0,411001,4488.75,0.084,20,sahana.rao.verma533@proton.me,14.0,CUST-00533,Sahana Rao Verma,0.4,0,Female,1.0,invalid_phone
+,Pune,2027-07-19,8575793151,27.0,411001,1818.05,0.0,4,saanvi.nair1000@gmail.com,,CUST-01000,Saanvi Nair,0.394,0,Male,3.0,invalid_signup_date; last_active_exceeds_tenure
+Basic,Delhi,2022-08-13,7264244012,64.0,110001,1531.32,0.157,1681,harsh.desai848@,13.0,CUST-00848,Harsh Desai,0.141,0,Female,0.0,invalid_email; last_active_exceeds_tenure
+Basic,Pune,,8993845760,71.0,411001,891.5,0.304,47,priya.reddy.rao926@,11.0,CUST-00926,,0.073,0,Female,6.0,invalid_email
+Basic,Chennai,2025-01-07,7225291354,68.0,600001,1596.53,0.351,108,saurabh.reddy.kulkarni1176@example.com,12.0,CUST-01176,Saurabh Reddy Kulkarni,4.5,0,Male,4.0,invalid_discount
+Basic,Hyderabad,2024-01-19,7659635356,60.0,500001,1668.74,0.0,9,no-at-sign,,CUST-00201,Dhruv Patel,0.386,0,Female,2.0,invalid_email
+Standard,Mumbai,31/02/2023,9879188358,20.0,400001,2034.88,0.0,32,saanvi.srinivasan305@gmail.com,13.0,CUST-00305,Saanvi Srinivasan,0.4,0,Male,1.0,invalid_signup_date
+Basic,Bengaluru,31/02/2023,Call me,34.0,560001,974.63,0.0,15,nikhil.gowda847@mail.in,7.0,CUST-00847,Nikhil Gowda,0.093,0,Other,1.0,invalid_signup_date; invalid_phone
+,Ahmedabad,2025-05-30,7236130730,61.0,380001,8686.09,0.692,27,sanya.mehta475@,25.0,CUST-00475,Sanya Mehta,0.203,1,Male,3.0,invalid_email
+Basic,Kolkata,2024-03-15,6608956391,33.0,700001,1124.35,0.357,9,shreya.shah434@outlook.com,,CUST-00434,Shreya Shah,2.75,0,Female,3.0,invalid_discount
+Basic,Pune,31/02/2023,9757041220,23.0,411001,977.66,0.0,70,anjali.chandra.gupta744@outlook.com,6.0,CUST-00744,,0.34,0,Male,3.0,invalid_signup_date
+Standard,Bengaluru,2023-03-09,Call me,22.0,560001,3374.09,0.786,3,soham.reddy85@gmail.com,,CUST-00085,Soham Reddy,4.5,1,Female,4.0,invalid_discount; invalid_phone
+Basic,Ahmedabad,2024-12-14,7652076000,46.0,380001,1263.83,0.0,971,siddharth.hegde609@outlook.com,7.0,CUST-00609,Siddharth Hegde,0.4,0,Male,2.0,last_active_exceeds_tenure
+Basic,Hyderabad,2022-10-12,landline,56.0,500001,1308.29,0.876,123,ishita.desai.mehta760@gmail.com,12.0,CUST-00760,Ishita Desai Mehta,0.022,1,Female,2.0,invalid_phone
+Basic,Bengaluru,2024-12-27,,55.0,560001,1311.59,0.07,4,kiran.shetty.agarwal404@,7.0,CUST-00404,Kiran Shetty Agarwal,0.183,0,Female,1.0,invalid_email
+Basic,Bengaluru,2024-12-04,8479933434,74.0,560001,-1139.64,0.979,18,ayush.singh.bhat1186@example.com,7.0,CUST-01186,Ayush Singh Bhat,0.127,1,Female,6.0,negative_monthly_spend
+Basic,Chennai,2027-06-01,6339114244,61.0,600001,1800.9,0.887,36,sneha.menon562@mail.in,12.0,CUST-00562,Sneha Menon,0.209,1,Male,3.0,invalid_signup_date; last_active_exceeds_tenure
+,Chennai,2022-06-24,Call me,75.0,600001,1298.04,0.0,17,nikhil.bhat.kapoor1026@example.com,,CUST-01026,Nikhil Bhat Kapoor,0.155,0,Female,0.0,invalid_phone
+Standard,Kolkata,2023-11-27,6874163529,40.0,700001,2868.12,1.0,64,vikram.bhat479@,10.0,CUST-00479,Vikram Bhat,0.052,1,Male,2.0,invalid_email
+Standard,Delhi,2025-01-10,Call me,40.0,110001,4996.73,0.0,0,anirudh.shetty823@proton.me,12.0,CUST-00823,Anirudh Shetty,0.27,0,Female,1.0,invalid_phone
+Basic,Mumbai,31/02/2023,8307565326,18.0,400001,1260.27,0.659,37,kritika.hegde.reddy875@gmail.com,8.0,CUST-00875,Kritika Hegde Reddy,0.049,1,Female,3.0,invalid_signup_date
+Basic,Hyderabad,,landline,53.0,500001,1685.66,0.0,26,aisha.menon172@mail.in,7.0,CUST-00172,Aisha Menon,0.056,0,Female,4.0,invalid_phone
+Standard,Mumbai,2025-06-13,8942829875,26.0,400001,2524.17,1.0,40,rhea.bhat.gupta686@,16.0,CUST-00686,Rhea Bhat Gupta,0.024,1,Female,3.0,invalid_email
+Standard,Mumbai,2024-11-15,8131047997,33.0,400001,3287.63,0.054,53,nisha.gupta.nair157@mail.in,16.0,CUST-00157,Nisha Gupta Nair,1.35,0,Female,2.0,invalid_discount
+Basic,Mumbai,31/02/2023,8806346321,24.0,400001,1588.22,1.0,107,ananya.shah1016@example.com,9.0,CUST-01016,Ananya Shah,0.085,1,Female,2.0,invalid_signup_date
+,Mumbai,31/02/2023,6715027757,40.0,400001,4027.2,0.243,40,akash.sharma659@outlook.com,18.0,CUST-00659,Akash Sharma,0.024,0,Female,1.0,invalid_signup_date
+,Bengaluru,2024-12-25,8230297602,73.0,560001,3112.0,0.0,18,no-at-sign,13.0,CUST-00148,Vikram Srinivasan,0.38,0,Male,3.0,invalid_email
+Standard,Pune,2024-10-18,7640298620,36.0,411001,-3107.56,0.0,30,rahul.srinivasan.joshi250@gmail.com,16.0,CUST-00250,Rahul Srinivasan Joshi,0.171,0,Male,3.0,negative_monthly_spend
+,Kolkata,31/02/2023,6564972032,31.0,700001,6089.43,0.23,32,kavya.patel.kumar326@example.com,20.0,CUST-00326,Kavya Patel Kumar,0.167,0,Female,2.0,invalid_signup_date
+Premium,Bengaluru,2025-01-12,9171474240,24.0,560001,6761.29,1.0,47,no-at-sign,,CUST-00455,Devika Gowda,0.213,1,Male,2.0,invalid_email
+,Bengaluru,2024-09-30,6676784241,31.0,560001,5167.72,0.21,873,veda.kumar500@gmail.com,30.0,CUST-00500,Veda Kumar,0.121,0,Male,3.0,last_active_exceeds_tenure
+,Mumbai,2023-02-03,7463745764,28.0,400001,1507.36,0.981,75,no-at-sign,6.0,CUST-00183,Aarav Gupta Srinivasan,0.029,1,Female,4.0,invalid_email
+Standard,Bengaluru,2023-11-07,landline,69.0,560001,4864.19,0.0,16,priya.agarwal420@gmail.com,12.0,CUST-00420,Priya Agarwal,0.4,0,Female,,invalid_phone
+Premium,Mumbai,2024-11-05,7823340366,42.0,400001,7521.49,1.0,172,arpita.chandra316@example.com,24.0,CUST-00316,,4.5,1,Male,6.0,invalid_discount
+Standard,Delhi,31/02/2023,8608950943,72.0,110001,5463.58,0.767,27,sneha.menon.rao63@proton.me,11.0,CUST-00063,Sneha Menon Rao,0.144,1,Female,2.0,invalid_signup_date
+Standard,Delhi,2024-11-24,7476011657,37.0,110001,-3270.27,1.0,46,kabir.sharma36@,12.0,CUST-00036,Kabir Sharma,0.208,1,Female,4.0,negative_monthly_spend; invalid_email
+,Ahmedabad,,landline,20.0,380001,,0.322,38,divya.chandra1101@example.com,8.0,CUST-01101,Divya Chandra,0.069,0,Male,3.0,invalid_phone
+Premium,Hyderabad,2022-02-10,Call me,50.0,500001,8290.43,0.723,100,sanya.shah351@example.com,29.0,CUST-00351,Sanya Shah,0.033,1,Male,0.0,invalid_phone
+Premium,Hyderabad,,Call me,61.0,500001,6144.85,1.0,120,aisha.joshi889@outlook.com,25.0,CUST-00889,Aisha Joshi,0.206,1,Female,0.0,invalid_phone
+Premium,Mumbai,2024-12-28,9739982063,64.0,400001,,0.962,785,kiran.nair.sharma685@gmail.com,22.0,CUST-00685,Kiran Nair Sharma,0.129,1,Female,1.0,last_active_exceeds_tenure
+Standard,Ahmedabad,2022-10-24,9665801680,35.0,380001,5375.45,0.795,20,lohith.shetty.desai181@,19.0,CUST-00181,Lohith Shetty Desai,0.322,1,Female,1.0,invalid_email
+Premium,Hyderabad,31/02/2023,6601261927,69.0,500001,9071.61,1.0,146,bhavna.kulkarni150@gmail.com,23.0,CUST-00150,Bhavna Kulkarni,0.148,1,Female,1.0,invalid_signup_date
+Standard,Chennai,2022-06-14,9753005840,72.0,600001,3011.14,1.0,49,ananya.srinivasan745@,11.0,CUST-00745,Ananya Srnivasan,0.111,1,Female,5.0,invalid_email
+Standard,Hyderabad,2024-11-24,8177162654,,500001,2164.46,0.707,865,akash.patel874@outlook.com,10.0,CUST-00874,Akash Patel,0.294,0,Male,5.0,last_active_exceeds_tenure
+Basic,Delhi,2023-11-16,7258320194,59.0,110001,1057.79,0.898,70,shreya.kulkarni1042@,14.0,CUST-01042,Shreya Kulkarni,0.113,1,Male,3.0,invalid_email
+Premium,Mumbai,2023-03-08,6574073624,19.0,400001,8030.84,0.835,1620,kiran.chandra492@mail.in,19.0,CUST-00492,Kiran Chandra,0.046,1,Male,4.0,last_active_exceeds_tenure
+Basic,Bengaluru,2024-03-26,7982227483,250.0,560001,2059.03,0.083,2,kavya.singh10@gmail.com,11.0,CUST-00010,Kavya Singh,0.113,0,Female,4.0,invalid_age
+Basic,Mumbai,2025-06-25,landline,23.0,400001,1632.7,0.0,9,dhruv.kumar1015@gmail.com,12.0,CUST-01015,Dhruv Kumar,0.271,0,Female,3.0,invalid_phone
+Basic,Pune,2027-02-06,7138154208,52.0,411001,1981.26,0.382,0,divya.hegde200@gmail.com,12.0,CUST-00200,Divya Hegde,0.267,0,Male,4.0,invalid_signup_date; last_active_exceeds_tenure
+,Delhi,2024-12-07,Call me,37.0,110001,,0.77,67,saanvi.patel910@gmail.com,24.0,CUST-00910,Saanvi Patel,0.115,1,Male,3.0,invalid_phone
+Basic,Chennai,31/02/2023,8477473440,38.0,600001,1927.86,1.0,126,varun.reddy.verma1124@outlook.com,16.0,CUST-01124,Varun Reddy Verma,0.4,1,Male,,invalid_signup_date
+Basic,Hyderabad,31/02/2023,9651124158,49.0,500001,2100.72,1.0,19,veda.kapoor.kulkarni983@proton.me,9.0,CUST-00983,Veda Kapoor Kulkarni,0.066,1,Female,3.0,invalid_signup_date
+Premium,Delhi,2022-05-24,8397890096,37.0,110001,6468.05,1.0,80,anjali.kapoor.kulkarni854@,23.0,CUST-00854,Anjali Kapoor Kulkarni,0.069,1,Male,,invalid_email
+Premium,Chennai,2024-01-03,7243192579,29.0,600001,-5486.92,0.337,13,yash.chandra1169@outlook.com,17.0,CUST-01169,Yash Chandra,0.225,0,Male,1.0,negative_monthly_spend
+Basic,Chennai,2024-12-04,landline,39.0,600001,1210.75,0.0,71,rahul.kulkarni784@outlook.com,13.0,CUST-00784,Rahul Kulkarni,0.233,0,Male,0.0,invalid_phone
+Basic,Kolkata,2024-04-21,7334932938,,700001,1975.71,0.0,27,aisha.kumar.reddy152@,15.0,CUST-00152,Aisha Kumar Reddy,0.298,0,Male,2.0,invalid_email
